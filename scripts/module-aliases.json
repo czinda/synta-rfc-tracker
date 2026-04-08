@@ -1,0 +1,91 @@
+{
+  "version": 1,
+  "description": "Manual mapping from RFC ASN.1 module names to synta module names. Add entries here whenever synta implements a standard under a different module name than the RFC declares. The synta_module value must exactly match a module name declared in synta/asn1/*.asn1.",
+  "aliases": {
+
+    "PKIX1Explicit88": {
+      "synta_module": "X509-Certificate",
+      "rfcs": [2459, 3280, 5280],
+      "note": "Synta implements PKIX certificate types (explicit tags, 1988 ASN.1) as X509-Certificate"
+    },
+    "PKIX1Implicit88": {
+      "synta_module": "X509-Certificate",
+      "rfcs": [2459, 3280, 5280],
+      "note": "Implicit-tag certificate types covered by synta X509-Certificate; CRL-specific types additionally in X509-CRL"
+    },
+    "PKIX1Explicit93": {
+      "synta_module": "X509-Certificate",
+      "rfcs": [2459],
+      "note": "1993 ASN.1 explicit-tag variant; types identical to PKIX1Explicit88"
+    },
+    "PKIX1Implicit93": {
+      "synta_module": "X509-Certificate",
+      "rfcs": [2459],
+      "note": "1993 ASN.1 implicit-tag variant; types identical to PKIX1Implicit88"
+    },
+
+    "PKIX1Algorithms88": {
+      "synta_module": "PKIXAlgs",
+      "rfcs": [3279],
+      "note": "RFC 3279 algorithm identifiers; synta renamed the module to PKIXAlgs"
+    },
+
+    "PKIXAttributeCertificate": {
+      "synta_module": "AttributeCertificate-v2",
+      "rfcs": [3281],
+      "note": "RFC 3281 attribute certificate v1 schema; superseded by RFC 5755 but types carried forward"
+    },
+    "PKIXAttributeCertificate-2008": {
+      "synta_module": "AttributeCertificate-v2",
+      "rfcs": [5755],
+      "note": "RFC 5755 attribute certificate v2; synta module name AttributeCertificate-v2"
+    },
+
+    "PKIXCMP": {
+      "synta_module": "CMP-2023",
+      "rfcs": [2510, 4210],
+      "note": "Certificate Management Protocol; synta tracks the latest module name CMP-2023"
+    },
+    "PKIXCMP-2023": {
+      "synta_module": "CMP-2023",
+      "rfcs": [9810],
+      "note": "CMP v3 (RFC 9810); synta module CMP-2023"
+    },
+
+    "PKIXCRMF-2005": {
+      "synta_module": "CRMF",
+      "rfcs": [4211],
+      "note": "RFC 4211 Certificate Request Message Format; synta module CRMF (RFC 2511 module name)"
+    },
+
+    "SPNEGOASNOneSpec": {
+      "synta_module": "GssapiSpnego",
+      "rfcs": [4178],
+      "note": "RFC 4178 SPNEGO token format; synta module GssapiSpnego"
+    },
+
+    "KerberosPreauthFramework": {
+      "synta_module": "KerberosFast",
+      "rfcs": [6113],
+      "note": "RFC 6113 FAST pre-authentication framework; synta uses module name KerberosFast"
+    },
+
+    "CryptographicMessageSyntax": {
+      "synta_module": "CMS-2009",
+      "rfcs": [2630],
+      "note": "RFC 2630 original CMS; superseded by RFC 5652 but synta CMS-2009 covers the type set"
+    },
+
+    "OCSP-2013-88": {
+      "synta_module": "OCSP",
+      "rfcs": [6960],
+      "note": "RFC 6960 1988-syntax OCSP module; synta implements it as OCSP in asn1/OCSP.asn1"
+    },
+
+    "CertificateExtensions": {
+      "synta_module": "X509-Certificate",
+      "rfcs": [3280, 5280],
+      "note": "Certificate extension types from RFC 3280/5280 PKIX; covered by synta X509-Certificate"
+    }
+  }
+}

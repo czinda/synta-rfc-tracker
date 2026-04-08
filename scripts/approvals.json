@@ -1,0 +1,66 @@
+{
+  "version": 1,
+  "description": "Per-module implementation approval decisions. Modules listed here have been explicitly approved for implementation in synta. They still appear in missing/partial reports but are flagged as approved targets and excluded from undecided review sessions.",
+  "approvals": {
+    "CERT-IMAGE-MODULE": {
+      "reason": "Approved for implementation in synta-certificate. RFC 9399 Internet Standard; certificate logotype/image extension with no import dependencies.",
+      "rfc": 9399,
+      "decided": "2026-04-06"
+    },
+    "CborContentTypes": {
+      "reason": "Approved for implementation in synta-certificate. RFC 8769 Internet Standard; CBOR content type OIDs for CMS, all imports satisfied.",
+      "rfc": 8769,
+      "decided": "2026-04-06"
+    },
+    "CertBundle": {
+      "reason": "Approved for implementation in synta.",
+      "rfc": 7296,
+      "decided": "2026-04-06"
+    },
+    "KerberosV5-PK-INIT-Agility-SPEC": {
+      "reason": "Approved for implementation in synta.",
+      "rfc": 8636,
+      "decided": "2026-04-06"
+    },
+    "ACE-88": {
+      "reason": "Approved for implementation in synta-certificate. RFC 7773 Internet Standard; X.509 authentication context certificate extension, no import dependencies.",
+      "rfc": 7773,
+      "decided": "2026-04-06"
+    },
+    "KerberosV5AuthenticationIndicators": {
+      "reason": "Approved for implementation in synta-krb5. RFC 8129 Internet Standard; Kerberos authentication indicator extension, no import dependencies.",
+      "rfc": 8129,
+      "decided": "2026-04-06"
+    },
+    "KerberosV5CAMMAC": {
+      "reason": "Approved for implementation in synta-krb5. RFC 7751 Internet Standard; Kerberos CAMMAC authorization data container, imports KerberosV5Spec2 already in synta-krb5.",
+      "rfc": 7751,
+      "decided": "2026-04-06"
+    },
+    "GSS-API": {
+      "reason": "Approved for implementation in synta-krb5. RFC 4121 Internet Standard; all imports satisfied.",
+      "rfc": 4121,
+      "decided": "2026-04-07"
+    },
+    "OTPKerberos": {
+      "reason": "Approved for implementation in synta-krb5. RFC 6560 Internet Standard; all imports satisfied.",
+      "rfc": 6560,
+      "decided": "2026-04-07"
+    },
+    "GSSAPI": {
+      "reason": "Approved for implementation in synta-krb5. RFC 1507 Experimental; all imports satisfied.",
+      "rfc": 1507,
+      "decided": "2026-04-07"
+    },
+    "IDUP-GSS-API": {
+      "reason": "Approved for implementation in synta-new. RFC 2479 Internet Standard; all imports satisfied.",
+      "rfc": 2479,
+      "decided": "2026-04-07"
+    },
+    "KerberosV5SPAKE": {
+      "reason": "Approved for implementation in synta-krb5. RFC 9588 Internet Standard; all imports satisfied.",
+      "rfc": 9588,
+      "decided": "2026-04-07"
+    }
+  }
+}
