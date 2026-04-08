@@ -1,0 +1,325 @@
+[
+  {
+    "module": "ACE-88",
+    "rfc": 7773,
+    "rfc_file": "origin/rfc7773.txt",
+    "schema_file": null,
+    "area": "security",
+    "rfc_status": "INTERNET STANDARD",
+    "priority": 90,
+    "status": "missing",
+    "decision": {
+      "status": "approved",
+      "reason": "Approved for implementation in synta-certificate. RFC 7773 Internet Standard; X.509 authentication context certificate extension, no import dependencies.",
+      "rfc": 7773,
+      "decided": "2026-04-06"
+    },
+    "imports": {
+      "covered": [],
+      "missing": []
+    },
+    "suggested_synta_crate": "synta-certificate",
+    "notes": ""
+  },
+  {
+    "module": "CERT-IMAGE-MODULE",
+    "rfc": 9399,
+    "rfc_file": "origin/rfc9399.txt",
+    "schema_file": null,
+    "area": "security",
+    "rfc_status": "INTERNET STANDARD",
+    "priority": 90,
+    "status": "missing",
+    "decision": {
+      "status": "approved",
+      "reason": "Approved for implementation in synta-certificate. RFC 9399 Internet Standard; certificate logotype/image extension with no import dependencies.",
+      "rfc": 9399,
+      "decided": "2026-04-06"
+    },
+    "imports": {
+      "covered": [],
+      "missing": []
+    },
+    "suggested_synta_crate": "synta-certificate",
+    "notes": "Recent RFC (\u22658000)"
+  },
+  {
+    "module": "CborContentTypes",
+    "rfc": 8769,
+    "rfc_file": "origin/rfc8769.txt",
+    "schema_file": null,
+    "area": "security",
+    "rfc_status": "INTERNET STANDARD",
+    "priority": 90,
+    "status": "missing",
+    "decision": {
+      "status": "approved",
+      "reason": "Approved for implementation in synta-certificate. RFC 8769 Internet Standard; CBOR content type OIDs for CMS, all imports satisfied.",
+      "rfc": 8769,
+      "decided": "2026-04-06"
+    },
+    "imports": {
+      "covered": [
+        "CryptographicMessageSyntax-2010"
+      ],
+      "missing": []
+    },
+    "suggested_synta_crate": "synta-certificate",
+    "notes": "Recent RFC (\u22658000)"
+  },
+  {
+    "module": "CertBundle",
+    "rfc": 7296,
+    "rfc_file": "origin/rfc7296.txt",
+    "schema_file": null,
+    "area": "security",
+    "rfc_status": "INTERNET STANDARD",
+    "priority": 90,
+    "status": "missing",
+    "decision": {
+      "status": "approved",
+      "reason": "Approved for implementation in synta.",
+      "rfc": 7296,
+      "decided": "2026-04-06"
+    },
+    "imports": {
+      "covered": [
+        "PKIX1Explicit88"
+      ],
+      "missing": []
+    },
+    "suggested_synta_crate": "synta-certificate",
+    "notes": ""
+  },
+  {
+    "module": "KerberosV5-PK-INIT-Agility-SPEC",
+    "rfc": 8636,
+    "rfc_file": "origin/rfc8636.txt",
+    "schema_file": null,
+    "area": "security",
+    "rfc_status": "INTERNET STANDARD",
+    "priority": 90,
+    "status": "missing",
+    "decision": {
+      "status": "approved",
+      "reason": "Approved for implementation in synta.",
+      "rfc": 8636,
+      "decided": "2026-04-06"
+    },
+    "imports": {
+      "covered": [
+        "PKIX1Explicit88",
+        "KerberosV5Spec2",
+        "KerberosV5-PK-INIT-SPEC"
+      ],
+      "missing": []
+    },
+    "suggested_synta_crate": "synta-krb5",
+    "notes": "Recent RFC (\u22658000)"
+  },
+  {
+    "module": "KerberosV5AuthenticationIndicators",
+    "rfc": 8129,
+    "rfc_file": "origin/rfc8129.txt",
+    "schema_file": null,
+    "area": "security",
+    "rfc_status": "INTERNET STANDARD",
+    "priority": 90,
+    "status": "missing",
+    "decision": {
+      "status": "approved",
+      "reason": "Approved for implementation in synta-krb5. RFC 8129 Internet Standard; Kerberos authentication indicator extension, no import dependencies.",
+      "rfc": 8129,
+      "decided": "2026-04-06"
+    },
+    "imports": {
+      "covered": [],
+      "missing": []
+    },
+    "suggested_synta_crate": "synta-krb5",
+    "notes": "Recent RFC (\u22658000)"
+  },
+  {
+    "module": "KerberosV5CAMMAC",
+    "rfc": 7751,
+    "rfc_file": "origin/rfc7751.txt",
+    "schema_file": null,
+    "area": "security",
+    "rfc_status": "INTERNET STANDARD",
+    "priority": 90,
+    "status": "missing",
+    "decision": {
+      "status": "approved",
+      "reason": "Approved for implementation in synta-krb5. RFC 7751 Internet Standard; Kerberos CAMMAC authorization data container, imports KerberosV5Spec2 already in synta-krb5.",
+      "rfc": 7751,
+      "decided": "2026-04-06"
+    },
+    "imports": {
+      "covered": [
+        "KerberosV5Spec2"
+      ],
+      "missing": []
+    },
+    "suggested_synta_crate": "synta-krb5",
+    "notes": ""
+  },
+  {
+    "module": "GSS-API",
+    "rfc": 4121,
+    "rfc_file": "origin/rfc4121.txt",
+    "schema_file": null,
+    "area": "security",
+    "rfc_status": "INTERNET STANDARD",
+    "priority": 80,
+    "status": "missing",
+    "decision": {
+      "status": "approved",
+      "reason": "Approved for implementation in synta-certificate. RFC 4121 Internet Standard; all imports satisfied.",
+      "rfc": 4121,
+      "decided": "2026-04-07"
+    },
+    "imports": {
+      "covered": [],
+      "missing": []
+    },
+    "suggested_synta_crate": "synta-krb5",
+    "notes": ""
+  },
+  {
+    "module": "OTPKerberos",
+    "rfc": 6560,
+    "rfc_file": "origin/rfc6560.txt",
+    "schema_file": null,
+    "area": "security",
+    "rfc_status": "INTERNET STANDARD",
+    "priority": 80,
+    "status": "missing",
+    "decision": {
+      "status": "approved",
+      "reason": "Approved for implementation in synta-krb5. RFC 6560 Internet Standard; all imports satisfied.",
+      "rfc": 6560,
+      "decided": "2026-04-07"
+    },
+    "imports": {
+      "covered": [
+        "KerberosV5Spec2",
+        "PKIX1Explicit88"
+      ],
+      "missing": []
+    },
+    "suggested_synta_crate": "synta-krb5",
+    "notes": ""
+  },
+  {
+    "module": "GSSAPI",
+    "rfc": 1507,
+    "rfc_file": "origin/rfc1507.txt",
+    "schema_file": null,
+    "area": "security",
+    "rfc_status": "EXPERIMENTAL",
+    "priority": 70,
+    "status": "missing",
+    "decision": {
+      "status": "approved",
+      "reason": "Approved for implementation in synta-certificate. RFC 1507 Experimental; all imports satisfied.",
+      "rfc": 1507,
+      "decided": "2026-04-07"
+    },
+    "imports": {
+      "covered": [],
+      "missing": []
+    },
+    "suggested_synta_crate": "synta-krb5",
+    "notes": ""
+  },
+  {
+    "module": "IDUP-GSS-API",
+    "rfc": 2479,
+    "rfc_file": "origin/rfc2479.txt",
+    "schema_file": null,
+    "area": "applications",
+    "rfc_status": "INTERNET STANDARD",
+    "priority": 70,
+    "status": "missing",
+    "decision": {
+      "status": "approved",
+      "reason": "Approved for implementation in synta-new. RFC 2479 Internet Standard; all imports satisfied.",
+      "rfc": 2479,
+      "decided": "2026-04-07"
+    },
+    "imports": {
+      "covered": [],
+      "missing": []
+    },
+    "suggested_synta_crate": "synta-new",
+    "notes": ""
+  },
+  {
+    "module": "KerberosV5SPAKE",
+    "rfc": 9588,
+    "rfc_file": "origin/rfc9588.txt",
+    "schema_file": null,
+    "area": "routing",
+    "rfc_status": "INTERNET STANDARD",
+    "priority": 65,
+    "status": "missing",
+    "decision": {
+      "status": "approved",
+      "reason": "Approved for implementation in synta-krb5. RFC 9588 Internet Standard; all imports satisfied.",
+      "rfc": 9588,
+      "decided": "2026-04-07"
+    },
+    "imports": {
+      "covered": [
+        "KerberosV5Spec2"
+      ],
+      "missing": []
+    },
+    "suggested_synta_crate": "synta-krb5",
+    "notes": "Recent RFC (\u22658000)"
+  },
+  {
+    "module": "GSS-API",
+    "rfc": 2743,
+    "rfc_file": "origin/rfc2743.txt",
+    "schema_file": null,
+    "area": "routing",
+    "rfc_status": "INTERNET STANDARD",
+    "priority": 55,
+    "status": "missing",
+    "decision": {
+      "status": "approved",
+      "reason": "Approved for implementation in synta-certificate. RFC 4121 Internet Standard; all imports satisfied.",
+      "rfc": 4121,
+      "decided": "2026-04-07"
+    },
+    "imports": {
+      "covered": [],
+      "missing": []
+    },
+    "suggested_synta_crate": "synta-krb5",
+    "notes": ""
+  },
+  {
+    "module": "GSS-API",
+    "rfc": 7055,
+    "rfc_file": "origin/rfc7055.txt",
+    "schema_file": null,
+    "area": "ops",
+    "rfc_status": "INTERNET STANDARD",
+    "priority": 55,
+    "status": "missing",
+    "decision": {
+      "status": "approved",
+      "reason": "Approved for implementation in synta-certificate. RFC 4121 Internet Standard; all imports satisfied.",
+      "rfc": 4121,
+      "decided": "2026-04-07"
+    },
+    "imports": {
+      "covered": [],
+      "missing": []
+    },
+    "suggested_synta_crate": "synta-krb5",
+    "notes": ""
+  }
+]

@@ -1,0 +1,92 @@
+[
+  {
+    "module": "straintViolation",
+    "rfc": 1142,
+    "file": "origin/rfc1142.txt",
+    "area": "routing",
+    "rejection_status": "scanner-artefact",
+    "rejection_reason": "Not a real ASN.1 module. The scanner extracted a truncated token from IS-IS (RFC 1142) prose adjacent to a DEFINITIONS keyword. No such module exists in the RFC.",
+    "rejection_decided": "2026-04-06"
+  },
+  {
+    "module": "OIM-Module",
+    "rfc": 1214,
+    "file": "origin/rfc1214.txt",
+    "area": "ops",
+    "rejection_status": "out-of-scope",
+    "rejection_reason": "RFC 1214 OSI Internet Management MIB (1991, Historic status). No modern relevance.",
+    "rejection_decided": "2026-04-06"
+  },
+  {
+    "module": "Lightweight-Directory-Access-Protocol",
+    "rfc": 1777,
+    "file": "origin/rfc1777.txt",
+    "area": "applications",
+    "rejection_status": "deferred",
+    "rejection_reason": "LDAPv2 (RFC 1777) is Historic status; modern LDAP is RFC 4511 (LDAPv3). Revisit if LDAPv3 support is added.",
+    "rejection_decided": "2026-04-06"
+  },
+  {
+    "module": "MHS-DS-Definitions",
+    "rfc": 1801,
+    "file": "origin/rfc1801.txt",
+    "area": "uncategorized",
+    "rejection_status": "out-of-scope",
+    "rejection_reason": "X.400 Message Handling System (RFC 1801) \u2014 1995-era legacy protocol with no active consumers. Not in synta's roadmap.",
+    "rejection_decided": "2026-04-06"
+  },
+  {
+    "module": "COPS-PR-SPPI",
+    "rfc": 3159,
+    "file": "origin/rfc3159.txt",
+    "area": "ops",
+    "rejection_status": "out-of-scope",
+    "rejection_reason": "SPPI is an SMI-derived policy language, not standard ASN.1. Ops area; no relevance to synta X.509/Kerberos/CMS scope.",
+    "rejection_decided": "2026-04-07"
+  },
+  {
+    "module": "identified",
+    "rfc": 3318,
+    "file": "origin/rfc3318.txt",
+    "area": "ops",
+    "rejection_status": "out-of-scope",
+    "rejection_reason": "RFC 3318 Framework PIB uses SNMP COPS-PR SPPI, not standard ASN.1. Niche management protocol outside synta's scope.",
+    "rejection_decided": "2026-04-06"
+  },
+  {
+    "module": "GostR3410-EncryptionSyntax",
+    "rfc": 4490,
+    "file": "origin/rfc4490.txt",
+    "area": "applications",
+    "rejection_status": "out-of-scope",
+    "rejection_reason": "GOST R 34.10 encryption syntax; outside synta scope.",
+    "rejection_decided": "2026-04-07"
+  },
+  {
+    "module": "GostR3410-94-SignatureSyntax",
+    "rfc": 4490,
+    "file": "origin/rfc4490.txt",
+    "area": "applications",
+    "rejection_status": "out-of-scope",
+    "rejection_reason": "GOST R 34.10-94 Russian national signature standard; outside synta scope.",
+    "rejection_decided": "2026-04-07"
+  },
+  {
+    "module": "GostR3410-2001-SignatureSyntax",
+    "rfc": 4490,
+    "file": "origin/rfc4490.txt",
+    "area": "applications",
+    "rejection_status": "out-of-scope",
+    "rejection_reason": "GOST R 34.10-2001 Russian national signature standard; outside synta scope.",
+    "rejection_decided": "2026-04-07"
+  },
+  {
+    "module": "GostR3410-2012-PKISyntax",
+    "rfc": 9215,
+    "file": "origin/rfc9215.txt",
+    "area": "security",
+    "rejection_status": "out-of-scope",
+    "rejection_reason": "Outside synta's intended scope; will not implement.",
+    "rejection_decided": "2026-04-06"
+  }
+]

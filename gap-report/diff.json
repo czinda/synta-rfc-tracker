@@ -1,0 +1,39 @@
+{
+  "synta_commit_prev": "1bf6e87b2f20b43fc4098a1eea8194dd738caff4",
+  "synta_commit_curr": "1bf6e87b2f20b43fc4098a1eea8194dd738caff4",
+  "synta_branch_prev": "main",
+  "synta_branch_curr": "main",
+  "timestamp_prev": "2026-04-07T13:43:27.137232+00:00",
+  "timestamp_curr": "2026-04-07T13:47:11.745909+00:00",
+  "newly_covered": [],
+  "newly_missing": [],
+  "newly_partial": [],
+  "newly_rejected": [],
+  "rejection_lifted": [],
+  "newly_approved": [
+    "GSS-API",
+    "GSSAPI",
+    "IDUP-GSS-API",
+    "KerberosV5SPAKE",
+    "OTPKerberos"
+  ],
+  "approval_lifted": [],
+  "counts_prev": {
+    "covered": 21,
+    "missing": 262,
+    "partial": 6,
+    "superseded": 69,
+    "ops_mib": 514,
+    "rejected": 10,
+    "approved": 7
+  },
+  "counts_curr": {
+    "covered": 21,
+    "missing": 262,
+    "partial": 6,
+    "superseded": 69,
+    "ops_mib": 514,
+    "rejected": 10,
+    "approved": 14
+  }
+}
