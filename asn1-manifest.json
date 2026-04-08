@@ -1,0 +1,7086 @@
+{
+  "meta": {
+    "generated": "2026-04-06T12:50:34.715026+00:00",
+    "source": "/var/home/abokovoy/workspace/rfcs/origin",
+    "rfcs_scanned": 9970,
+    "rfcs_with_asn1": 687,
+    "area_counts": {
+      "applications": 62,
+      "internet": 23,
+      "ops": 425,
+      "realtime": 3,
+      "routing": 12,
+      "security": 156,
+      "transport": 2,
+      "uncategorized": 4
+    },
+    "agent_instructions": "For each entry with status='pending': (1) open the RFC at 'file', (2) locate every ASN.1 module delimited by its DEFINITIONS/BEGIN \u2026 END block, (3) write each module verbatim as schemas/<area>/<ModuleName>.asn1 \u2014 the filename must exactly match the ASN.1 module name declared in the DEFINITIONS header, (4) set status='done' when all modules from that RFC are extracted. Area names are folder names under schemas/ as described at https://www.rfc-editor.org/retrieve/ \u2014 use 'uncategorized' when unsure."
+  },
+  "rfcs": [
+    {
+      "rfc": null,
+      "file": "origin/std/std15.txt",
+      "modules": [
+        "RFC1157-SNMP"
+      ],
+      "module_count": 1,
+      "area": "ops",
+      "status": "pending"
+    },
+    {
+      "rfc": null,
+      "file": "origin/std/std17.txt",
+      "modules": [
+        "RFC1213-MIB"
+      ],
+      "module_count": 1,
+      "area": "ops",
+      "status": "pending"
+    },
+    {
+      "rfc": null,
+      "file": "origin/std/std16.txt",
+      "modules": [
+        "RFC1155-SMI",
+        "RFC1213-MIB"
+      ],
+      "module_count": 2,
+      "area": "ops",
+      "status": "pending"
+    },
+    {
+      "rfc": null,
+      "file": "origin/std/std58.txt",
+      "modules": [
+        "SNMPv2-SMI",
+        "FIZBIN-MIB",
+        "SNMPv2-TC",
+        "SNMPv2-CONF"
+      ],
+      "module_count": 4,
+      "area": "ops",
+      "status": "pending"
+    },
+    {
+      "rfc": null,
+      "file": "origin/std/std78.txt",
+      "modules": [
+        "SNMP-TSM-MIB",
+        "SNMP-TLS-TM-MIB"
+      ],
+      "module_count": 2,
+      "area": "ops",
+      "status": "pending"
+    },
+    {
+      "rfc": null,
+      "file": "origin/std/std62.txt",
+      "modules": [
+        "SNMP-FRAMEWORK-MIB",
+        "SNMP-MPD-MIB",
+        "SNMPv3MessageSyntax",
+        "SNMP-TARGET-MIB",
+        "SNMP-NOTIFICATION-MIB",
+        "SNMP-PROXY-MIB",
+        "USMSecurityParametersSyntax",
+        "SNMP-USER-BASED-SM-MIB",
+        "SNMP-VIEW-BASED-ACM-MIB",
+        "SNMPv2-PDU",
+        "SNMPv2-TM",
+        "SNMPv2-MIB"
+      ],
+      "module_count": 12,
+      "area": "ops",
+      "status": "pending"
+    },
+    {
+      "rfc": 1065,
+      "file": "origin/rfc1065.txt",
+      "modules": [
+        "RFC1065-SMI"
+      ],
+      "module_count": 1,
+      "area": "ops",
+      "status": "pending"
+    },
+    {
+      "rfc": 1066,
+      "file": "origin/rfc1066.txt",
+      "modules": [
+        "RFC1066-MIB"
+      ],
+      "module_count": 1,
+      "area": "ops",
+      "status": "pending"
+    },
+    {
+      "rfc": 1067,
+      "file": "origin/rfc1067.txt",
+      "modules": [
+        "RFC1067-SNMP"
+      ],
+      "module_count": 1,
+      "area": "ops",
+      "status": "pending"
+    },
+    {
+      "rfc": 1085,
+      "file": "origin/rfc1085.txt",
+      "modules": [
+        "RFC1085-PS"
+      ],
+      "module_count": 1,
+      "area": "applications",
+      "status": "pending"
+    },
+    {
+      "rfc": 1095,
+      "file": "origin/rfc1095.txt",
+      "modules": [
+        "CMOT",
+        "RFC1066-MIB-INTERPRETATION"
+      ],
+      "module_count": 2,
+      "area": "ops",
+      "status": "pending"
+    },
+    {
+      "rfc": 1098,
+      "file": "origin/rfc1098.txt",
+      "modules": [
+        "RFC1098-SNMP"
+      ],
+      "module_count": 1,
+      "area": "ops",
+      "status": "pending"
+    },
+    {
+      "rfc": 1142,
+      "file": "origin/rfc1142.txt",
+      "modules": [
+        "straintViolation"
+      ],
+      "module_count": 1,
+      "area": "routing",
+      "status": "pending"
+    },
+    {
+      "rfc": 1155,
+      "file": "origin/rfc1155.txt",
+      "modules": [
+        "RFC1155-SMI"
+      ],
+      "module_count": 1,
+      "area": "ops",
+      "status": "pending"
+    },
+    {
+      "rfc": 1156,
+      "file": "origin/rfc1156.txt",
+      "modules": [
+        "RFC1156-MIB"
+      ],
+      "module_count": 1,
+      "area": "ops",
+      "status": "pending"
+    },
+    {
+      "rfc": 1157,
+      "file": "origin/rfc1157.txt",
+      "modules": [
+        "RFC1157-SNMP"
+      ],
+      "module_count": 1,
+      "area": "ops",
+      "status": "pending"
+    },
+    {
+      "rfc": 1158,
+      "file": "origin/rfc1158.txt",
+      "modules": [
+        "RFC1158-MIB"
+      ],
+      "module_count": 1,
+      "area": "ops",
+      "status": "pending"
+    },
+    {
+      "rfc": 1162,
+      "file": "origin/rfc1162.txt",
+      "modules": [
+        "CLNS-MIB"
+      ],
+      "module_count": 1,
+      "area": "ops",
+      "status": "pending"
+    },
+    {
+      "rfc": 1165,
+      "file": "origin/rfc1165.txt",
+      "modules": [
+        "NTP"
+      ],
+      "module_count": 1,
+      "area": "applications",
+      "status": "pending"
+    },
+    {
+      "rfc": 1212,
+      "file": "origin/rfc1212.txt",
+      "modules": [
+        "RFC1213-MIB"
+      ],
+      "module_count": 1,
+      "area": "ops",
+      "status": "pending"
+    },
+    {
+      "rfc": 1213,
+      "file": "origin/rfc1213.txt",
+      "modules": [
+        "RFC1213-MIB"
+      ],
+      "module_count": 1,
+      "area": "ops",
+      "status": "pending"
+    },
+    {
+      "rfc": 1214,
+      "file": "origin/rfc1214.txt",
+      "modules": [
+        "OIM-Module",
+        "Top-Syntax"
+      ],
+      "module_count": 2,
+      "area": "ops",
+      "status": "pending"
+    },
+    {
+      "rfc": 1218,
+      "file": "origin/rfc1218.txt",
+      "modules": [
+        "NADF-SCHEMA"
+      ],
+      "module_count": 1,
+      "area": "security",
+      "status": "pending"
+    },
+    {
+      "rfc": 1227,
+      "file": "origin/rfc1227.txt",
+      "modules": [
+        "SMUX",
+        "SMUX-MIB"
+      ],
+      "module_count": 2,
+      "area": "ops",
+      "status": "pending"
+    },
+    {
+      "rfc": 1229,
+      "file": "origin/rfc1229.txt",
+      "modules": [
+        "RFC1229-MIB"
+      ],
+      "module_count": 1,
+      "area": "ops",
+      "status": "pending"
+    },
+    {
+      "rfc": 1230,
+      "file": "origin/rfc1230.txt",
+      "modules": [
+        "RFC1230-MIB"
+      ],
+      "module_count": 1,
+      "area": "ops",
+      "status": "pending"
+    },
+    {
+      "rfc": 1231,
+      "file": "origin/rfc1231.txt",
+      "modules": [
+        "RFC1231-MIB"
+      ],
+      "module_count": 1,
+      "area": "ops",
+      "status": "pending"
+    },
+    {
+      "rfc": 1232,
+      "file": "origin/rfc1232.txt",
+      "modules": [
+        "RFC1232-MIB"
+      ],
+      "module_count": 1,
+      "area": "ops",
+      "status": "pending"
+    },
+    {
+      "rfc": 1233,
+      "file": "origin/rfc1233.txt",
+      "modules": [
+        "RFC1233-MIB"
+      ],
+      "module_count": 1,
+      "area": "ops",
+      "status": "pending"
+    },
+    {
+      "rfc": 1238,
+      "file": "origin/rfc1238.txt",
+      "modules": [
+        "CLNS-MIB"
+      ],
+      "module_count": 1,
+      "area": "ops",
+      "status": "pending"
+    },
+    {
+      "rfc": 1243,
+      "file": "origin/rfc1243.txt",
+      "modules": [
+        "RFC1243-MIB"
+      ],
+      "module_count": 1,
+      "area": "ops",
+      "status": "pending"
+    },
+    {
+      "rfc": 1248,
+      "file": "origin/rfc1248.txt",
+      "modules": [
+        "RFC1248-MIB"
+      ],
+      "module_count": 1,
+      "area": "ops",
+      "status": "pending"
+    },
+    {
+      "rfc": 1252,
+      "file": "origin/rfc1252.txt",
+      "modules": [
+        "RFC1252-MIB"
+      ],
+      "module_count": 1,
+      "area": "ops",
+      "status": "pending"
+    },
+    {
+      "rfc": 1253,
+      "file": "origin/rfc1253.txt",
+      "modules": [
+        "RFC1253-MIB"
+      ],
+      "module_count": 1,
+      "area": "ops",
+      "status": "pending"
+    },
+    {
+      "rfc": 1269,
+      "file": "origin/rfc1269.txt",
+      "modules": [
+        "RFC1269-MIB"
+      ],
+      "module_count": 1,
+      "area": "ops",
+      "status": "pending"
+    },
+    {
+      "rfc": 1271,
+      "file": "origin/rfc1271.txt",
+      "modules": [
+        "RFC1271-MIB"
+      ],
+      "module_count": 1,
+      "area": "ops",
+      "status": "pending"
+    },
+    {
+      "rfc": 1284,
+      "file": "origin/rfc1284.txt",
+      "modules": [
+        "RFC1284-MIB"
+      ],
+      "module_count": 1,
+      "area": "ops",
+      "status": "pending"
+    },
+    {
+      "rfc": 1285,
+      "file": "origin/rfc1285.txt",
+      "modules": [
+        "RFC1285-MIB"
+      ],
+      "module_count": 1,
+      "area": "ops",
+      "status": "pending"
+    },
+    {
+      "rfc": 1286,
+      "file": "origin/rfc1286.txt",
+      "modules": [
+        "RFC1286-MIB"
+      ],
+      "module_count": 1,
+      "area": "ops",
+      "status": "pending"
+    },
+    {
+      "rfc": 1289,
+      "file": "origin/rfc1289.txt",
+      "modules": [
+        "RFC1289-phivMIB"
+      ],
+      "module_count": 1,
+      "area": "ops",
+      "status": "pending"
+    },
+    {
+      "rfc": 1298,
+      "file": "origin/rfc1298.txt",
+      "modules": [
+        "RFC1298-MIB"
+      ],
+      "module_count": 1,
+      "area": "ops",
+      "status": "pending"
+    },
+    {
+      "rfc": 1303,
+      "file": "origin/rfc1303.txt",
+      "modules": [
+        "RFC-1303",
+        "FourBSD-ISODE"
+      ],
+      "module_count": 2,
+      "area": "ops",
+      "status": "pending"
+    },
+    {
+      "rfc": 1304,
+      "file": "origin/rfc1304.txt",
+      "modules": [
+        "RFC1304-MIB"
+      ],
+      "module_count": 1,
+      "area": "ops",
+      "status": "pending"
+    },
+    {
+      "rfc": 1315,
+      "file": "origin/rfc1315.txt",
+      "modules": [
+        "RFC1315-MIB"
+      ],
+      "module_count": 1,
+      "area": "ops",
+      "status": "pending"
+    },
+    {
+      "rfc": 1316,
+      "file": "origin/rfc1316.txt",
+      "modules": [
+        "RFC1316-MIB"
+      ],
+      "module_count": 1,
+      "area": "ops",
+      "status": "pending"
+    },
+    {
+      "rfc": 1317,
+      "file": "origin/rfc1317.txt",
+      "modules": [
+        "RFC1317-MIB"
+      ],
+      "module_count": 1,
+      "area": "ops",
+      "status": "pending"
+    },
+    {
+      "rfc": 1318,
+      "file": "origin/rfc1318.txt",
+      "modules": [
+        "RFC1318-MIB"
+      ],
+      "module_count": 1,
+      "area": "ops",
+      "status": "pending"
+    },
+    {
+      "rfc": 1353,
+      "file": "origin/rfc1353.txt",
+      "modules": [
+        "RFC1353-MIB"
+      ],
+      "module_count": 1,
+      "area": "ops",
+      "status": "pending"
+    },
+    {
+      "rfc": 1354,
+      "file": "origin/rfc1354.txt",
+      "modules": [
+        "RFC1354-MIB"
+      ],
+      "module_count": 1,
+      "area": "ops",
+      "status": "pending"
+    },
+    {
+      "rfc": 1368,
+      "file": "origin/rfc1368.txt",
+      "modules": [
+        "SNMP-REPEATER-MIB"
+      ],
+      "module_count": 1,
+      "area": "ops",
+      "status": "pending"
+    },
+    {
+      "rfc": 1381,
+      "file": "origin/rfc1381.txt",
+      "modules": [
+        "RFC1381-MIB"
+      ],
+      "module_count": 1,
+      "area": "ops",
+      "status": "pending"
+    },
+    {
+      "rfc": 1382,
+      "file": "origin/rfc1382.txt",
+      "modules": [
+        "RFC1382-MIB"
+      ],
+      "module_count": 1,
+      "area": "ops",
+      "status": "pending"
+    },
+    {
+      "rfc": 1389,
+      "file": "origin/rfc1389.txt",
+      "modules": [
+        "RFC1389-MIB"
+      ],
+      "module_count": 1,
+      "area": "ops",
+      "status": "pending"
+    },
+    {
+      "rfc": 1398,
+      "file": "origin/rfc1398.txt",
+      "modules": [
+        "RFC1398-MIB"
+      ],
+      "module_count": 1,
+      "area": "ops",
+      "status": "pending"
+    },
+    {
+      "rfc": 1406,
+      "file": "origin/rfc1406.txt",
+      "modules": [
+        "RFC1406-MIB"
+      ],
+      "module_count": 1,
+      "area": "ops",
+      "status": "pending"
+    },
+    {
+      "rfc": 1407,
+      "file": "origin/rfc1407.txt",
+      "modules": [
+        "RFC1407-MIB"
+      ],
+      "module_count": 1,
+      "area": "ops",
+      "status": "pending"
+    },
+    {
+      "rfc": 1414,
+      "file": "origin/rfc1414.txt",
+      "modules": [
+        "RFC1414-MIB"
+      ],
+      "module_count": 1,
+      "area": "ops",
+      "status": "pending"
+    },
+    {
+      "rfc": 1442,
+      "file": "origin/rfc1442.txt",
+      "modules": [
+        "SNMPv2-SMI",
+        "FIZBIN-MIB"
+      ],
+      "module_count": 2,
+      "area": "ops",
+      "status": "pending"
+    },
+    {
+      "rfc": 1443,
+      "file": "origin/rfc1443.txt",
+      "modules": [
+        "SNMPv2-TC"
+      ],
+      "module_count": 1,
+      "area": "ops",
+      "status": "pending"
+    },
+    {
+      "rfc": 1444,
+      "file": "origin/rfc1444.txt",
+      "modules": [
+        "SNMPv2-CONF"
+      ],
+      "module_count": 1,
+      "area": "ops",
+      "status": "pending"
+    },
+    {
+      "rfc": 1447,
+      "file": "origin/rfc1447.txt",
+      "modules": [
+        "SNMPv2-PARTY-MIB"
+      ],
+      "module_count": 1,
+      "area": "ops",
+      "status": "pending"
+    },
+    {
+      "rfc": 1448,
+      "file": "origin/rfc1448.txt",
+      "modules": [
+        "SNMPv2-PDU"
+      ],
+      "module_count": 1,
+      "area": "ops",
+      "status": "pending"
+    },
+    {
+      "rfc": 1449,
+      "file": "origin/rfc1449.txt",
+      "modules": [
+        "SNMPv2-TM"
+      ],
+      "module_count": 1,
+      "area": "ops",
+      "status": "pending"
+    },
+    {
+      "rfc": 1450,
+      "file": "origin/rfc1450.txt",
+      "modules": [
+        "SNMPv2-MIB"
+      ],
+      "module_count": 1,
+      "area": "ops",
+      "status": "pending"
+    },
+    {
+      "rfc": 1451,
+      "file": "origin/rfc1451.txt",
+      "modules": [
+        "SNMPv2-M2M-MIB"
+      ],
+      "module_count": 1,
+      "area": "ops",
+      "status": "pending"
+    },
+    {
+      "rfc": 1461,
+      "file": "origin/rfc1461.txt",
+      "modules": [
+        "MIOX25-MIB"
+      ],
+      "module_count": 1,
+      "area": "ops",
+      "status": "pending"
+    },
+    {
+      "rfc": 1471,
+      "file": "origin/rfc1471.txt",
+      "modules": [
+        "PPP-LCP-MIB"
+      ],
+      "module_count": 1,
+      "area": "ops",
+      "status": "pending"
+    },
+    {
+      "rfc": 1472,
+      "file": "origin/rfc1472.txt",
+      "modules": [
+        "PPP-SEC-MIB"
+      ],
+      "module_count": 1,
+      "area": "ops",
+      "status": "pending"
+    },
+    {
+      "rfc": 1473,
+      "file": "origin/rfc1473.txt",
+      "modules": [
+        "PPP-IP-NCP-MIB"
+      ],
+      "module_count": 1,
+      "area": "ops",
+      "status": "pending"
+    },
+    {
+      "rfc": 1474,
+      "file": "origin/rfc1474.txt",
+      "modules": [
+        "PPP-BRIDGE-NCP-MIB"
+      ],
+      "module_count": 1,
+      "area": "ops",
+      "status": "pending"
+    },
+    {
+      "rfc": 1487,
+      "file": "origin/rfc1487.txt",
+      "modules": [
+        "Lightweight-Directory-Access-Protocol"
+      ],
+      "module_count": 1,
+      "area": "applications",
+      "status": "pending"
+    },
+    {
+      "rfc": 1493,
+      "file": "origin/rfc1493.txt",
+      "modules": [
+        "BRIDGE-MIB"
+      ],
+      "module_count": 1,
+      "area": "ops",
+      "status": "pending"
+    },
+    {
+      "rfc": 1494,
+      "file": "origin/rfc1494.txt",
+      "modules": [
+        "MIME-MHS-MAPPINGS"
+      ],
+      "module_count": 1,
+      "area": "applications",
+      "status": "pending"
+    },
+    {
+      "rfc": 1495,
+      "file": "origin/rfc1495.txt",
+      "modules": [
+        "MIME-MHS"
+      ],
+      "module_count": 1,
+      "area": "applications",
+      "status": "pending"
+    },
+    {
+      "rfc": 1507,
+      "file": "origin/rfc1507.txt",
+      "modules": [
+        "Dass",
+        "GSSAPI",
+        "CCITT"
+      ],
+      "module_count": 3,
+      "area": "security",
+      "status": "pending"
+    },
+    {
+      "rfc": 1508,
+      "file": "origin/rfc1508.txt",
+      "modules": [
+        "GSS-API"
+      ],
+      "module_count": 1,
+      "area": "security",
+      "status": "pending"
+    },
+    {
+      "rfc": 1512,
+      "file": "origin/rfc1512.txt",
+      "modules": [
+        "FDDI-SMT73-MIB"
+      ],
+      "module_count": 1,
+      "area": "ops",
+      "status": "pending"
+    },
+    {
+      "rfc": 1513,
+      "file": "origin/rfc1513.txt",
+      "modules": [
+        "TOKEN-RING-RMON-MIB"
+      ],
+      "module_count": 1,
+      "area": "ops",
+      "status": "pending"
+    },
+    {
+      "rfc": 1514,
+      "file": "origin/rfc1514.txt",
+      "modules": [
+        "HOST-RESOURCES-MIB"
+      ],
+      "module_count": 1,
+      "area": "ops",
+      "status": "pending"
+    },
+    {
+      "rfc": 1515,
+      "file": "origin/rfc1515.txt",
+      "modules": [
+        "MAU-MIB"
+      ],
+      "module_count": 1,
+      "area": "ops",
+      "status": "pending"
+    },
+    {
+      "rfc": 1516,
+      "file": "origin/rfc1516.txt",
+      "modules": [
+        "SNMP-REPEATER-MIB"
+      ],
+      "module_count": 1,
+      "area": "ops",
+      "status": "pending"
+    },
+    {
+      "rfc": 1525,
+      "file": "origin/rfc1525.txt",
+      "modules": [
+        "SOURCE-ROUTING-MIB"
+      ],
+      "module_count": 1,
+      "area": "ops",
+      "status": "pending"
+    },
+    {
+      "rfc": 1559,
+      "file": "origin/rfc1559.txt",
+      "modules": [
+        "DECNET-PHIV-MIB"
+      ],
+      "module_count": 1,
+      "area": "ops",
+      "status": "pending"
+    },
+    {
+      "rfc": 1565,
+      "file": "origin/rfc1565.txt",
+      "modules": [
+        "APPLICATION-MIB"
+      ],
+      "module_count": 1,
+      "area": "ops",
+      "status": "pending"
+    },
+    {
+      "rfc": 1566,
+      "file": "origin/rfc1566.txt",
+      "modules": [
+        "MTA-MIB"
+      ],
+      "module_count": 1,
+      "area": "ops",
+      "status": "pending"
+    },
+    {
+      "rfc": 1567,
+      "file": "origin/rfc1567.txt",
+      "modules": [
+        "DSA-MIB"
+      ],
+      "module_count": 1,
+      "area": "ops",
+      "status": "pending"
+    },
+    {
+      "rfc": 1573,
+      "file": "origin/rfc1573.txt",
+      "modules": [
+        "IANAifType-MIB",
+        "IF-MIB"
+      ],
+      "module_count": 2,
+      "area": "ops",
+      "status": "pending"
+    },
+    {
+      "rfc": 1592,
+      "file": "origin/rfc1592.txt",
+      "modules": [
+        "DPI20-MIB"
+      ],
+      "module_count": 1,
+      "area": "ops",
+      "status": "pending"
+    },
+    {
+      "rfc": 1593,
+      "file": "origin/rfc1593.txt",
+      "modules": [
+        "IBM-6611-APPN-MIB"
+      ],
+      "module_count": 1,
+      "area": "ops",
+      "status": "pending"
+    },
+    {
+      "rfc": 1595,
+      "file": "origin/rfc1595.txt",
+      "modules": [
+        "SONET-MIB"
+      ],
+      "module_count": 1,
+      "area": "ops",
+      "status": "pending"
+    },
+    {
+      "rfc": 1596,
+      "file": "origin/rfc1596.txt",
+      "modules": [
+        "FRNETSERV-MIB"
+      ],
+      "module_count": 1,
+      "area": "ops",
+      "status": "pending"
+    },
+    {
+      "rfc": 1604,
+      "file": "origin/rfc1604.txt",
+      "modules": [
+        "FRNETSERV-MIB"
+      ],
+      "module_count": 1,
+      "area": "ops",
+      "status": "pending"
+    },
+    {
+      "rfc": 1611,
+      "file": "origin/rfc1611.txt",
+      "modules": [
+        "DNS-SERVER-MIB"
+      ],
+      "module_count": 1,
+      "area": "ops",
+      "status": "pending"
+    },
+    {
+      "rfc": 1612,
+      "file": "origin/rfc1612.txt",
+      "modules": [
+        "DNS-RESOLVER-MIB"
+      ],
+      "module_count": 1,
+      "area": "ops",
+      "status": "pending"
+    },
+    {
+      "rfc": 1623,
+      "file": "origin/rfc1623.txt",
+      "modules": [
+        "EtherLike-MIB"
+      ],
+      "module_count": 1,
+      "area": "ops",
+      "status": "pending"
+    },
+    {
+      "rfc": 1628,
+      "file": "origin/rfc1628.txt",
+      "modules": [
+        "UPS-MIB"
+      ],
+      "module_count": 1,
+      "area": "ops",
+      "status": "pending"
+    },
+    {
+      "rfc": 1643,
+      "file": "origin/rfc1643.txt",
+      "modules": [
+        "EtherLike-MIB"
+      ],
+      "module_count": 1,
+      "area": "ops",
+      "status": "pending"
+    },
+    {
+      "rfc": 1650,
+      "file": "origin/rfc1650.txt",
+      "modules": [
+        "EtherLike-MIB"
+      ],
+      "module_count": 1,
+      "area": "ops",
+      "status": "pending"
+    },
+    {
+      "rfc": 1657,
+      "file": "origin/rfc1657.txt",
+      "modules": [
+        "BGP4-MIB"
+      ],
+      "module_count": 1,
+      "area": "ops",
+      "status": "pending"
+    },
+    {
+      "rfc": 1658,
+      "file": "origin/rfc1658.txt",
+      "modules": [
+        "CHARACTER-MIB"
+      ],
+      "module_count": 1,
+      "area": "ops",
+      "status": "pending"
+    },
+    {
+      "rfc": 1659,
+      "file": "origin/rfc1659.txt",
+      "modules": [
+        "RS-232-MIB"
+      ],
+      "module_count": 1,
+      "area": "ops",
+      "status": "pending"
+    },
+    {
+      "rfc": 1660,
+      "file": "origin/rfc1660.txt",
+      "modules": [
+        "PARALLEL-MIB"
+      ],
+      "module_count": 1,
+      "area": "ops",
+      "status": "pending"
+    },
+    {
+      "rfc": 1665,
+      "file": "origin/rfc1665.txt",
+      "modules": [
+        "SNA-NAU-MIB"
+      ],
+      "module_count": 1,
+      "area": "ops",
+      "status": "pending"
+    },
+    {
+      "rfc": 1666,
+      "file": "origin/rfc1666.txt",
+      "modules": [
+        "SNA-NAU-MIB"
+      ],
+      "module_count": 1,
+      "area": "ops",
+      "status": "pending"
+    },
+    {
+      "rfc": 1694,
+      "file": "origin/rfc1694.txt",
+      "modules": [
+        "SIP-MIB"
+      ],
+      "module_count": 1,
+      "area": "ops",
+      "status": "pending"
+    },
+    {
+      "rfc": 1695,
+      "file": "origin/rfc1695.txt",
+      "modules": [
+        "ATM-MIB"
+      ],
+      "module_count": 1,
+      "area": "ops",
+      "status": "pending"
+    },
+    {
+      "rfc": 1696,
+      "file": "origin/rfc1696.txt",
+      "modules": [
+        "Modem-MIB"
+      ],
+      "module_count": 1,
+      "area": "ops",
+      "status": "pending"
+    },
+    {
+      "rfc": 1697,
+      "file": "origin/rfc1697.txt",
+      "modules": [
+        "RDBMS-MIB"
+      ],
+      "module_count": 1,
+      "area": "ops",
+      "status": "pending"
+    },
+    {
+      "rfc": 1724,
+      "file": "origin/rfc1724.txt",
+      "modules": [
+        "RIPv2-MIB"
+      ],
+      "module_count": 1,
+      "area": "ops",
+      "status": "pending"
+    },
+    {
+      "rfc": 1742,
+      "file": "origin/rfc1742.txt",
+      "modules": [
+        "APPLETALK-MIB"
+      ],
+      "module_count": 1,
+      "area": "ops",
+      "status": "pending"
+    },
+    {
+      "rfc": 1743,
+      "file": "origin/rfc1743.txt",
+      "modules": [
+        "TOKENRING-MIB"
+      ],
+      "module_count": 1,
+      "area": "ops",
+      "status": "pending"
+    },
+    {
+      "rfc": 1747,
+      "file": "origin/rfc1747.txt",
+      "modules": [
+        "SNA-SDLC-MIB"
+      ],
+      "module_count": 1,
+      "area": "ops",
+      "status": "pending"
+    },
+    {
+      "rfc": 1748,
+      "file": "origin/rfc1748.txt",
+      "modules": [
+        "TOKENRING-MIB"
+      ],
+      "module_count": 1,
+      "area": "ops",
+      "status": "pending"
+    },
+    {
+      "rfc": 1749,
+      "file": "origin/rfc1749.txt",
+      "modules": [
+        "TOKENRING-STATION-SR-MIB"
+      ],
+      "module_count": 1,
+      "area": "ops",
+      "status": "pending"
+    },
+    {
+      "rfc": 1757,
+      "file": "origin/rfc1757.txt",
+      "modules": [
+        "RMON-MIB"
+      ],
+      "module_count": 1,
+      "area": "ops",
+      "status": "pending"
+    },
+    {
+      "rfc": 1759,
+      "file": "origin/rfc1759.txt",
+      "modules": [
+        "Printer-MIB"
+      ],
+      "module_count": 1,
+      "area": "ops",
+      "status": "pending"
+    },
+    {
+      "rfc": 1777,
+      "file": "origin/rfc1777.txt",
+      "modules": [
+        "Lightweight-Directory-Access-Protocol"
+      ],
+      "module_count": 1,
+      "area": "applications",
+      "status": "pending"
+    },
+    {
+      "rfc": 1792,
+      "file": "origin/rfc1792.txt",
+      "modules": [
+        "TCPIPX-MIB"
+      ],
+      "module_count": 1,
+      "area": "ops",
+      "status": "pending"
+    },
+    {
+      "rfc": 1801,
+      "file": "origin/rfc1801.txt",
+      "modules": [
+        "MHS-DS-Definitions"
+      ],
+      "module_count": 1,
+      "area": "uncategorized",
+      "status": "pending"
+    },
+    {
+      "rfc": 1850,
+      "file": "origin/rfc1850.txt",
+      "modules": [
+        "OSPF-MIB",
+        "OSPF-TRAP-MIB"
+      ],
+      "module_count": 2,
+      "area": "ops",
+      "status": "pending"
+    },
+    {
+      "rfc": 1901,
+      "file": "origin/rfc1901.txt",
+      "modules": [
+        "COMMUNITY-BASED-SNMPv2"
+      ],
+      "module_count": 1,
+      "area": "ops",
+      "status": "pending"
+    },
+    {
+      "rfc": 1902,
+      "file": "origin/rfc1902.txt",
+      "modules": [
+        "SNMPv2-SMI",
+        "FIZBIN-MIB"
+      ],
+      "module_count": 2,
+      "area": "ops",
+      "status": "pending"
+    },
+    {
+      "rfc": 1903,
+      "file": "origin/rfc1903.txt",
+      "modules": [
+        "SNMPv2-TC"
+      ],
+      "module_count": 1,
+      "area": "ops",
+      "status": "pending"
+    },
+    {
+      "rfc": 1904,
+      "file": "origin/rfc1904.txt",
+      "modules": [
+        "SNMPv2-CONF"
+      ],
+      "module_count": 1,
+      "area": "ops",
+      "status": "pending"
+    },
+    {
+      "rfc": 1905,
+      "file": "origin/rfc1905.txt",
+      "modules": [
+        "SNMPv2-PDU"
+      ],
+      "module_count": 1,
+      "area": "ops",
+      "status": "pending"
+    },
+    {
+      "rfc": 1906,
+      "file": "origin/rfc1906.txt",
+      "modules": [
+        "SNMPv2-TM"
+      ],
+      "module_count": 1,
+      "area": "ops",
+      "status": "pending"
+    },
+    {
+      "rfc": 1907,
+      "file": "origin/rfc1907.txt",
+      "modules": [
+        "SNMPv2-MIB"
+      ],
+      "module_count": 1,
+      "area": "ops",
+      "status": "pending"
+    },
+    {
+      "rfc": 1910,
+      "file": "origin/rfc1910.txt",
+      "modules": [
+        "SNMPv2-USEC-MIB"
+      ],
+      "module_count": 1,
+      "area": "ops",
+      "status": "pending"
+    },
+    {
+      "rfc": 2006,
+      "file": "origin/rfc2006.txt",
+      "modules": [
+        "MIP-MIB"
+      ],
+      "module_count": 1,
+      "area": "ops",
+      "status": "pending"
+    },
+    {
+      "rfc": 2011,
+      "file": "origin/rfc2011.txt",
+      "modules": [
+        "IP-MIB"
+      ],
+      "module_count": 1,
+      "area": "ops",
+      "status": "pending"
+    },
+    {
+      "rfc": 2012,
+      "file": "origin/rfc2012.txt",
+      "modules": [
+        "TCP-MIB"
+      ],
+      "module_count": 1,
+      "area": "ops",
+      "status": "pending"
+    },
+    {
+      "rfc": 2013,
+      "file": "origin/rfc2013.txt",
+      "modules": [
+        "UDP-MIB"
+      ],
+      "module_count": 1,
+      "area": "ops",
+      "status": "pending"
+    },
+    {
+      "rfc": 2020,
+      "file": "origin/rfc2020.txt",
+      "modules": [
+        "DOT12-IF-MIB"
+      ],
+      "module_count": 1,
+      "area": "ops",
+      "status": "pending"
+    },
+    {
+      "rfc": 2021,
+      "file": "origin/rfc2021.txt",
+      "modules": [
+        "RMON2-MIB"
+      ],
+      "module_count": 1,
+      "area": "ops",
+      "status": "pending"
+    },
+    {
+      "rfc": 2024,
+      "file": "origin/rfc2024.txt",
+      "modules": [
+        "DLSW-MIB"
+      ],
+      "module_count": 1,
+      "area": "ops",
+      "status": "pending"
+    },
+    {
+      "rfc": 2025,
+      "file": "origin/rfc2025.txt",
+      "modules": [
+        "SpkmGssTokens"
+      ],
+      "module_count": 1,
+      "area": "security",
+      "status": "pending"
+    },
+    {
+      "rfc": 2037,
+      "file": "origin/rfc2037.txt",
+      "modules": [
+        "ENTITY-MIB"
+      ],
+      "module_count": 1,
+      "area": "ops",
+      "status": "pending"
+    },
+    {
+      "rfc": 2051,
+      "file": "origin/rfc2051.txt",
+      "modules": [
+        "APPC-MIB"
+      ],
+      "module_count": 1,
+      "area": "ops",
+      "status": "pending"
+    },
+    {
+      "rfc": 2064,
+      "file": "origin/rfc2064.txt",
+      "modules": [
+        "FLOW-METER-MIB"
+      ],
+      "module_count": 1,
+      "area": "ops",
+      "status": "pending"
+    },
+    {
+      "rfc": 2078,
+      "file": "origin/rfc2078.txt",
+      "modules": [
+        "GSS-API"
+      ],
+      "module_count": 1,
+      "area": "routing",
+      "status": "pending"
+    },
+    {
+      "rfc": 2096,
+      "file": "origin/rfc2096.txt",
+      "modules": [
+        "IP-FORWARD-MIB"
+      ],
+      "module_count": 1,
+      "area": "ops",
+      "status": "pending"
+    },
+    {
+      "rfc": 2108,
+      "file": "origin/rfc2108.txt",
+      "modules": [
+        "SNMP-REPEATER-MIB"
+      ],
+      "module_count": 1,
+      "area": "ops",
+      "status": "pending"
+    },
+    {
+      "rfc": 2115,
+      "file": "origin/rfc2115.txt",
+      "modules": [
+        "FRAME-RELAY-DTE-MIB"
+      ],
+      "module_count": 1,
+      "area": "ops",
+      "status": "pending"
+    },
+    {
+      "rfc": 2127,
+      "file": "origin/rfc2127.txt",
+      "modules": [
+        "ISDN-MIB"
+      ],
+      "module_count": 1,
+      "area": "ops",
+      "status": "pending"
+    },
+    {
+      "rfc": 2128,
+      "file": "origin/rfc2128.txt",
+      "modules": [
+        "DIAL-CONTROL-MIB"
+      ],
+      "module_count": 1,
+      "area": "ops",
+      "status": "pending"
+    },
+    {
+      "rfc": 2155,
+      "file": "origin/rfc2155.txt",
+      "modules": [
+        "APPN-MIB"
+      ],
+      "module_count": 1,
+      "area": "ops",
+      "status": "pending"
+    },
+    {
+      "rfc": 2156,
+      "file": "origin/rfc2156.txt",
+      "modules": [
+        "MIXER"
+      ],
+      "module_count": 1,
+      "area": "applications",
+      "status": "pending"
+    },
+    {
+      "rfc": 2157,
+      "file": "origin/rfc2157.txt",
+      "modules": [
+        "MIXER-MAPPINGS"
+      ],
+      "module_count": 1,
+      "area": "applications",
+      "status": "pending"
+    },
+    {
+      "rfc": 2160,
+      "file": "origin/rfc2160.txt",
+      "modules": [
+        "POSTSCRIPT-MAPPINGS"
+      ],
+      "module_count": 1,
+      "area": "applications",
+      "status": "pending"
+    },
+    {
+      "rfc": 2188,
+      "file": "origin/rfc2188.txt",
+      "modules": [
+        "the"
+      ],
+      "module_count": 1,
+      "area": "applications",
+      "status": "pending"
+    },
+    {
+      "rfc": 2206,
+      "file": "origin/rfc2206.txt",
+      "modules": [
+        "RSVP-MIB"
+      ],
+      "module_count": 1,
+      "area": "ops",
+      "status": "pending"
+    },
+    {
+      "rfc": 2213,
+      "file": "origin/rfc2213.txt",
+      "modules": [
+        "INTEGRATED-SERVICES-MIB"
+      ],
+      "module_count": 1,
+      "area": "ops",
+      "status": "pending"
+    },
+    {
+      "rfc": 2214,
+      "file": "origin/rfc2214.txt",
+      "modules": [
+        "INTEGRATED-SERVICES-GUARANTEED-MIB"
+      ],
+      "module_count": 1,
+      "area": "ops",
+      "status": "pending"
+    },
+    {
+      "rfc": 2232,
+      "file": "origin/rfc2232.txt",
+      "modules": [
+        "APPN-DLUR-MIB"
+      ],
+      "module_count": 1,
+      "area": "ops",
+      "status": "pending"
+    },
+    {
+      "rfc": 2233,
+      "file": "origin/rfc2233.txt",
+      "modules": [
+        "IF-MIB"
+      ],
+      "module_count": 1,
+      "area": "ops",
+      "status": "pending"
+    },
+    {
+      "rfc": 2238,
+      "file": "origin/rfc2238.txt",
+      "modules": [
+        "HPR-MIB"
+      ],
+      "module_count": 1,
+      "area": "ops",
+      "status": "pending"
+    },
+    {
+      "rfc": 2239,
+      "file": "origin/rfc2239.txt",
+      "modules": [
+        "MAU-MIB"
+      ],
+      "module_count": 1,
+      "area": "ops",
+      "status": "pending"
+    },
+    {
+      "rfc": 2248,
+      "file": "origin/rfc2248.txt",
+      "modules": [
+        "NETWORK-SERVICES-MIB"
+      ],
+      "module_count": 1,
+      "area": "ops",
+      "status": "pending"
+    },
+    {
+      "rfc": 2249,
+      "file": "origin/rfc2249.txt",
+      "modules": [
+        "MTA-MIB"
+      ],
+      "module_count": 1,
+      "area": "ops",
+      "status": "pending"
+    },
+    {
+      "rfc": 2261,
+      "file": "origin/rfc2261.txt",
+      "modules": [
+        "SNMP-FRAMEWORK-MIB"
+      ],
+      "module_count": 1,
+      "area": "ops",
+      "status": "pending"
+    },
+    {
+      "rfc": 2262,
+      "file": "origin/rfc2262.txt",
+      "modules": [
+        "SNMP-MPD-MIB",
+        "SNMPv3MessageSyntax"
+      ],
+      "module_count": 2,
+      "area": "ops",
+      "status": "pending"
+    },
+    {
+      "rfc": 2263,
+      "file": "origin/rfc2263.txt",
+      "modules": [
+        "SNMP-TARGET-MIB",
+        "SNMP-NOTIFICATION-MIB",
+        "SNMP-PROXY-MIB"
+      ],
+      "module_count": 3,
+      "area": "ops",
+      "status": "pending"
+    },
+    {
+      "rfc": 2264,
+      "file": "origin/rfc2264.txt",
+      "modules": [
+        "USMSecurityParametersSyntax",
+        "SNMP-USER-BASED-SM-MIB"
+      ],
+      "module_count": 2,
+      "area": "ops",
+      "status": "pending"
+    },
+    {
+      "rfc": 2265,
+      "file": "origin/rfc2265.txt",
+      "modules": [
+        "SNMP-VIEW-BASED-ACM-MIB"
+      ],
+      "module_count": 1,
+      "area": "ops",
+      "status": "pending"
+    },
+    {
+      "rfc": 2266,
+      "file": "origin/rfc2266.txt",
+      "modules": [
+        "DOT12-RPTR-MIB"
+      ],
+      "module_count": 1,
+      "area": "ops",
+      "status": "pending"
+    },
+    {
+      "rfc": 2271,
+      "file": "origin/rfc2271.txt",
+      "modules": [
+        "SNMP-FRAMEWORK-MIB"
+      ],
+      "module_count": 1,
+      "area": "ops",
+      "status": "pending"
+    },
+    {
+      "rfc": 2272,
+      "file": "origin/rfc2272.txt",
+      "modules": [
+        "SNMP-MPD-MIB",
+        "SNMPv3MessageSyntax"
+      ],
+      "module_count": 2,
+      "area": "ops",
+      "status": "pending"
+    },
+    {
+      "rfc": 2273,
+      "file": "origin/rfc2273.txt",
+      "modules": [
+        "SNMP-TARGET-MIB",
+        "SNMP-NOTIFICATION-MIB",
+        "SNMP-PROXY-MIB"
+      ],
+      "module_count": 3,
+      "area": "ops",
+      "status": "pending"
+    },
+    {
+      "rfc": 2274,
+      "file": "origin/rfc2274.txt",
+      "modules": [
+        "USMSecurityParametersSyntax",
+        "SNMP-USER-BASED-SM-MIB"
+      ],
+      "module_count": 2,
+      "area": "ops",
+      "status": "pending"
+    },
+    {
+      "rfc": 2275,
+      "file": "origin/rfc2275.txt",
+      "modules": [
+        "SNMP-VIEW-BASED-ACM-MIB"
+      ],
+      "module_count": 1,
+      "area": "ops",
+      "status": "pending"
+    },
+    {
+      "rfc": 2287,
+      "file": "origin/rfc2287.txt",
+      "modules": [
+        "SYSAPPL-MIB"
+      ],
+      "module_count": 1,
+      "area": "ops",
+      "status": "pending"
+    },
+    {
+      "rfc": 2320,
+      "file": "origin/rfc2320.txt",
+      "modules": [
+        "IPOA-MIB"
+      ],
+      "module_count": 1,
+      "area": "ops",
+      "status": "pending"
+    },
+    {
+      "rfc": 2325,
+      "file": "origin/rfc2325.txt",
+      "modules": [
+        "COFFEE-POT-MIB"
+      ],
+      "module_count": 1,
+      "area": "ops",
+      "status": "pending"
+    },
+    {
+      "rfc": 2358,
+      "file": "origin/rfc2358.txt",
+      "modules": [
+        "EtherLike-MIB"
+      ],
+      "module_count": 1,
+      "area": "ops",
+      "status": "pending"
+    },
+    {
+      "rfc": 2366,
+      "file": "origin/rfc2366.txt",
+      "modules": [
+        "IPATM-IPMC-MIB"
+      ],
+      "module_count": 1,
+      "area": "ops",
+      "status": "pending"
+    },
+    {
+      "rfc": 2417,
+      "file": "origin/rfc2417.txt",
+      "modules": [
+        "IPATM-IPMC-MIB"
+      ],
+      "module_count": 1,
+      "area": "ops",
+      "status": "pending"
+    },
+    {
+      "rfc": 2452,
+      "file": "origin/rfc2452.txt",
+      "modules": [
+        "IPV6-TCP-MIB"
+      ],
+      "module_count": 1,
+      "area": "internet",
+      "status": "pending"
+    },
+    {
+      "rfc": 2454,
+      "file": "origin/rfc2454.txt",
+      "modules": [
+        "IPV6-UDP-MIB"
+      ],
+      "module_count": 1,
+      "area": "internet",
+      "status": "pending"
+    },
+    {
+      "rfc": 2455,
+      "file": "origin/rfc2455.txt",
+      "modules": [
+        "APPN-MIB"
+      ],
+      "module_count": 1,
+      "area": "ops",
+      "status": "pending"
+    },
+    {
+      "rfc": 2456,
+      "file": "origin/rfc2456.txt",
+      "modules": [
+        "APPN-TRAP-MIB"
+      ],
+      "module_count": 1,
+      "area": "ops",
+      "status": "pending"
+    },
+    {
+      "rfc": 2457,
+      "file": "origin/rfc2457.txt",
+      "modules": [
+        "EBN-MIB"
+      ],
+      "module_count": 1,
+      "area": "ops",
+      "status": "pending"
+    },
+    {
+      "rfc": 2459,
+      "file": "origin/rfc2459.txt",
+      "modules": [
+        "PKIX1Explicit88",
+        "PKIX1Implicit88",
+        "PKIX1Explicit93",
+        "PKIX1Implicit93"
+      ],
+      "module_count": 4,
+      "area": "security",
+      "status": "pending"
+    },
+    {
+      "rfc": 2465,
+      "file": "origin/rfc2465.txt",
+      "modules": [
+        "IPV6-TC",
+        "IPV6-MIB"
+      ],
+      "module_count": 2,
+      "area": "ops",
+      "status": "pending"
+    },
+    {
+      "rfc": 2466,
+      "file": "origin/rfc2466.txt",
+      "modules": [
+        "IPV6-ICMP-MIB"
+      ],
+      "module_count": 1,
+      "area": "ops",
+      "status": "pending"
+    },
+    {
+      "rfc": 2479,
+      "file": "origin/rfc2479.txt",
+      "modules": [
+        "IDUP-GSS-API"
+      ],
+      "module_count": 1,
+      "area": "applications",
+      "status": "pending"
+    },
+    {
+      "rfc": 2493,
+      "file": "origin/rfc2493.txt",
+      "modules": [
+        "PerfHist-TC-MIB"
+      ],
+      "module_count": 1,
+      "area": "ops",
+      "status": "pending"
+    },
+    {
+      "rfc": 2494,
+      "file": "origin/rfc2494.txt",
+      "modules": [
+        "DS0-MIB",
+        "DS0BUNDLE-MIB"
+      ],
+      "module_count": 2,
+      "area": "ops",
+      "status": "pending"
+    },
+    {
+      "rfc": 2495,
+      "file": "origin/rfc2495.txt",
+      "modules": [
+        "DS1-MIB"
+      ],
+      "module_count": 1,
+      "area": "ops",
+      "status": "pending"
+    },
+    {
+      "rfc": 2496,
+      "file": "origin/rfc2496.txt",
+      "modules": [
+        "DS3-MIB"
+      ],
+      "module_count": 1,
+      "area": "ops",
+      "status": "pending"
+    },
+    {
+      "rfc": 2510,
+      "file": "origin/rfc2510.txt",
+      "modules": [
+        "PKIXCMP"
+      ],
+      "module_count": 1,
+      "area": "security",
+      "status": "pending"
+    },
+    {
+      "rfc": 2511,
+      "file": "origin/rfc2511.txt",
+      "modules": [
+        "CRMF"
+      ],
+      "module_count": 1,
+      "area": "applications",
+      "status": "pending"
+    },
+    {
+      "rfc": 2512,
+      "file": "origin/rfc2512.txt",
+      "modules": [
+        "ATM-ACCOUNTING-INFORMATION-MIB"
+      ],
+      "module_count": 1,
+      "area": "ops",
+      "status": "pending"
+    },
+    {
+      "rfc": 2513,
+      "file": "origin/rfc2513.txt",
+      "modules": [
+        "ACCOUNTING-CONTROL-MIB"
+      ],
+      "module_count": 1,
+      "area": "ops",
+      "status": "pending"
+    },
+    {
+      "rfc": 2514,
+      "file": "origin/rfc2514.txt",
+      "modules": [
+        "ATM-TC-MIB"
+      ],
+      "module_count": 1,
+      "area": "ops",
+      "status": "pending"
+    },
+    {
+      "rfc": 2515,
+      "file": "origin/rfc2515.txt",
+      "modules": [
+        "ATM-MIB"
+      ],
+      "module_count": 1,
+      "area": "ops",
+      "status": "pending"
+    },
+    {
+      "rfc": 2524,
+      "file": "origin/rfc2524.txt",
+      "modules": [
+        "EMSD-SubmissionAndDeliveryProtocol",
+        "EMSD-InterpersonalMessaging1995"
+      ],
+      "module_count": 2,
+      "area": "applications",
+      "status": "pending"
+    },
+    {
+      "rfc": 2558,
+      "file": "origin/rfc2558.txt",
+      "modules": [
+        "SONET-MIB"
+      ],
+      "module_count": 1,
+      "area": "ops",
+      "status": "pending"
+    },
+    {
+      "rfc": 2560,
+      "file": "origin/rfc2560.txt",
+      "modules": [
+        "OCSP"
+      ],
+      "module_count": 1,
+      "area": "security",
+      "status": "pending"
+    },
+    {
+      "rfc": 2561,
+      "file": "origin/rfc2561.txt",
+      "modules": [
+        "TN3270E-MIB"
+      ],
+      "module_count": 1,
+      "area": "ops",
+      "status": "pending"
+    },
+    {
+      "rfc": 2562,
+      "file": "origin/rfc2562.txt",
+      "modules": [
+        "TN3270E-RT-MIB"
+      ],
+      "module_count": 1,
+      "area": "ops",
+      "status": "pending"
+    },
+    {
+      "rfc": 2564,
+      "file": "origin/rfc2564.txt",
+      "modules": [
+        "APPLICATION-MIB"
+      ],
+      "module_count": 1,
+      "area": "ops",
+      "status": "pending"
+    },
+    {
+      "rfc": 2571,
+      "file": "origin/rfc2571.txt",
+      "modules": [
+        "SNMP-FRAMEWORK-MIB"
+      ],
+      "module_count": 1,
+      "area": "ops",
+      "status": "pending"
+    },
+    {
+      "rfc": 2572,
+      "file": "origin/rfc2572.txt",
+      "modules": [
+        "SNMP-MPD-MIB",
+        "SNMPv3MessageSyntax"
+      ],
+      "module_count": 2,
+      "area": "ops",
+      "status": "pending"
+    },
+    {
+      "rfc": 2573,
+      "file": "origin/rfc2573.txt",
+      "modules": [
+        "SNMP-TARGET-MIB",
+        "SNMP-NOTIFICATION-MIB",
+        "SNMP-PROXY-MIB"
+      ],
+      "module_count": 3,
+      "area": "ops",
+      "status": "pending"
+    },
+    {
+      "rfc": 2574,
+      "file": "origin/rfc2574.txt",
+      "modules": [
+        "USMSecurityParametersSyntax",
+        "SNMP-USER-BASED-SM-MIB"
+      ],
+      "module_count": 2,
+      "area": "ops",
+      "status": "pending"
+    },
+    {
+      "rfc": 2575,
+      "file": "origin/rfc2575.txt",
+      "modules": [
+        "SNMP-VIEW-BASED-ACM-MIB"
+      ],
+      "module_count": 1,
+      "area": "ops",
+      "status": "pending"
+    },
+    {
+      "rfc": 2576,
+      "file": "origin/rfc2576.txt",
+      "modules": [
+        "SNMP-COMMUNITY-MIB"
+      ],
+      "module_count": 1,
+      "area": "ops",
+      "status": "pending"
+    },
+    {
+      "rfc": 2578,
+      "file": "origin/rfc2578.txt",
+      "modules": [
+        "SNMPv2-SMI",
+        "FIZBIN-MIB"
+      ],
+      "module_count": 2,
+      "area": "ops",
+      "status": "pending"
+    },
+    {
+      "rfc": 2579,
+      "file": "origin/rfc2579.txt",
+      "modules": [
+        "SNMPv2-TC"
+      ],
+      "module_count": 1,
+      "area": "ops",
+      "status": "pending"
+    },
+    {
+      "rfc": 2580,
+      "file": "origin/rfc2580.txt",
+      "modules": [
+        "SNMPv2-CONF"
+      ],
+      "module_count": 1,
+      "area": "ops",
+      "status": "pending"
+    },
+    {
+      "rfc": 2584,
+      "file": "origin/rfc2584.txt",
+      "modules": [
+        "HPR-IP-MIB"
+      ],
+      "module_count": 1,
+      "area": "ops",
+      "status": "pending"
+    },
+    {
+      "rfc": 2591,
+      "file": "origin/rfc2591.txt",
+      "modules": [
+        "DISMAN-SCHEDULE-MIB"
+      ],
+      "module_count": 1,
+      "area": "ops",
+      "status": "pending"
+    },
+    {
+      "rfc": 2592,
+      "file": "origin/rfc2592.txt",
+      "modules": [
+        "DISMAN-SCRIPT-MIB"
+      ],
+      "module_count": 1,
+      "area": "ops",
+      "status": "pending"
+    },
+    {
+      "rfc": 2594,
+      "file": "origin/rfc2594.txt",
+      "modules": [
+        "WWW-MIB"
+      ],
+      "module_count": 1,
+      "area": "ops",
+      "status": "pending"
+    },
+    {
+      "rfc": 2605,
+      "file": "origin/rfc2605.txt",
+      "modules": [
+        "DIRECTORY-SERVER-MIB"
+      ],
+      "module_count": 1,
+      "area": "ops",
+      "status": "pending"
+    },
+    {
+      "rfc": 2613,
+      "file": "origin/rfc2613.txt",
+      "modules": [
+        "SMON-MIB"
+      ],
+      "module_count": 1,
+      "area": "ops",
+      "status": "pending"
+    },
+    {
+      "rfc": 2618,
+      "file": "origin/rfc2618.txt",
+      "modules": [
+        "RADIUS-AUTH-CLIENT-MIB"
+      ],
+      "module_count": 1,
+      "area": "ops",
+      "status": "pending"
+    },
+    {
+      "rfc": 2619,
+      "file": "origin/rfc2619.txt",
+      "modules": [
+        "RADIUS-AUTH-SERVER-MIB"
+      ],
+      "module_count": 1,
+      "area": "ops",
+      "status": "pending"
+    },
+    {
+      "rfc": 2620,
+      "file": "origin/rfc2620.txt",
+      "modules": [
+        "RADIUS-ACC-CLIENT-MIB"
+      ],
+      "module_count": 1,
+      "area": "ops",
+      "status": "pending"
+    },
+    {
+      "rfc": 2621,
+      "file": "origin/rfc2621.txt",
+      "modules": [
+        "RADIUS-ACC-SERVER-MIB"
+      ],
+      "module_count": 1,
+      "area": "ops",
+      "status": "pending"
+    },
+    {
+      "rfc": 2630,
+      "file": "origin/rfc2630.txt",
+      "modules": [
+        "CryptographicMessageSyntax"
+      ],
+      "module_count": 1,
+      "area": "security",
+      "status": "pending"
+    },
+    {
+      "rfc": 2633,
+      "file": "origin/rfc2633.txt",
+      "modules": [
+        "SecureMimeMessageV3"
+      ],
+      "module_count": 1,
+      "area": "security",
+      "status": "pending"
+    },
+    {
+      "rfc": 2634,
+      "file": "origin/rfc2634.txt",
+      "modules": [
+        "ExtendedSecurityServices"
+      ],
+      "module_count": 1,
+      "area": "security",
+      "status": "pending"
+    },
+    {
+      "rfc": 2649,
+      "file": "origin/rfc2649.txt",
+      "modules": [
+        "SIGNEDOPERATIONS"
+      ],
+      "module_count": 1,
+      "area": "applications",
+      "status": "pending"
+    },
+    {
+      "rfc": 2662,
+      "file": "origin/rfc2662.txt",
+      "modules": [
+        "ADSL-TC-MIB",
+        "ADSL-LINE-MIB"
+      ],
+      "module_count": 2,
+      "area": "ops",
+      "status": "pending"
+    },
+    {
+      "rfc": 2665,
+      "file": "origin/rfc2665.txt",
+      "modules": [
+        "EtherLike-MIB"
+      ],
+      "module_count": 1,
+      "area": "ops",
+      "status": "pending"
+    },
+    {
+      "rfc": 2666,
+      "file": "origin/rfc2666.txt",
+      "modules": [
+        "ETHER-CHIPSET-MIB"
+      ],
+      "module_count": 1,
+      "area": "ops",
+      "status": "pending"
+    },
+    {
+      "rfc": 2667,
+      "file": "origin/rfc2667.txt",
+      "modules": [
+        "TUNNEL-MIB"
+      ],
+      "module_count": 1,
+      "area": "ops",
+      "status": "pending"
+    },
+    {
+      "rfc": 2668,
+      "file": "origin/rfc2668.txt",
+      "modules": [
+        "MAU-MIB"
+      ],
+      "module_count": 1,
+      "area": "ops",
+      "status": "pending"
+    },
+    {
+      "rfc": 2669,
+      "file": "origin/rfc2669.txt",
+      "modules": [
+        "DOCS-CABLE-DEVICE-MIB"
+      ],
+      "module_count": 1,
+      "area": "ops",
+      "status": "pending"
+    },
+    {
+      "rfc": 2670,
+      "file": "origin/rfc2670.txt",
+      "modules": [
+        "DOCS-IF-MIB"
+      ],
+      "module_count": 1,
+      "area": "ops",
+      "status": "pending"
+    },
+    {
+      "rfc": 2674,
+      "file": "origin/rfc2674.txt",
+      "modules": [
+        "P-BRIDGE-MIB",
+        "Q-BRIDGE-MIB"
+      ],
+      "module_count": 2,
+      "area": "ops",
+      "status": "pending"
+    },
+    {
+      "rfc": 2677,
+      "file": "origin/rfc2677.txt",
+      "modules": [
+        "NHRP-MIB"
+      ],
+      "module_count": 1,
+      "area": "ops",
+      "status": "pending"
+    },
+    {
+      "rfc": 2707,
+      "file": "origin/rfc2707.txt",
+      "modules": [
+        "Job-Monitoring-MIB"
+      ],
+      "module_count": 1,
+      "area": "ops",
+      "status": "pending"
+    },
+    {
+      "rfc": 2720,
+      "file": "origin/rfc2720.txt",
+      "modules": [
+        "FLOW-METER-MIB"
+      ],
+      "module_count": 1,
+      "area": "ops",
+      "status": "pending"
+    },
+    {
+      "rfc": 2737,
+      "file": "origin/rfc2737.txt",
+      "modules": [
+        "ENTITY-MIB"
+      ],
+      "module_count": 1,
+      "area": "ops",
+      "status": "pending"
+    },
+    {
+      "rfc": 2742,
+      "file": "origin/rfc2742.txt",
+      "modules": [
+        "AGENTX-MIB"
+      ],
+      "module_count": 1,
+      "area": "ops",
+      "status": "pending"
+    },
+    {
+      "rfc": 2743,
+      "file": "origin/rfc2743.txt",
+      "modules": [
+        "GSS-API"
+      ],
+      "module_count": 1,
+      "area": "routing",
+      "status": "pending"
+    },
+    {
+      "rfc": 2758,
+      "file": "origin/rfc2758.txt",
+      "modules": [
+        "SLAPM-MIB"
+      ],
+      "module_count": 1,
+      "area": "ops",
+      "status": "pending"
+    },
+    {
+      "rfc": 2786,
+      "file": "origin/rfc2786.txt",
+      "modules": [
+        "SNMP-USM-DH-OBJECTS-MIB"
+      ],
+      "module_count": 1,
+      "area": "ops",
+      "status": "pending"
+    },
+    {
+      "rfc": 2787,
+      "file": "origin/rfc2787.txt",
+      "modules": [
+        "VRRP-MIB"
+      ],
+      "module_count": 1,
+      "area": "ops",
+      "status": "pending"
+    },
+    {
+      "rfc": 2788,
+      "file": "origin/rfc2788.txt",
+      "modules": [
+        "NETWORK-SERVICES-MIB"
+      ],
+      "module_count": 1,
+      "area": "ops",
+      "status": "pending"
+    },
+    {
+      "rfc": 2789,
+      "file": "origin/rfc2789.txt",
+      "modules": [
+        "MTA-MIB"
+      ],
+      "module_count": 1,
+      "area": "ops",
+      "status": "pending"
+    },
+    {
+      "rfc": 2790,
+      "file": "origin/rfc2790.txt",
+      "modules": [
+        "HOST-RESOURCES-MIB",
+        "HOST-RESOURCES-TYPES"
+      ],
+      "module_count": 2,
+      "area": "ops",
+      "status": "pending"
+    },
+    {
+      "rfc": 2797,
+      "file": "origin/rfc2797.txt",
+      "modules": [
+        "EnrollmentMessageSyntax"
+      ],
+      "module_count": 1,
+      "area": "security",
+      "status": "pending"
+    },
+    {
+      "rfc": 2819,
+      "file": "origin/rfc2819.txt",
+      "modules": [
+        "RMON-MIB"
+      ],
+      "module_count": 1,
+      "area": "ops",
+      "status": "pending"
+    },
+    {
+      "rfc": 2837,
+      "file": "origin/rfc2837.txt",
+      "modules": [
+        "FIBRE-CHANNEL-FE-MIB"
+      ],
+      "module_count": 1,
+      "area": "ops",
+      "status": "pending"
+    },
+    {
+      "rfc": 2851,
+      "file": "origin/rfc2851.txt",
+      "modules": [
+        "INET-ADDRESS-MIB"
+      ],
+      "module_count": 1,
+      "area": "internet",
+      "status": "pending"
+    },
+    {
+      "rfc": 2856,
+      "file": "origin/rfc2856.txt",
+      "modules": [
+        "HCNUM-TC"
+      ],
+      "module_count": 1,
+      "area": "ops",
+      "status": "pending"
+    },
+    {
+      "rfc": 2863,
+      "file": "origin/rfc2863.txt",
+      "modules": [
+        "IF-MIB"
+      ],
+      "module_count": 1,
+      "area": "ops",
+      "status": "pending"
+    },
+    {
+      "rfc": 2864,
+      "file": "origin/rfc2864.txt",
+      "modules": [
+        "IF-INVERTED-STACK-MIB"
+      ],
+      "module_count": 1,
+      "area": "ops",
+      "status": "pending"
+    },
+    {
+      "rfc": 2875,
+      "file": "origin/rfc2875.txt",
+      "modules": [
+        "DH-Sign"
+      ],
+      "module_count": 1,
+      "area": "security",
+      "status": "pending"
+    },
+    {
+      "rfc": 2885,
+      "file": "origin/rfc2885.txt",
+      "modules": [
+        "MEDIA-GATEWAY-CONTROL"
+      ],
+      "module_count": 1,
+      "area": "realtime",
+      "status": "pending"
+    },
+    {
+      "rfc": 2898,
+      "file": "origin/rfc2898.txt",
+      "modules": [
+        "PKCS5v2-0"
+      ],
+      "module_count": 1,
+      "area": "security",
+      "status": "pending"
+    },
+    {
+      "rfc": 2922,
+      "file": "origin/rfc2922.txt",
+      "modules": [
+        "PTOPO-MIB"
+      ],
+      "module_count": 1,
+      "area": "ops",
+      "status": "pending"
+    },
+    {
+      "rfc": 2925,
+      "file": "origin/rfc2925.txt",
+      "modules": [
+        "DISMAN-PING-MIB",
+        "DISMAN-TRACEROUTE-MIB",
+        "DISMAN-NSLOOKUP-MIB"
+      ],
+      "module_count": 3,
+      "area": "ops",
+      "status": "pending"
+    },
+    {
+      "rfc": 2932,
+      "file": "origin/rfc2932.txt",
+      "modules": [
+        "IPMROUTE-STD-MIB"
+      ],
+      "module_count": 1,
+      "area": "ops",
+      "status": "pending"
+    },
+    {
+      "rfc": 2933,
+      "file": "origin/rfc2933.txt",
+      "modules": [
+        "IGMP-STD-MIB"
+      ],
+      "module_count": 1,
+      "area": "ops",
+      "status": "pending"
+    },
+    {
+      "rfc": 2934,
+      "file": "origin/rfc2934.txt",
+      "modules": [
+        "PIM-MIB"
+      ],
+      "module_count": 1,
+      "area": "ops",
+      "status": "pending"
+    },
+    {
+      "rfc": 2940,
+      "file": "origin/rfc2940.txt",
+      "modules": [
+        "COPS-CLIENT-MIB"
+      ],
+      "module_count": 1,
+      "area": "ops",
+      "status": "pending"
+    },
+    {
+      "rfc": 2954,
+      "file": "origin/rfc2954.txt",
+      "modules": [
+        "FRNETSERV-MIB"
+      ],
+      "module_count": 1,
+      "area": "ops",
+      "status": "pending"
+    },
+    {
+      "rfc": 2955,
+      "file": "origin/rfc2955.txt",
+      "modules": [
+        "FR-ATM-PVC-SERVICE-IWF-MIB"
+      ],
+      "module_count": 1,
+      "area": "ops",
+      "status": "pending"
+    },
+    {
+      "rfc": 2959,
+      "file": "origin/rfc2959.txt",
+      "modules": [
+        "RTP-MIB"
+      ],
+      "module_count": 1,
+      "area": "ops",
+      "status": "pending"
+    },
+    {
+      "rfc": 2981,
+      "file": "origin/rfc2981.txt",
+      "modules": [
+        "DISMAN-EVENT-MIB"
+      ],
+      "module_count": 1,
+      "area": "ops",
+      "status": "pending"
+    },
+    {
+      "rfc": 2982,
+      "file": "origin/rfc2982.txt",
+      "modules": [
+        "DISMAN-EXPRESSION-MIB"
+      ],
+      "module_count": 1,
+      "area": "ops",
+      "status": "pending"
+    },
+    {
+      "rfc": 2985,
+      "file": "origin/rfc2985.txt",
+      "modules": [
+        "PKCS-9"
+      ],
+      "module_count": 1,
+      "area": "security",
+      "status": "pending"
+    },
+    {
+      "rfc": 2986,
+      "file": "origin/rfc2986.txt",
+      "modules": [
+        "PKCS-10"
+      ],
+      "module_count": 1,
+      "area": "security",
+      "status": "pending"
+    },
+    {
+      "rfc": 3014,
+      "file": "origin/rfc3014.txt",
+      "modules": [
+        "NOTIFICATION-LOG-MIB"
+      ],
+      "module_count": 1,
+      "area": "ops",
+      "status": "pending"
+    },
+    {
+      "rfc": 3015,
+      "file": "origin/rfc3015.txt",
+      "modules": [
+        "MEDIA-GATEWAY-CONTROL"
+      ],
+      "module_count": 1,
+      "area": "applications",
+      "status": "pending"
+    },
+    {
+      "rfc": 3019,
+      "file": "origin/rfc3019.txt",
+      "modules": [
+        "IPV6-MLD-MIB"
+      ],
+      "module_count": 1,
+      "area": "ops",
+      "status": "pending"
+    },
+    {
+      "rfc": 3020,
+      "file": "origin/rfc3020.txt",
+      "modules": [
+        "FR-MFR-MIB"
+      ],
+      "module_count": 1,
+      "area": "ops",
+      "status": "pending"
+    },
+    {
+      "rfc": 3029,
+      "file": "origin/rfc3029.txt",
+      "modules": [
+        "PKIXDVCS"
+      ],
+      "module_count": 1,
+      "area": "security",
+      "status": "pending"
+    },
+    {
+      "rfc": 3039,
+      "file": "origin/rfc3039.txt",
+      "modules": [
+        "PKIXqualified88",
+        "Santesson"
+      ],
+      "module_count": 2,
+      "area": "security",
+      "status": "pending"
+    },
+    {
+      "rfc": 3055,
+      "file": "origin/rfc3055.txt",
+      "modules": [
+        "PINT-MIB"
+      ],
+      "module_count": 1,
+      "area": "ops",
+      "status": "pending"
+    },
+    {
+      "rfc": 3083,
+      "file": "origin/rfc3083.txt",
+      "modules": [
+        "DOCS-BPI-MIB"
+      ],
+      "module_count": 1,
+      "area": "ops",
+      "status": "pending"
+    },
+    {
+      "rfc": 3125,
+      "file": "origin/rfc3125.txt",
+      "modules": [
+        "ETS-ElectronicSignaturePolicies-88syntax",
+        "ETS-ElectronicSignaturePolicies-97Syntax"
+      ],
+      "module_count": 2,
+      "area": "security",
+      "status": "pending"
+    },
+    {
+      "rfc": 3126,
+      "file": "origin/rfc3126.txt",
+      "modules": [
+        "ETS-ElectronicSignatureFormats-88syntax",
+        "ETS-ElectronicSignatureFormats-97Syntax"
+      ],
+      "module_count": 2,
+      "area": "security",
+      "status": "pending"
+    },
+    {
+      "rfc": 3144,
+      "file": "origin/rfc3144.txt",
+      "modules": [
+        "INTERFACETOPN-MIB"
+      ],
+      "module_count": 1,
+      "area": "ops",
+      "status": "pending"
+    },
+    {
+      "rfc": 3159,
+      "file": "origin/rfc3159.txt",
+      "modules": [
+        "COPS-PR-SPPI",
+        "McCloghrie"
+      ],
+      "module_count": 2,
+      "area": "ops",
+      "status": "pending"
+    },
+    {
+      "rfc": 3161,
+      "file": "origin/rfc3161.txt",
+      "modules": [
+        "PKIXTSP"
+      ],
+      "module_count": 1,
+      "area": "security",
+      "status": "pending"
+    },
+    {
+      "rfc": 3163,
+      "file": "origin/rfc3163.txt",
+      "modules": [
+        "SASL-9798-3-1988",
+        "SASL-9798-3-1997"
+      ],
+      "module_count": 2,
+      "area": "security",
+      "status": "pending"
+    },
+    {
+      "rfc": 3165,
+      "file": "origin/rfc3165.txt",
+      "modules": [
+        "DISMAN-SCRIPT-MIB"
+      ],
+      "module_count": 1,
+      "area": "ops",
+      "status": "pending"
+    },
+    {
+      "rfc": 3176,
+      "file": "origin/rfc3176.txt",
+      "modules": [
+        "SFLOW-MIB"
+      ],
+      "module_count": 1,
+      "area": "ops",
+      "status": "pending"
+    },
+    {
+      "rfc": 3183,
+      "file": "origin/rfc3183.txt",
+      "modules": [
+        "DOMSECSyntax"
+      ],
+      "module_count": 1,
+      "area": "applications",
+      "status": "pending"
+    },
+    {
+      "rfc": 3185,
+      "file": "origin/rfc3185.txt",
+      "modules": [
+        "SMIMERcek"
+      ],
+      "module_count": 1,
+      "area": "security",
+      "status": "pending"
+    },
+    {
+      "rfc": 3201,
+      "file": "origin/rfc3201.txt",
+      "modules": [
+        "CIRCUIT-IF-MIB"
+      ],
+      "module_count": 1,
+      "area": "ops",
+      "status": "pending"
+    },
+    {
+      "rfc": 3202,
+      "file": "origin/rfc3202.txt",
+      "modules": [
+        "FRSLD-MIB"
+      ],
+      "module_count": 1,
+      "area": "ops",
+      "status": "pending"
+    },
+    {
+      "rfc": 3211,
+      "file": "origin/rfc3211.txt",
+      "modules": [
+        "PasswordRecipientInfo-88",
+        "PasswordRecipientInfo-97"
+      ],
+      "module_count": 2,
+      "area": "ops",
+      "status": "pending"
+    },
+    {
+      "rfc": 3231,
+      "file": "origin/rfc3231.txt",
+      "modules": [
+        "DISMAN-SCHEDULE-MIB"
+      ],
+      "module_count": 1,
+      "area": "ops",
+      "status": "pending"
+    },
+    {
+      "rfc": 3273,
+      "file": "origin/rfc3273.txt",
+      "modules": [
+        "HC-RMON-MIB"
+      ],
+      "module_count": 1,
+      "area": "ops",
+      "status": "pending"
+    },
+    {
+      "rfc": 3274,
+      "file": "origin/rfc3274.txt",
+      "modules": [
+        "CompressedDataContent"
+      ],
+      "module_count": 1,
+      "area": "security",
+      "status": "pending"
+    },
+    {
+      "rfc": 3276,
+      "file": "origin/rfc3276.txt",
+      "modules": [
+        "HDSL2-SHDSL-LINE-MIB"
+      ],
+      "module_count": 1,
+      "area": "ops",
+      "status": "pending"
+    },
+    {
+      "rfc": 3279,
+      "file": "origin/rfc3279.txt",
+      "modules": [
+        "PKIX1Algorithms88"
+      ],
+      "module_count": 1,
+      "area": "security",
+      "status": "pending"
+    },
+    {
+      "rfc": 3280,
+      "file": "origin/rfc3280.txt",
+      "modules": [
+        "PKIX1Explicit88",
+        "PKIX1Implicit88"
+      ],
+      "module_count": 2,
+      "area": "security",
+      "status": "pending"
+    },
+    {
+      "rfc": 3281,
+      "file": "origin/rfc3281.txt",
+      "modules": [
+        "PKIXAttributeCertificate"
+      ],
+      "module_count": 1,
+      "area": "security",
+      "status": "pending"
+    },
+    {
+      "rfc": 3287,
+      "file": "origin/rfc3287.txt",
+      "modules": [
+        "DSMON-MIB"
+      ],
+      "module_count": 1,
+      "area": "ops",
+      "status": "pending"
+    },
+    {
+      "rfc": 3289,
+      "file": "origin/rfc3289.txt",
+      "modules": [
+        "DIFFSERV-DSCP-TC",
+        "DIFFSERV-MIB"
+      ],
+      "module_count": 2,
+      "area": "ops",
+      "status": "pending"
+    },
+    {
+      "rfc": 3291,
+      "file": "origin/rfc3291.txt",
+      "modules": [
+        "INET-ADDRESS-MIB"
+      ],
+      "module_count": 1,
+      "area": "internet",
+      "status": "pending"
+    },
+    {
+      "rfc": 3295,
+      "file": "origin/rfc3295.txt",
+      "modules": [
+        "GSMP-MIB"
+      ],
+      "module_count": 1,
+      "area": "ops",
+      "status": "pending"
+    },
+    {
+      "rfc": 3317,
+      "file": "origin/rfc3317.txt",
+      "modules": [
+        "Chan"
+      ],
+      "module_count": 1,
+      "area": "uncategorized",
+      "status": "pending"
+    },
+    {
+      "rfc": 3318,
+      "file": "origin/rfc3318.txt",
+      "modules": [
+        "identified"
+      ],
+      "module_count": 1,
+      "area": "ops",
+      "status": "pending"
+    },
+    {
+      "rfc": 3369,
+      "file": "origin/rfc3369.txt",
+      "modules": [
+        "CryptographicMessageSyntax",
+        "AttributeCertificateVersion1"
+      ],
+      "module_count": 2,
+      "area": "security",
+      "status": "pending"
+    },
+    {
+      "rfc": 3370,
+      "file": "origin/rfc3370.txt",
+      "modules": [
+        "CryptographicMessageSyntaxAlgorithms"
+      ],
+      "module_count": 1,
+      "area": "security",
+      "status": "pending"
+    },
+    {
+      "rfc": 3371,
+      "file": "origin/rfc3371.txt",
+      "modules": [
+        "L2TP-MIB"
+      ],
+      "module_count": 1,
+      "area": "ops",
+      "status": "pending"
+    },
+    {
+      "rfc": 3411,
+      "file": "origin/rfc3411.txt",
+      "modules": [
+        "SNMP-FRAMEWORK-MIB"
+      ],
+      "module_count": 1,
+      "area": "ops",
+      "status": "pending"
+    },
+    {
+      "rfc": 3412,
+      "file": "origin/rfc3412.txt",
+      "modules": [
+        "SNMP-MPD-MIB",
+        "SNMPv3MessageSyntax"
+      ],
+      "module_count": 2,
+      "area": "ops",
+      "status": "pending"
+    },
+    {
+      "rfc": 3413,
+      "file": "origin/rfc3413.txt",
+      "modules": [
+        "SNMP-TARGET-MIB",
+        "SNMP-NOTIFICATION-MIB",
+        "SNMP-PROXY-MIB"
+      ],
+      "module_count": 3,
+      "area": "ops",
+      "status": "pending"
+    },
+    {
+      "rfc": 3414,
+      "file": "origin/rfc3414.txt",
+      "modules": [
+        "USMSecurityParametersSyntax",
+        "SNMP-USER-BASED-SM-MIB"
+      ],
+      "module_count": 2,
+      "area": "ops",
+      "status": "pending"
+    },
+    {
+      "rfc": 3415,
+      "file": "origin/rfc3415.txt",
+      "modules": [
+        "SNMP-VIEW-BASED-ACM-MIB"
+      ],
+      "module_count": 1,
+      "area": "ops",
+      "status": "pending"
+    },
+    {
+      "rfc": 3416,
+      "file": "origin/rfc3416.txt",
+      "modules": [
+        "SNMPv2-PDU"
+      ],
+      "module_count": 1,
+      "area": "ops",
+      "status": "pending"
+    },
+    {
+      "rfc": 3417,
+      "file": "origin/rfc3417.txt",
+      "modules": [
+        "SNMPv2-TM"
+      ],
+      "module_count": 1,
+      "area": "ops",
+      "status": "pending"
+    },
+    {
+      "rfc": 3418,
+      "file": "origin/rfc3418.txt",
+      "modules": [
+        "SNMPv2-MIB"
+      ],
+      "module_count": 1,
+      "area": "ops",
+      "status": "pending"
+    },
+    {
+      "rfc": 3419,
+      "file": "origin/rfc3419.txt",
+      "modules": [
+        "TRANSPORT-ADDRESS-MIB"
+      ],
+      "module_count": 1,
+      "area": "ops",
+      "status": "pending"
+    },
+    {
+      "rfc": 3433,
+      "file": "origin/rfc3433.txt",
+      "modules": [
+        "ENTITY-SENSOR-MIB"
+      ],
+      "module_count": 1,
+      "area": "ops",
+      "status": "pending"
+    },
+    {
+      "rfc": 3434,
+      "file": "origin/rfc3434.txt",
+      "modules": [
+        "HC-ALARM-MIB"
+      ],
+      "module_count": 1,
+      "area": "ops",
+      "status": "pending"
+    },
+    {
+      "rfc": 3440,
+      "file": "origin/rfc3440.txt",
+      "modules": [
+        "ADSL-LINE-EXT-MIB"
+      ],
+      "module_count": 1,
+      "area": "ops",
+      "status": "pending"
+    },
+    {
+      "rfc": 3447,
+      "file": "origin/rfc3447.txt",
+      "modules": [
+        "PKCS-1"
+      ],
+      "module_count": 1,
+      "area": "security",
+      "status": "pending"
+    },
+    {
+      "rfc": 3498,
+      "file": "origin/rfc3498.txt",
+      "modules": [
+        "APS-MIB"
+      ],
+      "module_count": 1,
+      "area": "ops",
+      "status": "pending"
+    },
+    {
+      "rfc": 3512,
+      "file": "origin/rfc3512.txt",
+      "modules": [
+        "BLDG-HVAC-MIB"
+      ],
+      "module_count": 1,
+      "area": "ops",
+      "status": "pending"
+    },
+    {
+      "rfc": 3525,
+      "file": "origin/rfc3525.txt",
+      "modules": [
+        "MEDIA-GATEWAY-CONTROL"
+      ],
+      "module_count": 1,
+      "area": "applications",
+      "status": "pending"
+    },
+    {
+      "rfc": 3559,
+      "file": "origin/rfc3559.txt",
+      "modules": [
+        "MALLOC-MIB"
+      ],
+      "module_count": 1,
+      "area": "ops",
+      "status": "pending"
+    },
+    {
+      "rfc": 3560,
+      "file": "origin/rfc3560.txt",
+      "modules": [
+        "CMS-RSAES-OAEP"
+      ],
+      "module_count": 1,
+      "area": "security",
+      "status": "pending"
+    },
+    {
+      "rfc": 3565,
+      "file": "origin/rfc3565.txt",
+      "modules": [
+        "CMSAesRsaesOaep"
+      ],
+      "module_count": 1,
+      "area": "applications",
+      "status": "pending"
+    },
+    {
+      "rfc": 3571,
+      "file": "origin/rfc3571.txt",
+      "modules": [
+        "capability"
+      ],
+      "module_count": 1,
+      "area": "uncategorized",
+      "status": "pending"
+    },
+    {
+      "rfc": 3584,
+      "file": "origin/rfc3584.txt",
+      "modules": [
+        "SNMP-COMMUNITY-MIB"
+      ],
+      "module_count": 1,
+      "area": "ops",
+      "status": "pending"
+    },
+    {
+      "rfc": 3591,
+      "file": "origin/rfc3591.txt",
+      "modules": [
+        "OPT-IF-MIB"
+      ],
+      "module_count": 1,
+      "area": "ops",
+      "status": "pending"
+    },
+    {
+      "rfc": 3592,
+      "file": "origin/rfc3592.txt",
+      "modules": [
+        "SONET-MIB"
+      ],
+      "module_count": 1,
+      "area": "applications",
+      "status": "pending"
+    },
+    {
+      "rfc": 3593,
+      "file": "origin/rfc3593.txt",
+      "modules": [
+        "PerfHist-TC-MIB"
+      ],
+      "module_count": 1,
+      "area": "ops",
+      "status": "pending"
+    },
+    {
+      "rfc": 3595,
+      "file": "origin/rfc3595.txt",
+      "modules": [
+        "IPV6-FLOW-LABEL-MIB"
+      ],
+      "module_count": 1,
+      "area": "ops",
+      "status": "pending"
+    },
+    {
+      "rfc": 3606,
+      "file": "origin/rfc3606.txt",
+      "modules": [
+        "ATM2-MIB"
+      ],
+      "module_count": 1,
+      "area": "ops",
+      "status": "pending"
+    },
+    {
+      "rfc": 3621,
+      "file": "origin/rfc3621.txt",
+      "modules": [
+        "POWER-ETHERNET-MIB"
+      ],
+      "module_count": 1,
+      "area": "ops",
+      "status": "pending"
+    },
+    {
+      "rfc": 3635,
+      "file": "origin/rfc3635.txt",
+      "modules": [
+        "EtherLike-MIB"
+      ],
+      "module_count": 1,
+      "area": "ops",
+      "status": "pending"
+    },
+    {
+      "rfc": 3636,
+      "file": "origin/rfc3636.txt",
+      "modules": [
+        "MAU-MIB"
+      ],
+      "module_count": 1,
+      "area": "ops",
+      "status": "pending"
+    },
+    {
+      "rfc": 3637,
+      "file": "origin/rfc3637.txt",
+      "modules": [
+        "ETHER-WIS"
+      ],
+      "module_count": 1,
+      "area": "ops",
+      "status": "pending"
+    },
+    {
+      "rfc": 3657,
+      "file": "origin/rfc3657.txt",
+      "modules": [
+        "CamelliaEncryptionAlgorithmInCMS"
+      ],
+      "module_count": 1,
+      "area": "applications",
+      "status": "pending"
+    },
+    {
+      "rfc": 3705,
+      "file": "origin/rfc3705.txt",
+      "modules": [
+        "HC-PerfHist-TC-MIB"
+      ],
+      "module_count": 1,
+      "area": "ops",
+      "status": "pending"
+    },
+    {
+      "rfc": 3709,
+      "file": "origin/rfc3709.txt",
+      "modules": [
+        "LogotypeCertExtn"
+      ],
+      "module_count": 1,
+      "area": "security",
+      "status": "pending"
+    },
+    {
+      "rfc": 3728,
+      "file": "origin/rfc3728.txt",
+      "modules": [
+        "VDSL-LINE-MIB"
+      ],
+      "module_count": 1,
+      "area": "ops",
+      "status": "pending"
+    },
+    {
+      "rfc": 3729,
+      "file": "origin/rfc3729.txt",
+      "modules": [
+        "APM-MIB"
+      ],
+      "module_count": 1,
+      "area": "ops",
+      "status": "pending"
+    },
+    {
+      "rfc": 3737,
+      "file": "origin/rfc3737.txt",
+      "modules": [
+        "EXAMPLE-MIB"
+      ],
+      "module_count": 1,
+      "area": "ops",
+      "status": "pending"
+    },
+    {
+      "rfc": 3739,
+      "file": "origin/rfc3739.txt",
+      "modules": [
+        "PKIXqualified88",
+        "PKIXqualified97"
+      ],
+      "module_count": 2,
+      "area": "security",
+      "status": "pending"
+    },
+    {
+      "rfc": 3747,
+      "file": "origin/rfc3747.txt",
+      "modules": [
+        "DIFFSERV-CONFIG-MIB"
+      ],
+      "module_count": 1,
+      "area": "ops",
+      "status": "pending"
+    },
+    {
+      "rfc": 3770,
+      "file": "origin/rfc3770.txt",
+      "modules": [
+        "WLANCertExtn"
+      ],
+      "module_count": 1,
+      "area": "security",
+      "status": "pending"
+    },
+    {
+      "rfc": 3779,
+      "file": "origin/rfc3779.txt",
+      "modules": [
+        "IPAddrAndASCertExtn"
+      ],
+      "module_count": 1,
+      "area": "applications",
+      "status": "pending"
+    },
+    {
+      "rfc": 3781,
+      "file": "origin/rfc3781.txt",
+      "modules": [
+        "NMRG-SMING-SNMP-MAPPING"
+      ],
+      "module_count": 1,
+      "area": "ops",
+      "status": "pending"
+    },
+    {
+      "rfc": 3805,
+      "file": "origin/rfc3805.txt",
+      "modules": [
+        "IANA-PRINTER-MIB",
+        "Printer-MIB"
+      ],
+      "module_count": 2,
+      "area": "applications",
+      "status": "pending"
+    },
+    {
+      "rfc": 3806,
+      "file": "origin/rfc3806.txt",
+      "modules": [
+        "IANA-FINISHER-MIB",
+        "Finisher-MIB"
+      ],
+      "module_count": 2,
+      "area": "ops",
+      "status": "pending"
+    },
+    {
+      "rfc": 3808,
+      "file": "origin/rfc3808.txt",
+      "modules": [
+        "IANA-CHARSET-MIB"
+      ],
+      "module_count": 1,
+      "area": "ops",
+      "status": "pending"
+    },
+    {
+      "rfc": 3811,
+      "file": "origin/rfc3811.txt",
+      "modules": [
+        "MPLS-TC-STD-MIB"
+      ],
+      "module_count": 1,
+      "area": "ops",
+      "status": "pending"
+    },
+    {
+      "rfc": 3812,
+      "file": "origin/rfc3812.txt",
+      "modules": [
+        "MPLS-TE-STD-MIB"
+      ],
+      "module_count": 1,
+      "area": "routing",
+      "status": "pending"
+    },
+    {
+      "rfc": 3813,
+      "file": "origin/rfc3813.txt",
+      "modules": [
+        "MPLS-LSR-STD-MIB"
+      ],
+      "module_count": 1,
+      "area": "internet",
+      "status": "pending"
+    },
+    {
+      "rfc": 3814,
+      "file": "origin/rfc3814.txt",
+      "modules": [
+        "MPLS-FTN-STD-MIB"
+      ],
+      "module_count": 1,
+      "area": "internet",
+      "status": "pending"
+    },
+    {
+      "rfc": 3815,
+      "file": "origin/rfc3815.txt",
+      "modules": [
+        "MPLS-LDP-STD-MIB",
+        "MPLS-LDP-ATM-STD-MIB",
+        "MPLS-LDP-FRAME-RELAY-STD-MIB",
+        "MPLS-LDP-GENERIC-STD-MIB"
+      ],
+      "module_count": 4,
+      "area": "internet",
+      "status": "pending"
+    },
+    {
+      "rfc": 3816,
+      "file": "origin/rfc3816.txt",
+      "modules": [
+        "ROHC-MIB",
+        "ROHC-UNCOMPRESSED-MIB",
+        "ROHC-RTP-MIB"
+      ],
+      "module_count": 3,
+      "area": "ops",
+      "status": "pending"
+    },
+    {
+      "rfc": 3820,
+      "file": "origin/rfc3820.txt",
+      "modules": [
+        "PKIXproxy88"
+      ],
+      "module_count": 1,
+      "area": "security",
+      "status": "pending"
+    },
+    {
+      "rfc": 3826,
+      "file": "origin/rfc3826.txt",
+      "modules": [
+        "SNMP-USM-AES-MIB"
+      ],
+      "module_count": 1,
+      "area": "ops",
+      "status": "pending"
+    },
+    {
+      "rfc": 3851,
+      "file": "origin/rfc3851.txt",
+      "modules": [
+        "SecureMimeMessageV3dot1"
+      ],
+      "module_count": 1,
+      "area": "security",
+      "status": "pending"
+    },
+    {
+      "rfc": 3852,
+      "file": "origin/rfc3852.txt",
+      "modules": [
+        "CryptographicMessageSyntax2004",
+        "AttributeCertificateVersion1"
+      ],
+      "module_count": 2,
+      "area": "security",
+      "status": "pending"
+    },
+    {
+      "rfc": 3872,
+      "file": "origin/rfc3872.txt",
+      "modules": [
+        "TRIP-TC-MIB",
+        "TRIP-MIB"
+      ],
+      "module_count": 2,
+      "area": "ops",
+      "status": "pending"
+    },
+    {
+      "rfc": 3873,
+      "file": "origin/rfc3873.txt",
+      "modules": [
+        "SCTP-MIB"
+      ],
+      "module_count": 1,
+      "area": "ops",
+      "status": "pending"
+    },
+    {
+      "rfc": 3877,
+      "file": "origin/rfc3877.txt",
+      "modules": [
+        "ALARM-MIB",
+        "IANA-ITU-ALARM-TC-MIB",
+        "ITU-ALARM-TC-MIB",
+        "ITU-ALARM-MIB"
+      ],
+      "module_count": 4,
+      "area": "ops",
+      "status": "pending"
+    },
+    {
+      "rfc": 3878,
+      "file": "origin/rfc3878.txt",
+      "modules": [
+        "ARC-MIB"
+      ],
+      "module_count": 1,
+      "area": "ops",
+      "status": "pending"
+    },
+    {
+      "rfc": 3895,
+      "file": "origin/rfc3895.txt",
+      "modules": [
+        "DS1-MIB"
+      ],
+      "module_count": 1,
+      "area": "ops",
+      "status": "pending"
+    },
+    {
+      "rfc": 3896,
+      "file": "origin/rfc3896.txt",
+      "modules": [
+        "DS3-MIB"
+      ],
+      "module_count": 1,
+      "area": "ops",
+      "status": "pending"
+    },
+    {
+      "rfc": 3970,
+      "file": "origin/rfc3970.txt",
+      "modules": [
+        "TE-MIB"
+      ],
+      "module_count": 1,
+      "area": "ops",
+      "status": "pending"
+    },
+    {
+      "rfc": 4001,
+      "file": "origin/rfc4001.txt",
+      "modules": [
+        "INET-ADDRESS-MIB"
+      ],
+      "module_count": 1,
+      "area": "internet",
+      "status": "pending"
+    },
+    {
+      "rfc": 4008,
+      "file": "origin/rfc4008.txt",
+      "modules": [
+        "NAT-MIB"
+      ],
+      "module_count": 1,
+      "area": "ops",
+      "status": "pending"
+    },
+    {
+      "rfc": 4010,
+      "file": "origin/rfc4010.txt",
+      "modules": [
+        "SeedEncryptionAlgorithmInCMS"
+      ],
+      "module_count": 1,
+      "area": "applications",
+      "status": "pending"
+    },
+    {
+      "rfc": 4011,
+      "file": "origin/rfc4011.txt",
+      "modules": [
+        "POLICY-BASED-MANAGEMENT-MIB"
+      ],
+      "module_count": 1,
+      "area": "ops",
+      "status": "pending"
+    },
+    {
+      "rfc": 4022,
+      "file": "origin/rfc4022.txt",
+      "modules": [
+        "TCP-MIB"
+      ],
+      "module_count": 1,
+      "area": "ops",
+      "status": "pending"
+    },
+    {
+      "rfc": 4036,
+      "file": "origin/rfc4036.txt",
+      "modules": [
+        "DOCS-IETF-SUBMGT-MIB"
+      ],
+      "module_count": 1,
+      "area": "ops",
+      "status": "pending"
+    },
+    {
+      "rfc": 4043,
+      "file": "origin/rfc4043.txt",
+      "modules": [
+        "PKIXpermanentidentifier88",
+        "PKIXpermanentidentifier93"
+      ],
+      "module_count": 2,
+      "area": "security",
+      "status": "pending"
+    },
+    {
+      "rfc": 4044,
+      "file": "origin/rfc4044.txt",
+      "modules": [
+        "FC-MGMT-MIB"
+      ],
+      "module_count": 1,
+      "area": "ops",
+      "status": "pending"
+    },
+    {
+      "rfc": 4049,
+      "file": "origin/rfc4049.txt",
+      "modules": [
+        "BinarySigningTimeModule"
+      ],
+      "module_count": 1,
+      "area": "security",
+      "status": "pending"
+    },
+    {
+      "rfc": 4055,
+      "file": "origin/rfc4055.txt",
+      "modules": [
+        "PKIX1-PSS-OAEP-Algorithms"
+      ],
+      "module_count": 1,
+      "area": "security",
+      "status": "pending"
+    },
+    {
+      "rfc": 4059,
+      "file": "origin/rfc4059.txt",
+      "modules": [
+        "WarrantyExtn"
+      ],
+      "module_count": 1,
+      "area": "security",
+      "status": "pending"
+    },
+    {
+      "rfc": 4069,
+      "file": "origin/rfc4069.txt",
+      "modules": [
+        "VDSL-LINE-EXT-SCM-MIB"
+      ],
+      "module_count": 1,
+      "area": "ops",
+      "status": "pending"
+    },
+    {
+      "rfc": 4070,
+      "file": "origin/rfc4070.txt",
+      "modules": [
+        "VDSL-LINE-EXT-MCM-MIB"
+      ],
+      "module_count": 1,
+      "area": "ops",
+      "status": "pending"
+    },
+    {
+      "rfc": 4073,
+      "file": "origin/rfc4073.txt",
+      "modules": [
+        "ContentCollectionModule"
+      ],
+      "module_count": 1,
+      "area": "applications",
+      "status": "pending"
+    },
+    {
+      "rfc": 4087,
+      "file": "origin/rfc4087.txt",
+      "modules": [
+        "TUNNEL-MIB"
+      ],
+      "module_count": 1,
+      "area": "ops",
+      "status": "pending"
+    },
+    {
+      "rfc": 4108,
+      "file": "origin/rfc4108.txt",
+      "modules": [
+        "CMSFirmwareWrapper"
+      ],
+      "module_count": 1,
+      "area": "security",
+      "status": "pending"
+    },
+    {
+      "rfc": 4113,
+      "file": "origin/rfc4113.txt",
+      "modules": [
+        "UDP-MIB"
+      ],
+      "module_count": 1,
+      "area": "ops",
+      "status": "pending"
+    },
+    {
+      "rfc": 4120,
+      "file": "origin/rfc4120.txt",
+      "modules": [
+        "KerberosV5Spec2"
+      ],
+      "module_count": 1,
+      "area": "security",
+      "status": "pending"
+    },
+    {
+      "rfc": 4121,
+      "file": "origin/rfc4121.txt",
+      "modules": [
+        "GSS-API"
+      ],
+      "module_count": 1,
+      "area": "security",
+      "status": "pending"
+    },
+    {
+      "rfc": 4131,
+      "file": "origin/rfc4131.txt",
+      "modules": [
+        "DOCS-IETF-BPI2-MIB"
+      ],
+      "module_count": 1,
+      "area": "ops",
+      "status": "pending"
+    },
+    {
+      "rfc": 4133,
+      "file": "origin/rfc4133.txt",
+      "modules": [
+        "ENTITY-MIB"
+      ],
+      "module_count": 1,
+      "area": "ops",
+      "status": "pending"
+    },
+    {
+      "rfc": 4148,
+      "file": "origin/rfc4148.txt",
+      "modules": [
+        "IANA-IPPM-METRICS-REGISTRY-MIB"
+      ],
+      "module_count": 1,
+      "area": "ops",
+      "status": "pending"
+    },
+    {
+      "rfc": 4149,
+      "file": "origin/rfc4149.txt",
+      "modules": [
+        "SSPM-MIB"
+      ],
+      "module_count": 1,
+      "area": "ops",
+      "status": "pending"
+    },
+    {
+      "rfc": 4150,
+      "file": "origin/rfc4150.txt",
+      "modules": [
+        "TPM-MIB"
+      ],
+      "module_count": 1,
+      "area": "ops",
+      "status": "pending"
+    },
+    {
+      "rfc": 4178,
+      "file": "origin/rfc4178.txt",
+      "modules": [
+        "SPNEGOASNOneSpec"
+      ],
+      "module_count": 1,
+      "area": "routing",
+      "status": "pending"
+    },
+    {
+      "rfc": 4188,
+      "file": "origin/rfc4188.txt",
+      "modules": [
+        "BRIDGE-MIB"
+      ],
+      "module_count": 1,
+      "area": "ops",
+      "status": "pending"
+    },
+    {
+      "rfc": 4190,
+      "file": "origin/rfc4190.txt",
+      "modules": [
+        "CALL-PRIORITY"
+      ],
+      "module_count": 1,
+      "area": "realtime",
+      "status": "pending"
+    },
+    {
+      "rfc": 4210,
+      "file": "origin/rfc4210.txt",
+      "modules": [
+        "PKIXCMP"
+      ],
+      "module_count": 1,
+      "area": "security",
+      "status": "pending"
+    },
+    {
+      "rfc": 4211,
+      "file": "origin/rfc4211.txt",
+      "modules": [
+        "PKIXCRMF-2005"
+      ],
+      "module_count": 1,
+      "area": "security",
+      "status": "pending"
+    },
+    {
+      "rfc": 4220,
+      "file": "origin/rfc4220.txt",
+      "modules": [
+        "TE-LINK-STD-MIB"
+      ],
+      "module_count": 1,
+      "area": "ops",
+      "status": "pending"
+    },
+    {
+      "rfc": 4265,
+      "file": "origin/rfc4265.txt",
+      "modules": [
+        "VPN-TC-STD-MIB"
+      ],
+      "module_count": 1,
+      "area": "ops",
+      "status": "pending"
+    },
+    {
+      "rfc": 4268,
+      "file": "origin/rfc4268.txt",
+      "modules": [
+        "ENTITY-STATE-TC-MIB",
+        "ENTITY-STATE-MIB"
+      ],
+      "module_count": 2,
+      "area": "ops",
+      "status": "pending"
+    },
+    {
+      "rfc": 4273,
+      "file": "origin/rfc4273.txt",
+      "modules": [
+        "BGP4-MIB"
+      ],
+      "module_count": 1,
+      "area": "ops",
+      "status": "pending"
+    },
+    {
+      "rfc": 4292,
+      "file": "origin/rfc4292.txt",
+      "modules": [
+        "IP-FORWARD-MIB"
+      ],
+      "module_count": 1,
+      "area": "ops",
+      "status": "pending"
+    },
+    {
+      "rfc": 4293,
+      "file": "origin/rfc4293.txt",
+      "modules": [
+        "IP-MIB"
+      ],
+      "module_count": 1,
+      "area": "ops",
+      "status": "pending"
+    },
+    {
+      "rfc": 4295,
+      "file": "origin/rfc4295.txt",
+      "modules": [
+        "MOBILEIPV6-MIB"
+      ],
+      "module_count": 1,
+      "area": "ops",
+      "status": "pending"
+    },
+    {
+      "rfc": 4301,
+      "file": "origin/rfc4301.txt",
+      "modules": [
+        "ipsec"
+      ],
+      "module_count": 1,
+      "area": "internet",
+      "status": "pending"
+    },
+    {
+      "rfc": 4306,
+      "file": "origin/rfc4306.txt",
+      "modules": [
+        "CertBundle"
+      ],
+      "module_count": 1,
+      "area": "security",
+      "status": "pending"
+    },
+    {
+      "rfc": 4318,
+      "file": "origin/rfc4318.txt",
+      "modules": [
+        "RSTP-MIB"
+      ],
+      "module_count": 1,
+      "area": "ops",
+      "status": "pending"
+    },
+    {
+      "rfc": 4319,
+      "file": "origin/rfc4319.txt",
+      "modules": [
+        "HDSL2-SHDSL-LINE-MIB"
+      ],
+      "module_count": 1,
+      "area": "ops",
+      "status": "pending"
+    },
+    {
+      "rfc": 4323,
+      "file": "origin/rfc4323.txt",
+      "modules": [
+        "DOCS-IETF-QOS-MIB"
+      ],
+      "module_count": 1,
+      "area": "ops",
+      "status": "pending"
+    },
+    {
+      "rfc": 4327,
+      "file": "origin/rfc4327.txt",
+      "modules": [
+        "LMP-MIB"
+      ],
+      "module_count": 1,
+      "area": "ops",
+      "status": "pending"
+    },
+    {
+      "rfc": 4334,
+      "file": "origin/rfc4334.txt",
+      "modules": [
+        "WLANCertExtn"
+      ],
+      "module_count": 1,
+      "area": "security",
+      "status": "pending"
+    },
+    {
+      "rfc": 4357,
+      "file": "origin/rfc4357.txt",
+      "modules": [
+        "Cryptographic-Gost-Useful-Definitions",
+        "Gost28147-89-EncryptionSyntax",
+        "Gost28147-89-ParamSetSyntax",
+        "GostR3411-94-DigestSyntax",
+        "GostR3411-94-ParamSetSyntax",
+        "GostR3410-94-PKISyntax",
+        "GostR3410-94-ParamSetSyntax",
+        "GostR3410-2001-PKISyntax",
+        "GostR3410-2001-ParamSetSyntax"
+      ],
+      "module_count": 9,
+      "area": "applications",
+      "status": "pending"
+    },
+    {
+      "rfc": 4363,
+      "file": "origin/rfc4363.txt",
+      "modules": [
+        "P-BRIDGE-MIB",
+        "Q-BRIDGE-MIB"
+      ],
+      "module_count": 2,
+      "area": "ops",
+      "status": "pending"
+    },
+    {
+      "rfc": 4368,
+      "file": "origin/rfc4368.txt",
+      "modules": [
+        "MPLS-LC-ATM-STD-MIB",
+        "MPLS-LC-FR-STD-MIB"
+      ],
+      "module_count": 2,
+      "area": "ops",
+      "status": "pending"
+    },
+    {
+      "rfc": 4369,
+      "file": "origin/rfc4369.txt",
+      "modules": [
+        "IFCP-MGMT-MIB"
+      ],
+      "module_count": 1,
+      "area": "ops",
+      "status": "pending"
+    },
+    {
+      "rfc": 4382,
+      "file": "origin/rfc4382.txt",
+      "modules": [
+        "MPLS-L3VPN-STD-MIB"
+      ],
+      "module_count": 1,
+      "area": "ops",
+      "status": "pending"
+    },
+    {
+      "rfc": 4404,
+      "file": "origin/rfc4404.txt",
+      "modules": [
+        "FCIP-MGMT-MIB"
+      ],
+      "module_count": 1,
+      "area": "ops",
+      "status": "pending"
+    },
+    {
+      "rfc": 4438,
+      "file": "origin/rfc4438.txt",
+      "modules": [
+        "T11-FC-NAME-SERVER-MIB"
+      ],
+      "module_count": 1,
+      "area": "ops",
+      "status": "pending"
+    },
+    {
+      "rfc": 4439,
+      "file": "origin/rfc4439.txt",
+      "modules": [
+        "T11-TC-MIB",
+        "T11-FC-FABRIC-ADDR-MGR-MIB"
+      ],
+      "module_count": 2,
+      "area": "ops",
+      "status": "pending"
+    },
+    {
+      "rfc": 4444,
+      "file": "origin/rfc4444.txt",
+      "modules": [
+        "ISIS-MIB"
+      ],
+      "module_count": 1,
+      "area": "ops",
+      "status": "pending"
+    },
+    {
+      "rfc": 4455,
+      "file": "origin/rfc4455.txt",
+      "modules": [
+        "SCSI-MIB"
+      ],
+      "module_count": 1,
+      "area": "applications",
+      "status": "pending"
+    },
+    {
+      "rfc": 4476,
+      "file": "origin/rfc4476.txt",
+      "modules": [
+        "AcPolicies"
+      ],
+      "module_count": 1,
+      "area": "security",
+      "status": "pending"
+    },
+    {
+      "rfc": 4490,
+      "file": "origin/rfc4490.txt",
+      "modules": [
+        "GostR3410-EncryptionSyntax",
+        "GostR3410-94-SignatureSyntax",
+        "GostR3410-2001-SignatureSyntax"
+      ],
+      "module_count": 3,
+      "area": "applications",
+      "status": "pending"
+    },
+    {
+      "rfc": 4498,
+      "file": "origin/rfc4498.txt",
+      "modules": [
+        "AGGREGATE-MIB",
+        "TIME-AGGREGATE-MIB"
+      ],
+      "module_count": 2,
+      "area": "ops",
+      "status": "pending"
+    },
+    {
+      "rfc": 4502,
+      "file": "origin/rfc4502.txt",
+      "modules": [
+        "RMON2-MIB"
+      ],
+      "module_count": 1,
+      "area": "ops",
+      "status": "pending"
+    },
+    {
+      "rfc": 4534,
+      "file": "origin/rfc4534.txt",
+      "modules": [
+        "PolicyToken",
+        "GSAKMPv1RegistrationSA",
+        "GSAKMPv1DeRegistrationSA",
+        "GSAKMPv1RekeySA",
+        "GenericDataSA"
+      ],
+      "module_count": 5,
+      "area": "uncategorized",
+      "status": "pending"
+    },
+    {
+      "rfc": 4544,
+      "file": "origin/rfc4544.txt",
+      "modules": [
+        "ISCSI-MIB"
+      ],
+      "module_count": 1,
+      "area": "ops",
+      "status": "pending"
+    },
+    {
+      "rfc": 4545,
+      "file": "origin/rfc4545.txt",
+      "modules": [
+        "IPS-AUTH-MIB"
+      ],
+      "module_count": 1,
+      "area": "ops",
+      "status": "pending"
+    },
+    {
+      "rfc": 4546,
+      "file": "origin/rfc4546.txt",
+      "modules": [
+        "DOCS-IF-MIB"
+      ],
+      "module_count": 1,
+      "area": "ops",
+      "status": "pending"
+    },
+    {
+      "rfc": 4547,
+      "file": "origin/rfc4547.txt",
+      "modules": [
+        "DOCS-IETF-CABLE-DEVICE-NOTIFICATION-MIB"
+      ],
+      "module_count": 1,
+      "area": "ops",
+      "status": "pending"
+    },
+    {
+      "rfc": 4556,
+      "file": "origin/rfc4556.txt",
+      "modules": [
+        "KerberosV5-PK-INIT-SPEC"
+      ],
+      "module_count": 1,
+      "area": "security",
+      "status": "pending"
+    },
+    {
+      "rfc": 4560,
+      "file": "origin/rfc4560.txt",
+      "modules": [
+        "DISMAN-PING-MIB",
+        "DISMAN-TRACEROUTE-MIB",
+        "DISMAN-NSLOOKUP-MIB"
+      ],
+      "module_count": 3,
+      "area": "ops",
+      "status": "pending"
+    },
+    {
+      "rfc": 4624,
+      "file": "origin/rfc4624.txt",
+      "modules": [
+        "MSDP-MIB"
+      ],
+      "module_count": 1,
+      "area": "ops",
+      "status": "pending"
+    },
+    {
+      "rfc": 4625,
+      "file": "origin/rfc4625.txt",
+      "modules": [
+        "T11-FC-ROUTE-MIB"
+      ],
+      "module_count": 1,
+      "area": "ops",
+      "status": "pending"
+    },
+    {
+      "rfc": 4626,
+      "file": "origin/rfc4626.txt",
+      "modules": [
+        "T11-FC-FSPF-MIB"
+      ],
+      "module_count": 1,
+      "area": "ops",
+      "status": "pending"
+    },
+    {
+      "rfc": 4631,
+      "file": "origin/rfc4631.txt",
+      "modules": [
+        "LMP-MIB"
+      ],
+      "module_count": 1,
+      "area": "ops",
+      "status": "pending"
+    },
+    {
+      "rfc": 4639,
+      "file": "origin/rfc4639.txt",
+      "modules": [
+        "DOCS-CABLE-DEVICE-MIB"
+      ],
+      "module_count": 1,
+      "area": "ops",
+      "status": "pending"
+    },
+    {
+      "rfc": 4668,
+      "file": "origin/rfc4668.txt",
+      "modules": [
+        "RADIUS-AUTH-CLIENT-MIB"
+      ],
+      "module_count": 1,
+      "area": "ops",
+      "status": "pending"
+    },
+    {
+      "rfc": 4669,
+      "file": "origin/rfc4669.txt",
+      "modules": [
+        "RADIUS-AUTH-SERVER-MIB"
+      ],
+      "module_count": 1,
+      "area": "ops",
+      "status": "pending"
+    },
+    {
+      "rfc": 4670,
+      "file": "origin/rfc4670.txt",
+      "modules": [
+        "RADIUS-ACC-CLIENT-MIB"
+      ],
+      "module_count": 1,
+      "area": "ops",
+      "status": "pending"
+    },
+    {
+      "rfc": 4671,
+      "file": "origin/rfc4671.txt",
+      "modules": [
+        "RADIUS-ACC-SERVER-MIB"
+      ],
+      "module_count": 1,
+      "area": "ops",
+      "status": "pending"
+    },
+    {
+      "rfc": 4672,
+      "file": "origin/rfc4672.txt",
+      "modules": [
+        "RADIUS-DYNAUTH-CLIENT-MIB"
+      ],
+      "module_count": 1,
+      "area": "ops",
+      "status": "pending"
+    },
+    {
+      "rfc": 4673,
+      "file": "origin/rfc4673.txt",
+      "modules": [
+        "RADIUS-DYNAUTH-SERVER-MIB"
+      ],
+      "module_count": 1,
+      "area": "ops",
+      "status": "pending"
+    },
+    {
+      "rfc": 4682,
+      "file": "origin/rfc4682.txt",
+      "modules": [
+        "PKTC-IETF-MTA-MIB"
+      ],
+      "module_count": 1,
+      "area": "ops",
+      "status": "pending"
+    },
+    {
+      "rfc": 4683,
+      "file": "origin/rfc4683.txt",
+      "modules": [
+        "PKIXSIM"
+      ],
+      "module_count": 1,
+      "area": "security",
+      "status": "pending"
+    },
+    {
+      "rfc": 4706,
+      "file": "origin/rfc4706.txt",
+      "modules": [
+        "ADSL2-LINE-TC-MIB",
+        "ADSL2-LINE-MIB"
+      ],
+      "module_count": 2,
+      "area": "ops",
+      "status": "pending"
+    },
+    {
+      "rfc": 4711,
+      "file": "origin/rfc4711.txt",
+      "modules": [
+        "RAQMON-MIB"
+      ],
+      "module_count": 1,
+      "area": "ops",
+      "status": "pending"
+    },
+    {
+      "rfc": 4712,
+      "file": "origin/rfc4712.txt",
+      "modules": [
+        "RAQMON-RDS-MIB"
+      ],
+      "module_count": 1,
+      "area": "ops",
+      "status": "pending"
+    },
+    {
+      "rfc": 4747,
+      "file": "origin/rfc4747.txt",
+      "modules": [
+        "T11-FC-VIRTUAL-FABRIC-MIB"
+      ],
+      "module_count": 1,
+      "area": "ops",
+      "status": "pending"
+    },
+    {
+      "rfc": 4750,
+      "file": "origin/rfc4750.txt",
+      "modules": [
+        "OSPF-MIB",
+        "OSPF-TRAP-MIB"
+      ],
+      "module_count": 2,
+      "area": "internet",
+      "status": "pending"
+    },
+    {
+      "rfc": 4780,
+      "file": "origin/rfc4780.txt",
+      "modules": [
+        "SIP-TC-MIB",
+        "SIP-COMMON-MIB",
+        "SIP-UA-MIB",
+        "SIP-SERVER-MIB"
+      ],
+      "module_count": 4,
+      "area": "ops",
+      "status": "pending"
+    },
+    {
+      "rfc": 4789,
+      "file": "origin/rfc4789.txt",
+      "modules": [
+        "SNMP-IEEE802-TM-MIB"
+      ],
+      "module_count": 1,
+      "area": "ops",
+      "status": "pending"
+    },
+    {
+      "rfc": 4801,
+      "file": "origin/rfc4801.txt",
+      "modules": [
+        "GMPLS-TC-STD-MIB"
+      ],
+      "module_count": 1,
+      "area": "ops",
+      "status": "pending"
+    },
+    {
+      "rfc": 4802,
+      "file": "origin/rfc4802.txt",
+      "modules": [
+        "GMPLS-TE-STD-MIB",
+        "IANA-GMPLS-TC-MIB"
+      ],
+      "module_count": 2,
+      "area": "internet",
+      "status": "pending"
+    },
+    {
+      "rfc": 4803,
+      "file": "origin/rfc4803.txt",
+      "modules": [
+        "GMPLS-LSR-STD-MIB",
+        "GMPLS-LABEL-STD-MIB"
+      ],
+      "module_count": 2,
+      "area": "applications",
+      "status": "pending"
+    },
+    {
+      "rfc": 4805,
+      "file": "origin/rfc4805.txt",
+      "modules": [
+        "DS1-MIB"
+      ],
+      "module_count": 1,
+      "area": "ops",
+      "status": "pending"
+    },
+    {
+      "rfc": 4807,
+      "file": "origin/rfc4807.txt",
+      "modules": [
+        "IPSEC-SPD-MIB"
+      ],
+      "module_count": 1,
+      "area": "ops",
+      "status": "pending"
+    },
+    {
+      "rfc": 4836,
+      "file": "origin/rfc4836.txt",
+      "modules": [
+        "MAU-MIB",
+        "IANA-MAU-MIB"
+      ],
+      "module_count": 2,
+      "area": "ops",
+      "status": "pending"
+    },
+    {
+      "rfc": 4837,
+      "file": "origin/rfc4837.txt",
+      "modules": [
+        "DOT3-EPON-MIB"
+      ],
+      "module_count": 1,
+      "area": "ops",
+      "status": "pending"
+    },
+    {
+      "rfc": 4878,
+      "file": "origin/rfc4878.txt",
+      "modules": [
+        "DOT3-OAM-MIB"
+      ],
+      "module_count": 1,
+      "area": "ops",
+      "status": "pending"
+    },
+    {
+      "rfc": 4898,
+      "file": "origin/rfc4898.txt",
+      "modules": [
+        "TCP-ESTATS-MIB"
+      ],
+      "module_count": 1,
+      "area": "ops",
+      "status": "pending"
+    },
+    {
+      "rfc": 4935,
+      "file": "origin/rfc4935.txt",
+      "modules": [
+        "T11-FC-FABRIC-CONFIG-SERVER-MIB"
+      ],
+      "module_count": 1,
+      "area": "ops",
+      "status": "pending"
+    },
+    {
+      "rfc": 4936,
+      "file": "origin/rfc4936.txt",
+      "modules": [
+        "T11-FC-FABRIC-LOCK-MIB",
+        "T11-FC-ZONE-SERVER-MIB"
+      ],
+      "module_count": 2,
+      "area": "ops",
+      "status": "pending"
+    },
+    {
+      "rfc": 4939,
+      "file": "origin/rfc4939.txt",
+      "modules": [
+        "ISNS-MIB"
+      ],
+      "module_count": 1,
+      "area": "ops",
+      "status": "pending"
+    },
+    {
+      "rfc": 4983,
+      "file": "origin/rfc4983.txt",
+      "modules": [
+        "T11-FC-RSCN-MIB"
+      ],
+      "module_count": 1,
+      "area": "ops",
+      "status": "pending"
+    },
+    {
+      "rfc": 4985,
+      "file": "origin/rfc4985.txt",
+      "modules": [
+        "PKIXServiceNameSAN88",
+        "PKIXServiceNameSAN93"
+      ],
+      "module_count": 2,
+      "area": "security",
+      "status": "pending"
+    },
+    {
+      "rfc": 4998,
+      "file": "origin/rfc4998.txt",
+      "modules": [
+        "ERS"
+      ],
+      "module_count": 1,
+      "area": "security",
+      "status": "pending"
+    },
+    {
+      "rfc": 5017,
+      "file": "origin/rfc5017.txt",
+      "modules": [
+        "URI-TC-MIB"
+      ],
+      "module_count": 1,
+      "area": "ops",
+      "status": "pending"
+    },
+    {
+      "rfc": 5035,
+      "file": "origin/rfc5035.txt",
+      "modules": [
+        "ExtendedSecurityServices-2006"
+      ],
+      "module_count": 1,
+      "area": "applications",
+      "status": "pending"
+    },
+    {
+      "rfc": 5055,
+      "file": "origin/rfc5055.txt",
+      "modules": [
+        "SCVP"
+      ],
+      "module_count": 1,
+      "area": "security",
+      "status": "pending"
+    },
+    {
+      "rfc": 5060,
+      "file": "origin/rfc5060.txt",
+      "modules": [
+        "PIM-STD-MIB"
+      ],
+      "module_count": 1,
+      "area": "ops",
+      "status": "pending"
+    },
+    {
+      "rfc": 5066,
+      "file": "origin/rfc5066.txt",
+      "modules": [
+        "IF-CAP-STACK-MIB",
+        "EFM-CU-MIB"
+      ],
+      "module_count": 2,
+      "area": "applications",
+      "status": "pending"
+    },
+    {
+      "rfc": 5083,
+      "file": "origin/rfc5083.txt",
+      "modules": [
+        "CMS-AuthEnvelopedData-2007"
+      ],
+      "module_count": 1,
+      "area": "security",
+      "status": "pending"
+    },
+    {
+      "rfc": 5084,
+      "file": "origin/rfc5084.txt",
+      "modules": [
+        "CMS-AES-CCM-and-AES-GCM"
+      ],
+      "module_count": 1,
+      "area": "applications",
+      "status": "pending"
+    },
+    {
+      "rfc": 5091,
+      "file": "origin/rfc5091.txt",
+      "modules": [
+        "IBCS"
+      ],
+      "module_count": 1,
+      "area": "applications",
+      "status": "pending"
+    },
+    {
+      "rfc": 5097,
+      "file": "origin/rfc5097.txt",
+      "modules": [
+        "UDPLITE-MIB"
+      ],
+      "module_count": 1,
+      "area": "ops",
+      "status": "pending"
+    },
+    {
+      "rfc": 5098,
+      "file": "origin/rfc5098.txt",
+      "modules": [
+        "PKTC-IETF-SIG-MIB"
+      ],
+      "module_count": 1,
+      "area": "ops",
+      "status": "pending"
+    },
+    {
+      "rfc": 5126,
+      "file": "origin/rfc5126.txt",
+      "modules": [
+        "ETS-ElectronicSignatureFormats-ExplicitSyntax88",
+        "ETS-ElectronicSignatureFormats-ExplicitSyntax97"
+      ],
+      "module_count": 2,
+      "area": "security",
+      "status": "pending"
+    },
+    {
+      "rfc": 5131,
+      "file": "origin/rfc5131.txt",
+      "modules": [
+        "LANGTAG-TC-MIB"
+      ],
+      "module_count": 1,
+      "area": "ops",
+      "status": "pending"
+    },
+    {
+      "rfc": 5132,
+      "file": "origin/rfc5132.txt",
+      "modules": [
+        "IPMCAST-MIB"
+      ],
+      "module_count": 1,
+      "area": "ops",
+      "status": "pending"
+    },
+    {
+      "rfc": 5190,
+      "file": "origin/rfc5190.txt",
+      "modules": [
+        "MIDCOM-MIB"
+      ],
+      "module_count": 1,
+      "area": "ops",
+      "status": "pending"
+    },
+    {
+      "rfc": 5208,
+      "file": "origin/rfc5208.txt",
+      "modules": [
+        "PKCS-8"
+      ],
+      "module_count": 1,
+      "area": "security",
+      "status": "pending"
+    },
+    {
+      "rfc": 5240,
+      "file": "origin/rfc5240.txt",
+      "modules": [
+        "PIM-BSR-MIB"
+      ],
+      "module_count": 1,
+      "area": "ops",
+      "status": "pending"
+    },
+    {
+      "rfc": 5272,
+      "file": "origin/rfc5272.txt",
+      "modules": [
+        "EnrollmentMessageSyntax"
+      ],
+      "module_count": 1,
+      "area": "security",
+      "status": "pending"
+    },
+    {
+      "rfc": 5275,
+      "file": "origin/rfc5275.txt",
+      "modules": [
+        "SMIMESymmetricKeyDistribution"
+      ],
+      "module_count": 1,
+      "area": "security",
+      "status": "pending"
+    },
+    {
+      "rfc": 5276,
+      "file": "origin/rfc5276.txt",
+      "modules": [
+        "LTANS-SCVP-EXTENSION"
+      ],
+      "module_count": 1,
+      "area": "security",
+      "status": "pending"
+    },
+    {
+      "rfc": 5280,
+      "file": "origin/rfc5280.txt",
+      "modules": [
+        "PKIX1Explicit88",
+        "PKIX1Implicit88"
+      ],
+      "module_count": 2,
+      "area": "security",
+      "status": "pending"
+    },
+    {
+      "rfc": 5324,
+      "file": "origin/rfc5324.txt",
+      "modules": [
+        "T11-FC-SP-TC-MIB",
+        "T11-FC-SP-AUTHENTICATION-MIB",
+        "T11-FC-SP-ZONING-MIB",
+        "T11-FC-SP-POLICY-MIB",
+        "T11-FC-SP-SA-MIB"
+      ],
+      "module_count": 5,
+      "area": "security",
+      "status": "pending"
+    },
+    {
+      "rfc": 5374,
+      "file": "origin/rfc5374.txt",
+      "modules": [
+        "ipsec"
+      ],
+      "module_count": 1,
+      "area": "security",
+      "status": "pending"
+    },
+    {
+      "rfc": 5408,
+      "file": "origin/rfc5408.txt",
+      "modules": [
+        "IBEARCH-module"
+      ],
+      "module_count": 1,
+      "area": "applications",
+      "status": "pending"
+    },
+    {
+      "rfc": 5409,
+      "file": "origin/rfc5409.txt",
+      "modules": [
+        "IBECMS-module"
+      ],
+      "module_count": 1,
+      "area": "security",
+      "status": "pending"
+    },
+    {
+      "rfc": 5427,
+      "file": "origin/rfc5427.txt",
+      "modules": [
+        "SYSLOG-TC-MIB"
+      ],
+      "module_count": 1,
+      "area": "ops",
+      "status": "pending"
+    },
+    {
+      "rfc": 5428,
+      "file": "origin/rfc5428.txt",
+      "modules": [
+        "PKTC-IETF-EVENT-MIB"
+      ],
+      "module_count": 1,
+      "area": "ops",
+      "status": "pending"
+    },
+    {
+      "rfc": 5480,
+      "file": "origin/rfc5480.txt",
+      "modules": [
+        "PKIX1Algorithms2008"
+      ],
+      "module_count": 1,
+      "area": "security",
+      "status": "pending"
+    },
+    {
+      "rfc": 5488,
+      "file": "origin/rfc5488.txt",
+      "modules": [
+        "NEMO-MIB"
+      ],
+      "module_count": 1,
+      "area": "ops",
+      "status": "pending"
+    },
+    {
+      "rfc": 5519,
+      "file": "origin/rfc5519.txt",
+      "modules": [
+        "MGMD-STD-MIB"
+      ],
+      "module_count": 1,
+      "area": "ops",
+      "status": "pending"
+    },
+    {
+      "rfc": 5525,
+      "file": "origin/rfc5525.txt",
+      "modules": [
+        "RSERPOOL-MIB"
+      ],
+      "module_count": 1,
+      "area": "ops",
+      "status": "pending"
+    },
+    {
+      "rfc": 5542,
+      "file": "origin/rfc5542.txt",
+      "modules": [
+        "PW-TC-STD-MIB"
+      ],
+      "module_count": 1,
+      "area": "ops",
+      "status": "pending"
+    },
+    {
+      "rfc": 5544,
+      "file": "origin/rfc5544.txt",
+      "modules": [
+        "TimeStampedDataModule"
+      ],
+      "module_count": 1,
+      "area": "applications",
+      "status": "pending"
+    },
+    {
+      "rfc": 5591,
+      "file": "origin/rfc5591.txt",
+      "modules": [
+        "SNMP-TSM-MIB"
+      ],
+      "module_count": 1,
+      "area": "ops",
+      "status": "pending"
+    },
+    {
+      "rfc": 5592,
+      "file": "origin/rfc5592.txt",
+      "modules": [
+        "SNMP-SSH-TM-MIB"
+      ],
+      "module_count": 1,
+      "area": "ops",
+      "status": "pending"
+    },
+    {
+      "rfc": 5601,
+      "file": "origin/rfc5601.txt",
+      "modules": [
+        "IANA-PWE3-MIB",
+        "PW-STD-MIB"
+      ],
+      "module_count": 2,
+      "area": "ops",
+      "status": "pending"
+    },
+    {
+      "rfc": 5602,
+      "file": "origin/rfc5602.txt",
+      "modules": [
+        "PW-MPLS-STD-MIB"
+      ],
+      "module_count": 1,
+      "area": "ops",
+      "status": "pending"
+    },
+    {
+      "rfc": 5603,
+      "file": "origin/rfc5603.txt",
+      "modules": [
+        "PW-ENET-STD-MIB"
+      ],
+      "module_count": 1,
+      "area": "ops",
+      "status": "pending"
+    },
+    {
+      "rfc": 5604,
+      "file": "origin/rfc5604.txt",
+      "modules": [
+        "PW-TDM-MIB"
+      ],
+      "module_count": 1,
+      "area": "ops",
+      "status": "pending"
+    },
+    {
+      "rfc": 5605,
+      "file": "origin/rfc5605.txt",
+      "modules": [
+        "PW-ATM-MIB"
+      ],
+      "module_count": 1,
+      "area": "internet",
+      "status": "pending"
+    },
+    {
+      "rfc": 5636,
+      "file": "origin/rfc5636.txt",
+      "modules": [
+        "Appendix"
+      ],
+      "module_count": 1,
+      "area": "security",
+      "status": "pending"
+    },
+    {
+      "rfc": 5643,
+      "file": "origin/rfc5643.txt",
+      "modules": [
+        "OSPFV3-MIB"
+      ],
+      "module_count": 1,
+      "area": "internet",
+      "status": "pending"
+    },
+    {
+      "rfc": 5649,
+      "file": "origin/rfc5649.txt",
+      "modules": [
+        "AESKeyWrapWithPad-88",
+        "AESKeyWrapWithPad-02"
+      ],
+      "module_count": 2,
+      "area": "applications",
+      "status": "pending"
+    },
+    {
+      "rfc": 5650,
+      "file": "origin/rfc5650.txt",
+      "modules": [
+        "VDSL2-LINE-TC-MIB",
+        "VDSL2-LINE-MIB"
+      ],
+      "module_count": 2,
+      "area": "ops",
+      "status": "pending"
+    },
+    {
+      "rfc": 5652,
+      "file": "origin/rfc5652.txt",
+      "modules": [
+        "CryptographicMessageSyntax2004",
+        "AttributeCertificateVersion1"
+      ],
+      "module_count": 2,
+      "area": "security",
+      "status": "pending"
+    },
+    {
+      "rfc": 5676,
+      "file": "origin/rfc5676.txt",
+      "modules": [
+        "SYSLOG-MSG-MIB"
+      ],
+      "module_count": 1,
+      "area": "ops",
+      "status": "pending"
+    },
+    {
+      "rfc": 5697,
+      "file": "origin/rfc5697.txt",
+      "modules": [
+        "PKIXOtherCertsModule"
+      ],
+      "module_count": 1,
+      "area": "security",
+      "status": "pending"
+    },
+    {
+      "rfc": 5698,
+      "file": "origin/rfc5698.txt",
+      "modules": [
+        "DSSC"
+      ],
+      "module_count": 1,
+      "area": "transport",
+      "status": "pending"
+    },
+    {
+      "rfc": 5728,
+      "file": "origin/rfc5728.txt",
+      "modules": [
+        "DVB-RCS-MIB"
+      ],
+      "module_count": 1,
+      "area": "ops",
+      "status": "pending"
+    },
+    {
+      "rfc": 5751,
+      "file": "origin/rfc5751.txt",
+      "modules": [
+        "SecureMimeMessageV3dot1"
+      ],
+      "module_count": 1,
+      "area": "security",
+      "status": "pending"
+    },
+    {
+      "rfc": 5752,
+      "file": "origin/rfc5752.txt",
+      "modules": [
+        "MultipleSignatures-2008"
+      ],
+      "module_count": 1,
+      "area": "applications",
+      "status": "pending"
+    },
+    {
+      "rfc": 5753,
+      "file": "origin/rfc5753.txt",
+      "modules": [
+        "CMSECCAlgs-2009-88",
+        "CMSECCAlgs-2009-02"
+      ],
+      "module_count": 2,
+      "area": "security",
+      "status": "pending"
+    },
+    {
+      "rfc": 5755,
+      "file": "origin/rfc5755.txt",
+      "modules": [
+        "PKIXAttributeCertificate-2008"
+      ],
+      "module_count": 1,
+      "area": "security",
+      "status": "pending"
+    },
+    {
+      "rfc": 5794,
+      "file": "origin/rfc5794.txt",
+      "modules": [
+        "AriaModesOfOperation"
+      ],
+      "module_count": 1,
+      "area": "routing",
+      "status": "pending"
+    },
+    {
+      "rfc": 5813,
+      "file": "origin/rfc5813.txt",
+      "modules": [
+        "FORCES-MIB"
+      ],
+      "module_count": 1,
+      "area": "ops",
+      "status": "pending"
+    },
+    {
+      "rfc": 5815,
+      "file": "origin/rfc5815.txt",
+      "modules": [
+        "IPFIX-MIB",
+        "IPFIX-SELECTOR-MIB"
+      ],
+      "module_count": 2,
+      "area": "applications",
+      "status": "pending"
+    },
+    {
+      "rfc": 5833,
+      "file": "origin/rfc5833.txt",
+      "modules": [
+        "CAPWAP-BASE-MIB"
+      ],
+      "module_count": 1,
+      "area": "ops",
+      "status": "pending"
+    },
+    {
+      "rfc": 5834,
+      "file": "origin/rfc5834.txt",
+      "modules": [
+        "CAPWAP-DOT11-MIB"
+      ],
+      "module_count": 1,
+      "area": "ops",
+      "status": "pending"
+    },
+    {
+      "rfc": 5907,
+      "file": "origin/rfc5907.txt",
+      "modules": [
+        "NTPv4-MIB"
+      ],
+      "module_count": 1,
+      "area": "ops",
+      "status": "pending"
+    },
+    {
+      "rfc": 5911,
+      "file": "origin/rfc5911.txt",
+      "modules": [
+        "Hoffman",
+        "CryptographicMessageSyntaxAlgorithms-2009",
+        "CMSAesRsaesOaep-2009",
+        "SecureMimeMessageV3dot1-2009",
+        "CryptographicMessageSyntax-2009",
+        "CMSFirmwareWrapper-2009",
+        "ERS",
+        "ExtendedSecurityServices-2009",
+        "CMS-AuthEnvelopedData-2009",
+        "CMS-AES-CCM-and-AES-GCM-2009",
+        "SMIMESymmetricKeyDistribution-2009"
+      ],
+      "module_count": 11,
+      "area": "security",
+      "status": "pending"
+    },
+    {
+      "rfc": 5912,
+      "file": "origin/rfc5912.txt",
+      "modules": [
+        "PKIX-CommonTypes-2009",
+        "AlgorithmInformation-2009",
+        "OCSP-2009",
+        "PKCS-10",
+        "PKIXAlgs-2009",
+        "AttributeCertificateVersion1-2009",
+        "PKIX1-PSS-OAEP-Algorithms-2009",
+        "PKIXCMP-2009",
+        "PKIXCRMF-2009",
+        "SCVP-2009",
+        "EnrollmentMessageSyntax-2009",
+        "PKIXAttributeCertificate-2009",
+        "PKIX1Explicit-2009",
+        "PKIX1Implicit-2009",
+        "PKIX-X400Address-2009"
+      ],
+      "module_count": 15,
+      "area": "security",
+      "status": "pending"
+    },
+    {
+      "rfc": 5913,
+      "file": "origin/rfc5913.txt",
+      "modules": [
+        "ClearanceConstraints"
+      ],
+      "module_count": 1,
+      "area": "security",
+      "status": "pending"
+    },
+    {
+      "rfc": 5914,
+      "file": "origin/rfc5914.txt",
+      "modules": [
+        "TrustAnchorInfoModule",
+        "TrustAnchorInfoModule-88"
+      ],
+      "module_count": 2,
+      "area": "transport",
+      "status": "pending"
+    },
+    {
+      "rfc": 5915,
+      "file": "origin/rfc5915.txt",
+      "modules": [
+        "ECPrivateKey"
+      ],
+      "module_count": 1,
+      "area": "security",
+      "status": "pending"
+    },
+    {
+      "rfc": 5916,
+      "file": "origin/rfc5916.txt",
+      "modules": [
+        "DeviceOwnerAttribute-2008"
+      ],
+      "module_count": 1,
+      "area": "applications",
+      "status": "pending"
+    },
+    {
+      "rfc": 5917,
+      "file": "origin/rfc5917.txt",
+      "modules": [
+        "ClearanceSponsorAttribute-2008"
+      ],
+      "module_count": 1,
+      "area": "applications",
+      "status": "pending"
+    },
+    {
+      "rfc": 5924,
+      "file": "origin/rfc5924.txt",
+      "modules": [
+        "SIPDomainCertExtn"
+      ],
+      "module_count": 1,
+      "area": "realtime",
+      "status": "pending"
+    },
+    {
+      "rfc": 5934,
+      "file": "origin/rfc5934.txt",
+      "modules": [
+        "TAMP-Protocol-v2",
+        "TAMP-Protocol-v2-88"
+      ],
+      "module_count": 2,
+      "area": "security",
+      "status": "pending"
+    },
+    {
+      "rfc": 5940,
+      "file": "origin/rfc5940.txt",
+      "modules": [
+        "CMS-Other-RIs-2009-88",
+        "CMS-Other-RIs-2009-02"
+      ],
+      "module_count": 2,
+      "area": "security",
+      "status": "pending"
+    },
+    {
+      "rfc": 5953,
+      "file": "origin/rfc5953.txt",
+      "modules": [
+        "SNMP-TLS-TM-MIB"
+      ],
+      "module_count": 1,
+      "area": "ops",
+      "status": "pending"
+    },
+    {
+      "rfc": 5958,
+      "file": "origin/rfc5958.txt",
+      "modules": [
+        "AsymmetricKeyPackageModuleV1"
+      ],
+      "module_count": 1,
+      "area": "security",
+      "status": "pending"
+    },
+    {
+      "rfc": 5990,
+      "file": "origin/rfc5990.txt",
+      "modules": [
+        "CMS-RSA-KEM"
+      ],
+      "module_count": 1,
+      "area": "security",
+      "status": "pending"
+    },
+    {
+      "rfc": 5996,
+      "file": "origin/rfc5996.txt",
+      "modules": [
+        "CertBundle"
+      ],
+      "module_count": 1,
+      "area": "security",
+      "status": "pending"
+    },
+    {
+      "rfc": 6010,
+      "file": "origin/rfc6010.txt",
+      "modules": [
+        "CMSContentConstraintsCertExtn",
+        "CMSContentConstraintsCertExtn-88"
+      ],
+      "module_count": 2,
+      "area": "security",
+      "status": "pending"
+    },
+    {
+      "rfc": 6019,
+      "file": "origin/rfc6019.txt",
+      "modules": [
+        "BinarySigningTimeModule"
+      ],
+      "module_count": 1,
+      "area": "security",
+      "status": "pending"
+    },
+    {
+      "rfc": 6031,
+      "file": "origin/rfc6031.txt",
+      "modules": [
+        "SymmetricKeyPackageModulev1",
+        "PSKCAttributesModule"
+      ],
+      "module_count": 2,
+      "area": "routing",
+      "status": "pending"
+    },
+    {
+      "rfc": 6032,
+      "file": "origin/rfc6032.txt",
+      "modules": [
+        "EncryptedKeyPackageModuleV1"
+      ],
+      "module_count": 1,
+      "area": "security",
+      "status": "pending"
+    },
+    {
+      "rfc": 6065,
+      "file": "origin/rfc6065.txt",
+      "modules": [
+        "SNMP-VACM-AAA-MIB"
+      ],
+      "module_count": 1,
+      "area": "ops",
+      "status": "pending"
+    },
+    {
+      "rfc": 6113,
+      "file": "origin/rfc6113.txt",
+      "modules": [
+        "KerberosPreauthFramework"
+      ],
+      "module_count": 1,
+      "area": "security",
+      "status": "pending"
+    },
+    {
+      "rfc": 6170,
+      "file": "origin/rfc6170.txt",
+      "modules": [
+        "CERT-IMAGE-MODULE"
+      ],
+      "module_count": 1,
+      "area": "applications",
+      "status": "pending"
+    },
+    {
+      "rfc": 6173,
+      "file": "origin/rfc6173.txt",
+      "modules": [
+        "IFCP-MGMT-MIB"
+      ],
+      "module_count": 1,
+      "area": "ops",
+      "status": "pending"
+    },
+    {
+      "rfc": 6210,
+      "file": "origin/rfc6210.txt",
+      "modules": [
+        "MD5-HASH-EXPERIMENT"
+      ],
+      "module_count": 1,
+      "area": "applications",
+      "status": "pending"
+    },
+    {
+      "rfc": 6211,
+      "file": "origin/rfc6211.txt",
+      "modules": [
+        "CMSAlgorithmProtectionAttribute"
+      ],
+      "module_count": 1,
+      "area": "security",
+      "status": "pending"
+    },
+    {
+      "rfc": 6240,
+      "file": "origin/rfc6240.txt",
+      "modules": [
+        "PW-CEP-STD-MIB"
+      ],
+      "module_count": 1,
+      "area": "ops",
+      "status": "pending"
+    },
+    {
+      "rfc": 6268,
+      "file": "origin/rfc6268.txt",
+      "modules": [
+        "CompressedDataContent-2010",
+        "IPAddrAndASCertExtn-2010",
+        "BinarySigningTimeModule-2010",
+        "ContentCollectionModule-2010",
+        "HMAC-2010",
+        "WLANCertExtn-2010",
+        "CMS-AuthEnvelopedData-2010",
+        "CryptographicMessageSyntax-2010",
+        "MultipleSignatures-2010"
+      ],
+      "module_count": 9,
+      "area": "security",
+      "status": "pending"
+    },
+    {
+      "rfc": 6277,
+      "file": "origin/rfc6277.txt",
+      "modules": [
+        "OCSP-AGILITY-2009",
+        "OCSP-AGILITY-88"
+      ],
+      "module_count": 2,
+      "area": "security",
+      "status": "pending"
+    },
+    {
+      "rfc": 6340,
+      "file": "origin/rfc6340.txt",
+      "modules": [
+        "FLOAT-TC-MIB"
+      ],
+      "module_count": 1,
+      "area": "ops",
+      "status": "pending"
+    },
+    {
+      "rfc": 6353,
+      "file": "origin/rfc6353.txt",
+      "modules": [
+        "SNMP-TLS-TM-MIB"
+      ],
+      "module_count": 1,
+      "area": "ops",
+      "status": "pending"
+    },
+    {
+      "rfc": 6402,
+      "file": "origin/rfc6402.txt",
+      "modules": [
+        "EnrollmentMessageSyntax-2011-v88",
+        "EnrollmentMessageSyntax-2011-v08"
+      ],
+      "module_count": 2,
+      "area": "security",
+      "status": "pending"
+    },
+    {
+      "rfc": 6445,
+      "file": "origin/rfc6445.txt",
+      "modules": [
+        "MPLS-FRR-GENERAL-STD-MIB",
+        "MPLS-FRR-ONE2ONE-STD-MIB",
+        "MPLS-FRR-FACILITY-STD-MIB"
+      ],
+      "module_count": 3,
+      "area": "internet",
+      "status": "pending"
+    },
+    {
+      "rfc": 6475,
+      "file": "origin/rfc6475.txt",
+      "modules": [
+        "PMIPV6-TC-MIB",
+        "PMIPV6-MIB"
+      ],
+      "module_count": 2,
+      "area": "ops",
+      "status": "pending"
+    },
+    {
+      "rfc": 6482,
+      "file": "origin/rfc6482.txt",
+      "modules": [
+        "RPKI-ROA"
+      ],
+      "module_count": 1,
+      "area": "security",
+      "status": "pending"
+    },
+    {
+      "rfc": 6486,
+      "file": "origin/rfc6486.txt",
+      "modules": [
+        "RPKIManifest"
+      ],
+      "module_count": 1,
+      "area": "security",
+      "status": "pending"
+    },
+    {
+      "rfc": 6494,
+      "file": "origin/rfc6494.txt",
+      "modules": [
+        "SENDCertExtns"
+      ],
+      "module_count": 1,
+      "area": "security",
+      "status": "pending"
+    },
+    {
+      "rfc": 6527,
+      "file": "origin/rfc6527.txt",
+      "modules": [
+        "VRRPV3-MIB"
+      ],
+      "module_count": 1,
+      "area": "ops",
+      "status": "pending"
+    },
+    {
+      "rfc": 6560,
+      "file": "origin/rfc6560.txt",
+      "modules": [
+        "OTPKerberos"
+      ],
+      "module_count": 1,
+      "area": "security",
+      "status": "pending"
+    },
+    {
+      "rfc": 6615,
+      "file": "origin/rfc6615.txt",
+      "modules": [
+        "IPFIX-MIB",
+        "IPFIX-SELECTOR-MIB"
+      ],
+      "module_count": 2,
+      "area": "applications",
+      "status": "pending"
+    },
+    {
+      "rfc": 6664,
+      "file": "origin/rfc6664.txt",
+      "modules": [
+        "PUBLIC-KEY-SMIME-CAPABILITIES",
+        "PUBLIC-KEY-SMIME-CAPABILITIES-88"
+      ],
+      "module_count": 2,
+      "area": "security",
+      "status": "pending"
+    },
+    {
+      "rfc": 6727,
+      "file": "origin/rfc6727.txt",
+      "modules": [
+        "PSAMP-MIB"
+      ],
+      "module_count": 1,
+      "area": "ops",
+      "status": "pending"
+    },
+    {
+      "rfc": 6765,
+      "file": "origin/rfc6765.txt",
+      "modules": [
+        "GBOND-MIB",
+        "IANA-GBOND-TC-MIB"
+      ],
+      "module_count": 2,
+      "area": "ops",
+      "status": "pending"
+    },
+    {
+      "rfc": 6766,
+      "file": "origin/rfc6766.txt",
+      "modules": [
+        "G9983-MIB"
+      ],
+      "module_count": 1,
+      "area": "applications",
+      "status": "pending"
+    },
+    {
+      "rfc": 6767,
+      "file": "origin/rfc6767.txt",
+      "modules": [
+        "G9982-MIB"
+      ],
+      "module_count": 1,
+      "area": "ops",
+      "status": "pending"
+    },
+    {
+      "rfc": 6768,
+      "file": "origin/rfc6768.txt",
+      "modules": [
+        "G9981-MIB"
+      ],
+      "module_count": 1,
+      "area": "ops",
+      "status": "pending"
+    },
+    {
+      "rfc": 6779,
+      "file": "origin/rfc6779.txt",
+      "modules": [
+        "NHDP-MIB"
+      ],
+      "module_count": 1,
+      "area": "ops",
+      "status": "pending"
+    },
+    {
+      "rfc": 6825,
+      "file": "origin/rfc6825.txt",
+      "modules": [
+        "TED-MIB"
+      ],
+      "module_count": 1,
+      "area": "internet",
+      "status": "pending"
+    },
+    {
+      "rfc": 6850,
+      "file": "origin/rfc6850.txt",
+      "modules": [
+        "RBRIDGE-MIB"
+      ],
+      "module_count": 1,
+      "area": "internet",
+      "status": "pending"
+    },
+    {
+      "rfc": 6933,
+      "file": "origin/rfc6933.txt",
+      "modules": [
+        "ENTITY-MIB",
+        "IANA-ENTITY-MIB",
+        "UUID-TC-MIB"
+      ],
+      "module_count": 3,
+      "area": "ops",
+      "status": "pending"
+    },
+    {
+      "rfc": 6945,
+      "file": "origin/rfc6945.txt",
+      "modules": [
+        "RPKI-ROUTER-MIB"
+      ],
+      "module_count": 1,
+      "area": "ops",
+      "status": "pending"
+    },
+    {
+      "rfc": 6955,
+      "file": "origin/rfc6955.txt",
+      "modules": [
+        "DH-Sign"
+      ],
+      "module_count": 1,
+      "area": "security",
+      "status": "pending"
+    },
+    {
+      "rfc": 6960,
+      "file": "origin/rfc6960.txt",
+      "modules": [
+        "OCSP-2013-88",
+        "OCSP-2013-08"
+      ],
+      "module_count": 2,
+      "area": "security",
+      "status": "pending"
+    },
+    {
+      "rfc": 7052,
+      "file": "origin/rfc7052.txt",
+      "modules": [
+        "LISP-MIB"
+      ],
+      "module_count": 1,
+      "area": "applications",
+      "status": "pending"
+    },
+    {
+      "rfc": 7055,
+      "file": "origin/rfc7055.txt",
+      "modules": [
+        "GSS-API"
+      ],
+      "module_count": 1,
+      "area": "ops",
+      "status": "pending"
+    },
+    {
+      "rfc": 7147,
+      "file": "origin/rfc7147.txt",
+      "modules": [
+        "ISCSI-MIB"
+      ],
+      "module_count": 1,
+      "area": "ops",
+      "status": "pending"
+    },
+    {
+      "rfc": 7184,
+      "file": "origin/rfc7184.txt",
+      "modules": [
+        "OLSRv2-MIB",
+        "IANA-OLSRv2-LINK-METRIC-TYPE-MIB"
+      ],
+      "module_count": 2,
+      "area": "ops",
+      "status": "pending"
+    },
+    {
+      "rfc": 7191,
+      "file": "origin/rfc7191.txt",
+      "modules": [
+        "KeyPackageReceiptAndErrorModuleV2"
+      ],
+      "module_count": 1,
+      "area": "security",
+      "status": "pending"
+    },
+    {
+      "rfc": 7229,
+      "file": "origin/rfc7229.txt",
+      "modules": [
+        "PKIXTestCertPolicies"
+      ],
+      "module_count": 1,
+      "area": "security",
+      "status": "pending"
+    },
+    {
+      "rfc": 7257,
+      "file": "origin/rfc7257.txt",
+      "modules": [
+        "VPLS-GENERIC-MIB",
+        "VPLS-LDP-MIB",
+        "VPLS-BGP-MIB"
+      ],
+      "module_count": 3,
+      "area": "routing",
+      "status": "pending"
+    },
+    {
+      "rfc": 7292,
+      "file": "origin/rfc7292.txt",
+      "modules": [
+        "PKCS-12"
+      ],
+      "module_count": 1,
+      "area": "security",
+      "status": "pending"
+    },
+    {
+      "rfc": 7296,
+      "file": "origin/rfc7296.txt",
+      "modules": [
+        "CertBundle"
+      ],
+      "module_count": 1,
+      "area": "security",
+      "status": "pending"
+    },
+    {
+      "rfc": 7330,
+      "file": "origin/rfc7330.txt",
+      "modules": [
+        "BFD-TC-STD-MIB",
+        "IANA-BFD-TC-STD-MIB"
+      ],
+      "module_count": 2,
+      "area": "ops",
+      "status": "pending"
+    },
+    {
+      "rfc": 7331,
+      "file": "origin/rfc7331.txt",
+      "modules": [
+        "BFD-STD-MIB"
+      ],
+      "module_count": 1,
+      "area": "ops",
+      "status": "pending"
+    },
+    {
+      "rfc": 7367,
+      "file": "origin/rfc7367.txt",
+      "modules": [
+        "SMF-MIB",
+        "IANA-SMF-MIB"
+      ],
+      "module_count": 2,
+      "area": "ops",
+      "status": "pending"
+    },
+    {
+      "rfc": 7388,
+      "file": "origin/rfc7388.txt",
+      "modules": [
+        "LOWPAN-MIB"
+      ],
+      "module_count": 1,
+      "area": "ops",
+      "status": "pending"
+    },
+    {
+      "rfc": 7420,
+      "file": "origin/rfc7420.txt",
+      "modules": [
+        "PCE-PCEP-MIB"
+      ],
+      "module_count": 1,
+      "area": "applications",
+      "status": "pending"
+    },
+    {
+      "rfc": 7453,
+      "file": "origin/rfc7453.txt",
+      "modules": [
+        "MPLS-TC-EXT-STD-MIB",
+        "MPLS-ID-STD-MIB",
+        "MPLS-LSR-EXT-STD-MIB",
+        "MPLS-TE-EXT-STD-MIB"
+      ],
+      "module_count": 4,
+      "area": "internet",
+      "status": "pending"
+    },
+    {
+      "rfc": 7460,
+      "file": "origin/rfc7460.txt",
+      "modules": [
+        "IANAPowerStateSet-MIB",
+        "ENERGY-OBJECT-MIB",
+        "POWER-ATTRIBUTES-MIB"
+      ],
+      "module_count": 3,
+      "area": "internet",
+      "status": "pending"
+    },
+    {
+      "rfc": 7461,
+      "file": "origin/rfc7461.txt",
+      "modules": [
+        "ENERGY-OBJECT-CONTEXT-MIB",
+        "IANA-ENERGY-RELATION-MIB"
+      ],
+      "module_count": 2,
+      "area": "ops",
+      "status": "pending"
+    },
+    {
+      "rfc": 7508,
+      "file": "origin/rfc7508.txt",
+      "modules": [
+        "mod-SMimeSecureHeadersV1"
+      ],
+      "module_count": 1,
+      "area": "applications",
+      "status": "pending"
+    },
+    {
+      "rfc": 7577,
+      "file": "origin/rfc7577.txt",
+      "modules": [
+        "BATTERY-MIB"
+      ],
+      "module_count": 1,
+      "area": "ops",
+      "status": "pending"
+    },
+    {
+      "rfc": 7585,
+      "file": "origin/rfc7585.txt",
+      "modules": [
+        "PKIXNaiRealm08"
+      ],
+      "module_count": 1,
+      "area": "security",
+      "status": "pending"
+    },
+    {
+      "rfc": 7630,
+      "file": "origin/rfc7630.txt",
+      "modules": [
+        "SNMP-USM-HMAC-SHA2-MIB"
+      ],
+      "module_count": 1,
+      "area": "ops",
+      "status": "pending"
+    },
+    {
+      "rfc": 7633,
+      "file": "origin/rfc7633.txt",
+      "modules": [
+        "TLS-Feature-Module-2015"
+      ],
+      "module_count": 1,
+      "area": "security",
+      "status": "pending"
+    },
+    {
+      "rfc": 7658,
+      "file": "origin/rfc7658.txt",
+      "modules": [
+        "NAT-MIB"
+      ],
+      "module_count": 1,
+      "area": "ops",
+      "status": "pending"
+    },
+    {
+      "rfc": 7659,
+      "file": "origin/rfc7659.txt",
+      "modules": [
+        "NATV2-MIB"
+      ],
+      "module_count": 1,
+      "area": "ops",
+      "status": "pending"
+    },
+    {
+      "rfc": 7666,
+      "file": "origin/rfc7666.txt",
+      "modules": [
+        "VM-MIB",
+        "IANA-STORAGE-MEDIA-TYPE-MIB"
+      ],
+      "module_count": 2,
+      "area": "applications",
+      "status": "pending"
+    },
+    {
+      "rfc": 7697,
+      "file": "origin/rfc7697.txt",
+      "modules": [
+        "MPLS-OAM-ID-STD-MIB"
+      ],
+      "module_count": 1,
+      "area": "internet",
+      "status": "pending"
+    },
+    {
+      "rfc": 7751,
+      "file": "origin/rfc7751.txt",
+      "modules": [
+        "KerberosV5CAMMAC"
+      ],
+      "module_count": 1,
+      "area": "security",
+      "status": "pending"
+    },
+    {
+      "rfc": 7773,
+      "file": "origin/rfc7773.txt",
+      "modules": [
+        "ACE-88",
+        "ACE-08"
+      ],
+      "module_count": 2,
+      "area": "security",
+      "status": "pending"
+    },
+    {
+      "rfc": 7784,
+      "file": "origin/rfc7784.txt",
+      "modules": [
+        "TRILL-OAM-MIB"
+      ],
+      "module_count": 1,
+      "area": "ops",
+      "status": "pending"
+    },
+    {
+      "rfc": 7856,
+      "file": "origin/rfc7856.txt",
+      "modules": [
+        "SOFTWIRE-MESH-MIB"
+      ],
+      "module_count": 1,
+      "area": "ops",
+      "status": "pending"
+    },
+    {
+      "rfc": 7860,
+      "file": "origin/rfc7860.txt",
+      "modules": [
+        "SNMP-USM-HMAC-SHA2-MIB"
+      ],
+      "module_count": 1,
+      "area": "ops",
+      "status": "pending"
+    },
+    {
+      "rfc": 7870,
+      "file": "origin/rfc7870.txt",
+      "modules": [
+        "DSLite-MIB"
+      ],
+      "module_count": 1,
+      "area": "internet",
+      "status": "pending"
+    },
+    {
+      "rfc": 7894,
+      "file": "origin/rfc7894.txt",
+      "modules": [
+        "Mod-EST-Alt-Challenge"
+      ],
+      "module_count": 1,
+      "area": "security",
+      "status": "pending"
+    },
+    {
+      "rfc": 7906,
+      "file": "origin/rfc7906.txt",
+      "modules": [
+        "KMAttributes2012"
+      ],
+      "module_count": 1,
+      "area": "security",
+      "status": "pending"
+    },
+    {
+      "rfc": 7914,
+      "file": "origin/rfc7914.txt",
+      "modules": [
+        "scrypt-0"
+      ],
+      "module_count": 1,
+      "area": "applications",
+      "status": "pending"
+    },
+    {
+      "rfc": 7939,
+      "file": "origin/rfc7939.txt",
+      "modules": [
+        "NHDP-MIB"
+      ],
+      "module_count": 1,
+      "area": "ops",
+      "status": "pending"
+    },
+    {
+      "rfc": 7958,
+      "file": "origin/rfc7958.txt",
+      "modules": [
+        "ResourceRecord"
+      ],
+      "module_count": 1,
+      "area": "applications",
+      "status": "pending"
+    },
+    {
+      "rfc": 8017,
+      "file": "origin/rfc8017.txt",
+      "modules": [
+        "PKCS-1"
+      ],
+      "module_count": 1,
+      "area": "security",
+      "status": "pending"
+    },
+    {
+      "rfc": 8018,
+      "file": "origin/rfc8018.txt",
+      "modules": [
+        "PKCS5v2-1"
+      ],
+      "module_count": 1,
+      "area": "security",
+      "status": "pending"
+    },
+    {
+      "rfc": 8096,
+      "file": "origin/rfc8096.txt",
+      "modules": [
+        "IPV6-TC",
+        "IPV6-MIB",
+        "IPV6-ICMP-MIB",
+        "IPV6-UDP-MIB",
+        "IPV6-TCP-MIB"
+      ],
+      "module_count": 5,
+      "area": "internet",
+      "status": "pending"
+    },
+    {
+      "rfc": 8103,
+      "file": "origin/rfc8103.txt",
+      "modules": [
+        "CMS-AEADChaCha20Poly1305"
+      ],
+      "module_count": 1,
+      "area": "applications",
+      "status": "pending"
+    },
+    {
+      "rfc": 8129,
+      "file": "origin/rfc8129.txt",
+      "modules": [
+        "KerberosV5AuthenticationIndicators"
+      ],
+      "module_count": 1,
+      "area": "security",
+      "status": "pending"
+    },
+    {
+      "rfc": 8150,
+      "file": "origin/rfc8150.txt",
+      "modules": [
+        "MPLS-LPS-MIB"
+      ],
+      "module_count": 1,
+      "area": "ops",
+      "status": "pending"
+    },
+    {
+      "rfc": 8173,
+      "file": "origin/rfc8173.txt",
+      "modules": [
+        "PTPBASE-MIB"
+      ],
+      "module_count": 1,
+      "area": "ops",
+      "status": "pending"
+    },
+    {
+      "rfc": 8209,
+      "file": "origin/rfc8209.txt",
+      "modules": [
+        "BGPSECEKU"
+      ],
+      "module_count": 1,
+      "area": "routing",
+      "status": "pending"
+    },
+    {
+      "rfc": 8226,
+      "file": "origin/rfc8226.txt",
+      "modules": [
+        "TN-Module-2016"
+      ],
+      "module_count": 1,
+      "area": "security",
+      "status": "pending"
+    },
+    {
+      "rfc": 8360,
+      "file": "origin/rfc8360.txt",
+      "modules": [
+        "IPAddrAndASCertExtn-v2",
+        "IPAddrAndASCertExtn-2010v2"
+      ],
+      "module_count": 2,
+      "area": "routing",
+      "status": "pending"
+    },
+    {
+      "rfc": 8389,
+      "file": "origin/rfc8389.txt",
+      "modules": [
+        "MAP-E-MIB"
+      ],
+      "module_count": 1,
+      "area": "ops",
+      "status": "pending"
+    },
+    {
+      "rfc": 8398,
+      "file": "origin/rfc8398.txt",
+      "modules": [
+        "LAMPS-EaiAddresses-2016"
+      ],
+      "module_count": 1,
+      "area": "applications",
+      "status": "pending"
+    },
+    {
+      "rfc": 8410,
+      "file": "origin/rfc8410.txt",
+      "modules": [
+        "Safecurves-pkix-18"
+      ],
+      "module_count": 1,
+      "area": "security",
+      "status": "pending"
+    },
+    {
+      "rfc": 8418,
+      "file": "origin/rfc8418.txt",
+      "modules": [
+        "CMSECDHAlgs-2017"
+      ],
+      "module_count": 1,
+      "area": "security",
+      "status": "pending"
+    },
+    {
+      "rfc": 8479,
+      "file": "origin/rfc8479.txt",
+      "modules": [
+        "PrivateKeyValidationAttrV1"
+      ],
+      "module_count": 1,
+      "area": "security",
+      "status": "pending"
+    },
+    {
+      "rfc": 8494,
+      "file": "origin/rfc8494.txt",
+      "modules": [
+        "Wilson"
+      ],
+      "module_count": 1,
+      "area": "applications",
+      "status": "pending"
+    },
+    {
+      "rfc": 8502,
+      "file": "origin/rfc8502.txt",
+      "modules": [
+        "L2L3-VPN-MULTICAST-TC-MIB",
+        "L2L3-VPN-MULTICAST-MIB"
+      ],
+      "module_count": 2,
+      "area": "internet",
+      "status": "pending"
+    },
+    {
+      "rfc": 8503,
+      "file": "origin/rfc8503.txt",
+      "modules": [
+        "BGP-MPLS-LAYER3-VPN-MULTICAST-MIB"
+      ],
+      "module_count": 1,
+      "area": "routing",
+      "status": "pending"
+    },
+    {
+      "rfc": 8520,
+      "file": "origin/rfc8520.txt",
+      "modules": [
+        "MUDURLExtnModule-2016"
+      ],
+      "module_count": 1,
+      "area": "internet",
+      "status": "pending"
+    },
+    {
+      "rfc": 8551,
+      "file": "origin/rfc8551.txt",
+      "modules": [
+        "SecureMimeMessageV3dot1"
+      ],
+      "module_count": 1,
+      "area": "security",
+      "status": "pending"
+    },
+    {
+      "rfc": 8619,
+      "file": "origin/rfc8619.txt",
+      "modules": [
+        "HKDF-OID-2019"
+      ],
+      "module_count": 1,
+      "area": "security",
+      "status": "pending"
+    },
+    {
+      "rfc": 8636,
+      "file": "origin/rfc8636.txt",
+      "modules": [
+        "KerberosV5-PK-INIT-Agility-SPEC"
+      ],
+      "module_count": 1,
+      "area": "security",
+      "status": "done"
+    },
+    {
+      "rfc": 8649,
+      "file": "origin/rfc8649.txt",
+      "modules": [
+        "HashedRootKeyCertExtn"
+      ],
+      "module_count": 1,
+      "area": "security",
+      "status": "pending"
+    },
+    {
+      "rfc": 8692,
+      "file": "origin/rfc8692.txt",
+      "modules": [
+        "PKIXAlgsForSHAKE-2019"
+      ],
+      "module_count": 1,
+      "area": "security",
+      "status": "pending"
+    },
+    {
+      "rfc": 8696,
+      "file": "origin/rfc8696.txt",
+      "modules": [
+        "CMSORIforPSK-2019"
+      ],
+      "module_count": 1,
+      "area": "security",
+      "status": "pending"
+    },
+    {
+      "rfc": 8702,
+      "file": "origin/rfc8702.txt",
+      "modules": [
+        "CMSAlgsForSHAKE-2019"
+      ],
+      "module_count": 1,
+      "area": "security",
+      "status": "pending"
+    },
+    {
+      "rfc": 8708,
+      "file": "origin/rfc8708.txt",
+      "modules": [
+        "MTS-HashSig-2013"
+      ],
+      "module_count": 1,
+      "area": "applications",
+      "status": "pending"
+    },
+    {
+      "rfc": 8769,
+      "file": "origin/rfc8769.txt",
+      "modules": [
+        "CborContentTypes"
+      ],
+      "module_count": 1,
+      "area": "security",
+      "status": "pending"
+    },
+    {
+      "rfc": 8951,
+      "file": "origin/rfc8951.txt",
+      "modules": [
+        "PKIXEST-2019"
+      ],
+      "module_count": 1,
+      "area": "applications",
+      "status": "pending"
+    },
+    {
+      "rfc": 8994,
+      "file": "origin/rfc8994.txt",
+      "modules": [
+        "ANIMA-ACP-2020"
+      ],
+      "module_count": 1,
+      "area": "security",
+      "status": "pending"
+    },
+    {
+      "rfc": 8995,
+      "file": "origin/rfc8995.txt",
+      "modules": [
+        "MASAURLExtnModule-2016"
+      ],
+      "module_count": 1,
+      "area": "security",
+      "status": "pending"
+    },
+    {
+      "rfc": 9044,
+      "file": "origin/rfc9044.txt",
+      "modules": [
+        "CryptographicMessageSyntaxGMACAlgorithms"
+      ],
+      "module_count": 1,
+      "area": "security",
+      "status": "pending"
+    },
+    {
+      "rfc": 9118,
+      "file": "origin/rfc9118.txt",
+      "modules": [
+        "EnhancedJWTClaimConstraints-2021"
+      ],
+      "module_count": 1,
+      "area": "security",
+      "status": "pending"
+    },
+    {
+      "rfc": 9162,
+      "file": "origin/rfc9162.txt",
+      "modules": [
+        "form"
+      ],
+      "module_count": 1,
+      "area": "security",
+      "status": "pending"
+    },
+    {
+      "rfc": 9169,
+      "file": "origin/rfc9169.txt",
+      "modules": [
+        "ERS-2021",
+        "LTANS-SCVP-EXTENSION-2021"
+      ],
+      "module_count": 2,
+      "area": "security",
+      "status": "pending"
+    },
+    {
+      "rfc": 9174,
+      "file": "origin/rfc9174.txt",
+      "modules": [
+        "DTN-TCPCLv4-2021"
+      ],
+      "module_count": 1,
+      "area": "security",
+      "status": "pending"
+    },
+    {
+      "rfc": 9215,
+      "file": "origin/rfc9215.txt",
+      "modules": [
+        "GostR3410-2012-PKISyntax",
+        "RuStrongCertsSyntax"
+      ],
+      "module_count": 2,
+      "area": "security",
+      "status": "pending"
+    },
+    {
+      "rfc": 9286,
+      "file": "origin/rfc9286.txt",
+      "modules": [
+        "RPKIManifest"
+      ],
+      "module_count": 1,
+      "area": "security",
+      "status": "pending"
+    },
+    {
+      "rfc": 9289,
+      "file": "origin/rfc9289.txt",
+      "modules": [
+        "RPCwithTLS-2021"
+      ],
+      "module_count": 1,
+      "area": "security",
+      "status": "pending"
+    },
+    {
+      "rfc": 9310,
+      "file": "origin/rfc9310.txt",
+      "modules": [
+        "NFTypeCertExtn"
+      ],
+      "module_count": 1,
+      "area": "security",
+      "status": "pending"
+    },
+    {
+      "rfc": 9323,
+      "file": "origin/rfc9323.txt",
+      "modules": [
+        "RpkiSignedChecklist-2022"
+      ],
+      "module_count": 1,
+      "area": "applications",
+      "status": "pending"
+    },
+    {
+      "rfc": 9336,
+      "file": "origin/rfc9336.txt",
+      "modules": [
+        "DocSignEKU"
+      ],
+      "module_count": 1,
+      "area": "applications",
+      "status": "pending"
+    },
+    {
+      "rfc": 9345,
+      "file": "origin/rfc9345.txt",
+      "modules": [
+        "DelegatedCredentialExtn"
+      ],
+      "module_count": 1,
+      "area": "security",
+      "status": "pending"
+    },
+    {
+      "rfc": 9349,
+      "file": "origin/rfc9349.txt",
+      "modules": [
+        "IP-TRAFFIC-FLOW-SECURITY-MIB"
+      ],
+      "module_count": 1,
+      "area": "ops",
+      "status": "pending"
+    },
+    {
+      "rfc": 9399,
+      "file": "origin/rfc9399.txt",
+      "modules": [
+        "LogotypeCertExtn",
+        "CERT-IMAGE-MODULE",
+        "LogotypeCertExtn-2022"
+      ],
+      "module_count": 3,
+      "area": "security",
+      "status": "pending"
+    },
+    {
+      "rfc": 9456,
+      "file": "origin/rfc9456.txt",
+      "modules": [
+        "SNMP-TLS-TM-MIB"
+      ],
+      "module_count": 1,
+      "area": "ops",
+      "status": "pending"
+    },
+    {
+      "rfc": 9480,
+      "file": "origin/rfc9480.txt",
+      "modules": [
+        "PKIXCMP",
+        "PKIXCMP-2021"
+      ],
+      "module_count": 2,
+      "area": "security",
+      "status": "pending"
+    },
+    {
+      "rfc": 9509,
+      "file": "origin/rfc9509.txt",
+      "modules": [
+        "id-mod-nf-eku"
+      ],
+      "module_count": 1,
+      "area": "security",
+      "status": "pending"
+    },
+    {
+      "rfc": 9548,
+      "file": "origin/rfc9548.txt",
+      "modules": [
+        "PKCS-12RU"
+      ],
+      "module_count": 1,
+      "area": "security",
+      "status": "pending"
+    },
+    {
+      "rfc": 9579,
+      "file": "origin/rfc9579.txt",
+      "modules": [
+        "PKCS12-PBMAC1-2023"
+      ],
+      "module_count": 1,
+      "area": "security",
+      "status": "pending"
+    },
+    {
+      "rfc": 9582,
+      "file": "origin/rfc9582.txt",
+      "modules": [
+        "RPKI-ROA-2023"
+      ],
+      "module_count": 1,
+      "area": "applications",
+      "status": "pending"
+    },
+    {
+      "rfc": 9588,
+      "file": "origin/rfc9588.txt",
+      "modules": [
+        "KerberosV5SPAKE"
+      ],
+      "module_count": 1,
+      "area": "routing",
+      "status": "pending"
+    },
+    {
+      "rfc": 9598,
+      "file": "origin/rfc9598.txt",
+      "modules": [
+        "LAMPS-EaiAddresses-2016"
+      ],
+      "module_count": 1,
+      "area": "applications",
+      "status": "pending"
+    },
+    {
+      "rfc": 9608,
+      "file": "origin/rfc9608.txt",
+      "modules": [
+        "NoRevAvailExtn"
+      ],
+      "module_count": 1,
+      "area": "security",
+      "status": "pending"
+    },
+    {
+      "rfc": 9629,
+      "file": "origin/rfc9629.txt",
+      "modules": [
+        "KEMAlgorithmInformation-2023",
+        "CMS-KEMRecipientInfo-2023"
+      ],
+      "module_count": 2,
+      "area": "security",
+      "status": "pending"
+    },
+    {
+      "rfc": 9654,
+      "file": "origin/rfc9654.txt",
+      "modules": [
+        "OCSP-2024-88",
+        "OCSP-2024-08"
+      ],
+      "module_count": 2,
+      "area": "security",
+      "status": "pending"
+    },
+    {
+      "rfc": 9688,
+      "file": "origin/rfc9688.txt",
+      "modules": [
+        "SHA3-OIDs-2023"
+      ],
+      "module_count": 1,
+      "area": "security",
+      "status": "pending"
+    },
+    {
+      "rfc": 9690,
+      "file": "origin/rfc9690.txt",
+      "modules": [
+        "CMS-RSA-KEM-2023"
+      ],
+      "module_count": 1,
+      "area": "security",
+      "status": "pending"
+    },
+    {
+      "rfc": 9691,
+      "file": "origin/rfc9691.txt",
+      "modules": [
+        "RPKISignedTrustAnchorList-2021"
+      ],
+      "module_count": 1,
+      "area": "applications",
+      "status": "pending"
+    },
+    {
+      "rfc": 9708,
+      "file": "origin/rfc9708.txt",
+      "modules": [
+        "MTS-HashSig-2013"
+      ],
+      "module_count": 1,
+      "area": "applications",
+      "status": "pending"
+    },
+    {
+      "rfc": 9709,
+      "file": "origin/rfc9709.txt",
+      "modules": [
+        "CMS-CEK-HKDF-SHA256-Module-2023"
+      ],
+      "module_count": 1,
+      "area": "security",
+      "status": "pending"
+    },
+    {
+      "rfc": 9734,
+      "file": "origin/rfc9734.txt",
+      "modules": [
+        "id-mod-im-eku"
+      ],
+      "module_count": 1,
+      "area": "applications",
+      "status": "pending"
+    },
+    {
+      "rfc": 9763,
+      "file": "origin/rfc9763.txt",
+      "modules": [
+        "RelatedCertificate"
+      ],
+      "module_count": 1,
+      "area": "security",
+      "status": "pending"
+    },
+    {
+      "rfc": 9802,
+      "file": "origin/rfc9802.txt",
+      "modules": [
+        "X509-SHBS-2024"
+      ],
+      "module_count": 1,
+      "area": "security",
+      "status": "pending"
+    },
+    {
+      "rfc": 9809,
+      "file": "origin/rfc9809.txt",
+      "modules": [
+        "id-mod-config-update-sc-eku"
+      ],
+      "module_count": 1,
+      "area": "security",
+      "status": "pending"
+    },
+    {
+      "rfc": 9810,
+      "file": "origin/rfc9810.txt",
+      "modules": [
+        "PKIXCMP-2023"
+      ],
+      "module_count": 1,
+      "area": "security",
+      "status": "pending"
+    },
+    {
+      "rfc": 9814,
+      "file": "origin/rfc9814.txt",
+      "modules": [
+        "SLH-DSA-Module-2024"
+      ],
+      "module_count": 1,
+      "area": "applications",
+      "status": "pending"
+    },
+    {
+      "rfc": 9879,
+      "file": "origin/rfc9879.txt",
+      "modules": [
+        "PKCS12-PBMAC1-2023"
+      ],
+      "module_count": 1,
+      "area": "security",
+      "status": "pending"
+    },
+    {
+      "rfc": 9881,
+      "file": "origin/rfc9881.txt",
+      "modules": [
+        "X509-ML-DSA-2025"
+      ],
+      "module_count": 1,
+      "area": "security",
+      "status": "pending"
+    },
+    {
+      "rfc": 9882,
+      "file": "origin/rfc9882.txt",
+      "modules": [
+        "ML-DSA-Module-2024"
+      ],
+      "module_count": 1,
+      "area": "security",
+      "status": "pending"
+    },
+    {
+      "rfc": 9883,
+      "file": "origin/rfc9883.txt",
+      "modules": [
+        "PrivateKeyPossessionStatement-2025"
+      ],
+      "module_count": 1,
+      "area": "security",
+      "status": "pending"
+    },
+    {
+      "rfc": 9908,
+      "file": "origin/rfc9908.txt",
+      "modules": [
+        "CRITemplateModule"
+      ],
+      "module_count": 1,
+      "area": "security",
+      "status": "pending"
+    },
+    {
+      "rfc": 9909,
+      "file": "origin/rfc9909.txt",
+      "modules": [
+        "X509-SLH-DSA-Module-2025"
+      ],
+      "module_count": 1,
+      "area": "security",
+      "status": "pending"
+    },
+    {
+      "rfc": 9925,
+      "file": "origin/rfc9925.txt",
+      "modules": [
+        "SignatureAlgorithmNone"
+      ],
+      "module_count": 1,
+      "area": "security",
+      "status": "pending"
+    },
+    {
+      "rfc": 9935,
+      "file": "origin/rfc9935.txt",
+      "modules": [
+        "X509-ML-KEM-2025"
+      ],
+      "module_count": 1,
+      "area": "security",
+      "status": "pending"
+    },
+    {
+      "rfc": 9936,
+      "file": "origin/rfc9936.txt",
+      "modules": [
+        "CMS-ML-KEM-2024"
+      ],
+      "module_count": 1,
+      "area": "security",
+      "status": "pending"
+    },
+    {
+      "rfc": 9939,
+      "file": "origin/rfc9939.txt",
+      "modules": [
+        "PrivateKeyInfoContentTypes"
+      ],
+      "module_count": 1,
+      "area": "security",
+      "status": "pending"
+    }
+  ]
+}
