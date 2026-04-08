@@ -1,0 +1,15 @@
+# RFC mirror — fetched via rsync from rsync.rfc-editor.org, never committed
+origin/
+
+# Mirror sync log — generated on every run of mirror-rfcs.sh
+scripts/mirror.log
+
+# Python bytecode
+__pycache__/
+*.pyc
+*.pyo
+
+# Editor / OS noise
+.DS_Store
+*.swp
+*~
