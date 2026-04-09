@@ -7,15 +7,11 @@
 **Target crate:** `synta-certificate`  
 
 > **BLOCKED** — implement these missing dependencies first:
-> - `PKIXAlgs-2009`
-> - `PKIX1-PSS-OAEP-Algorithms-2009`
-> - `AlgorithmInformation-2009`
-> - `CryptographicMessageSyntax-2009`
 > - `CryptographicMessageSyntaxAlgorithms-2009`
 > - `CMSAesRsaesOaep-2009`
 > - `CMS-AES-CCM-and-AES-GCM-2009`
 
-*Some types already implemented in synta source; Blocked by 7 missing import(s): PKIXAlgs-2009, PKIX1-PSS-OAEP-Algorithms-2009, AlgorithmInformation-2009…*
+*Some types already implemented in synta source; Blocked by 3 missing import(s): CryptographicMessageSyntaxAlgorithms-2009, CMSAesRsaesOaep-2009, CMS-AES-CCM-and-AES-GCM-2009*
 
 ## 1. Source
 
@@ -27,10 +23,10 @@ The `asn1-extractor` agent has not yet run for this RFC. Extract the `CMSECCAlgs
 
 | Imported types | From module | Synta crate |
 |----------------|-------------|-------------|
-|  | `PKIXAlgs-2009` | **MISSING** |
-|  | `PKIX1-PSS-OAEP-Algorithms-2009` | **MISSING** |
-|  | `AlgorithmInformation-2009` | **MISSING** |
-|  | `CryptographicMessageSyntax-2009` | **MISSING** |
+|  | `PKIXAlgs-2009` | `synta-certificate` |
+|  | `PKIX1-PSS-OAEP-Algorithms-2009` | `synta-certificate` |
+|  | `AlgorithmInformation-2009` | `synta-certificate` |
+|  | `CryptographicMessageSyntax-2009` | `synta-certificate` |
 |  | `CryptographicMessageSyntaxAlgorithms-2009` | **MISSING** |
 |  | `CMSAesRsaesOaep-2009` | **MISSING** |
 |  | `CMS-AES-CCM-and-AES-GCM-2009` | **MISSING** |

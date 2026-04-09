@@ -1,17 +1,15 @@
 # Task: implement `CMSAlgsForSHAKE-2019` in synta
 
 **Status:** missing  
-**Priority:** 55  
+**Priority:** 75  
 **RFC:** 8702 (`origin/rfc8702.txt`)  
 **Area:** security  
 **Target crate:** `synta-certificate`  
 
 > **BLOCKED** — implement these missing dependencies first:
-> - `AlgorithmInformation-2009`
-> - `PKIXAlgs-2009`
 > - `PKIXAlgsForSHAKE-2019`
 
-*Blocked by 3 missing import(s): AlgorithmInformation-2009, PKIXAlgs-2009, PKIXAlgsForSHAKE-2019; Recent RFC (≥8000)*
+*Blocked by 1 missing import(s): PKIXAlgsForSHAKE-2019; Recent RFC (≥8000)*
 
 ## 1. Source
 
@@ -23,8 +21,8 @@ The `asn1-extractor` agent has not yet run for this RFC. Extract the `CMSAlgsFor
 
 | Imported types | From module | Synta crate |
 |----------------|-------------|-------------|
-|  | `AlgorithmInformation-2009` | **MISSING** |
-|  | `PKIXAlgs-2009` | **MISSING** |
+|  | `AlgorithmInformation-2009` | `synta-certificate` |
+|  | `PKIXAlgs-2009` | `synta-certificate` |
 |  | `PKIXAlgsForSHAKE-2019` | **MISSING** |
 
 Modules marked **MISSING** must be implemented before this task. Find their task files in `gap-report/tasks/` and complete them first.

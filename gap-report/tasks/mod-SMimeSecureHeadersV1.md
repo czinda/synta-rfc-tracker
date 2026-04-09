@@ -1,15 +1,10 @@
 # Task: implement `mod-SMimeSecureHeadersV1` in synta
 
 **Status:** missing  
-**Priority:** 65  
+**Priority:** 80  
 **RFC:** 7508 (`origin/rfc7508.txt`)  
 **Area:** applications  
-**Target crate:** `synta-new`  
-
-> **BLOCKED** — implement these missing dependencies first:
-> - `SecureMimeMessageV3dot1`
-
-*Blocked by 1 missing import(s): SecureMimeMessageV3dot1*
+**Target crate:** `synta-certificate`  
 
 ## 1. Source
 
@@ -21,32 +16,19 @@ The `asn1-extractor` agent has not yet run for this RFC. Extract the `mod-SMimeS
 
 | Imported types | From module | Synta crate |
 |----------------|-------------|-------------|
-|  | `SecureMimeMessageV3dot1` | **MISSING** |
-
-Modules marked **MISSING** must be implemented before this task. Find their task files in `gap-report/tasks/` and complete them first.
+|  | `SecureMimeMessageV3dot1` | `synta-certificate` |
 
 ## 3. Implementation steps
 
-This module requires a **new crate** `synta-applications` (no existing synta crate covers this area).
+Add to the **existing** `synta-certificate` crate.
 
-### 3a. Scaffold the new crate
-
-```
-mkdir -p /path/to/synta/synta-applications/src
-mkdir -p /path/to/synta/synta-applications/asn1
-```
-
-Model `Cargo.toml` and `build.rs` on `synta-krb5` (the simplest multi-schema crate). Add the new crate to the workspace `members` list in the root `Cargo.toml`.
-
-Then continue with step 3b using the new crate directory.
-
-### 3b. Add the schema and wire code generation
+### 3a. Copy the schema
 
 Copy (or symlink) the extracted schema to `synta/asn1/mod-SMimeSecureHeadersV1.asn1`.
 
 ### 3b. Wire code generation in `build.rs`
 
-Open `synta-new/build.rs` and add an entry following the existing pattern:
+Open `synta-certificate/build.rs` and add an entry following the existing pattern:
 
 ```rust
 println!("cargo:rerun-if-changed={}", asn1_dir.join("mod-SMimeSecureHeadersV1.asn1").display());
@@ -60,7 +42,7 @@ Then add the schema to the `schemas` slice:
 
 ### 3c. Include generated types in `lib.rs`
 
-In `synta-new/src/lib.rs` (or the appropriate sub-module), add:
+In `synta-certificate/src/lib.rs` (or the appropriate sub-module), add:
 
 ```rust
 include!(concat!(env!("OUT_DIR"), "/mod_smime_secure_headers_v1_generated.rs"));
@@ -73,7 +55,7 @@ If the generated code references types from another synta crate, ensure that cra
 ### 3e. Build
 
 ```bash
-cargo build -p synta-new
+cargo build -p synta-certificate
 ```
 
 Fix any compilation errors. Common issues:
@@ -96,7 +78,7 @@ fn roundtrip_mod_smime_secure_headers_v1() {
 ### 3g. Run tests
 
 ```bash
-cargo test -p synta-new
+cargo test -p synta-certificate
 ```
 
 ## 4. Mark as done

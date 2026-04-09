@@ -1,16 +1,15 @@
 # Task: implement `PKIXDVCS` in synta
 
 **Status:** partial  
-**Priority:** 35  
+**Priority:** 55  
 **RFC:** 3029 (`origin/rfc3029.txt`)  
 **Area:** security  
 **Target crate:** `synta-certificate`  
 
 > **BLOCKED** — implement these missing dependencies first:
-> - `ExtendedSecurityServices`
 > - `SecureMimeMessageV3`
 
-*Some types already implemented in synta source; Blocked by 2 missing import(s): ExtendedSecurityServices, SecureMimeMessageV3*
+*Some types already implemented in synta source; Blocked by 1 missing import(s): SecureMimeMessageV3*
 
 ## 1. Source
 
@@ -26,8 +25,8 @@ The `asn1-extractor` agent has not yet run for this RFC. Extract the `PKIXDVCS �
 |  | `PKIX1Implicit88` | `synta-certificate` *(via alias → `X509-Certificate`)* |
 |  | `PKIXCMP` | `synta-certificate` *(via alias → `CMP-2023`)* |
 |  | `CryptographicMessageSyntax` | `synta-certificate` *(via alias → `CMS-2009`)* |
+|  | `ExtendedSecurityServices` | `synta-certificate` |
 |  | `OCSP` | `synta-certificate` |
-|  | `ExtendedSecurityServices` | **MISSING** |
 |  | `SecureMimeMessageV3` | **MISSING** |
 
 Modules marked **MISSING** must be implemented before this task. Find their task files in `gap-report/tasks/` and complete them first.

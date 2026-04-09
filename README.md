@@ -23,6 +23,9 @@ schemas/                  Extracted ASN.1 modules, one file per module
 gap-report/               Latest gap analysis output
   covered.json            Modules implemented in synta
   missing.json            Missing modules, priority-ranked
+  approved.json           Modules approved for implementation
+  rejected.json           Modules suppressed by rejection decisions
+  partial-coverage-instructions.md  Guidance for partial-coverage modules
   summary.md              Human-readable gap report
   diff.json               Delta from the previous run
   states/                 Historical snapshots (one JSON per run)
@@ -35,6 +38,10 @@ scripts/
   identify-asn1-rfcs.py   Scan mirror → asn1-manifest.json
   gap_analysis.py         Cross-reference manifest against synta
   analyze-synta-gap.sh    Full pipeline orchestrator
+  review-modules.py       Interactive module approval/rejection helper
+  module-aliases.json     RFC module name → synta module name mapping
+  rejections.json         Per-module rejection decisions (hand-maintained)
+  approvals.json          Per-module implementation approvals (hand-maintained)
 asn1-manifest.json        RFC module inventory (687 RFCs, 882 ASN.1 modules)
 CLAUDE.md                 Agent handbook (read this before invoking any agent)
 ```
@@ -120,25 +127,30 @@ found across 687 RFCs:
 
 | Status | Modules | Description |
 |--------|--------:|-------------|
-| Covered in synta | 12 | Module name matched in synta's `asn1/` schemas |
-| Missing | 269 | Not in synta; ranked by implementation priority |
-| Partial | 18 | Some types present in synta source but no full schema |
-| Superseded | 69 | Older RFC obsoleted by a newer one (already classified above) |
+| Covered in synta | 21 | Module name matched in synta's `asn1/` schemas |
+| Approved (pending impl) | 14 | Approved for implementation; task files ready |
+| Missing | 262 | Not in synta; ranked by implementation priority |
+| Partial | 6 | Some types present in synta source but no full schema |
+| Superseded | 69 | Older RFC obsoleted by a newer one |
 | Out-of-scope (MIBs) | 514 | SNMP Management Information Base schemas |
+| Rejected | 10 | Explicitly excluded (scanner artefacts, out-of-scope) |
 
-**86 missing modules are immediately implementable** — all their IMPORT
+**113 missing modules are immediately implementable** — all their IMPORT
 dependencies are already satisfied by synta's existing types.
 
 Top candidates (security area, priority 90, no blocked imports):
 
 | Module | RFC | Suggested crate |
 |--------|-----|-----------------|
+| `PKIXTestCertPolicies` | 7229 | synta-certificate |
+| `CertBundle` | 7296 | synta-certificate |
 | `KerberosV5CAMMAC` | 7751 | synta-krb5 |
-| `KerberosV5AuthenticationIndicators` | 8129 | synta-krb5 |
+| `ACE-88` | 7773 | synta-certificate |
 | `PKCS5v2-1` | 8018 | synta-certificate |
-| `RPKIManifest` | 9286 | synta-certificate |
-| `GostR3410-2012-PKISyntax` | 9215 | synta-certificate |
+| `KerberosV5AuthenticationIndicators` | 8129 | synta-krb5 |
+| `SecureMimeMessageV3dot1` | 8551 | synta-certificate |
 | `CborContentTypes` | 8769 | synta-certificate |
+| `RPKIManifest` | 9286 | synta-certificate |
 
 See `gap-report/missing.json` for the full ranked list with IMPORTS details and
 per-module notes, and `gap-report/tasks/README.md` for the agent-ready
@@ -158,6 +170,12 @@ They are designed to be invoked by Claude Code or another LLM agent:
 | **asn1-extractor** | Extract ASN.1 module text into `schemas/` |
 | **synta-gap-analyzer** | Produce `gap-report/` from manifest vs synta |
 | **synta-implementer** | Implement missing modules in the synta workspace |
+
+A Claude Code slash command is also available for interactive human review:
+
+| Command | Role |
+|---------|------|
+| `/review-modules [area] [filter]` | Walk through missing/partial modules one by one; record `approve`, `defer`, `out-of-scope`, or `artefact` decisions into `approvals.json` / `rejections.json` |
 
 The `analyze-synta-gap.sh` script automates the rfc-mirror → asn1-scanner →
 synta-gap-analyzer chain without requiring an agent.

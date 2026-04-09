@@ -1,16 +1,15 @@
 # Task: implement `PrivateKeyInfoContentTypes` in synta
 
 **Status:** missing  
-**Priority:** 55  
+**Priority:** 75  
 **RFC:** 9939 (`origin/rfc9939.txt`)  
 **Area:** security  
 **Target crate:** `synta-certificate`  
 
 > **BLOCKED** — implement these missing dependencies first:
-> - `CryptographicMessageSyntax-2009`
 > - `AsymmetricKeyPackageModuleV1`
 
-*Blocked by 2 missing import(s): CryptographicMessageSyntax-2009, AsymmetricKeyPackageModuleV1; Recent RFC (≥8000)*
+*Blocked by 1 missing import(s): AsymmetricKeyPackageModuleV1; Recent RFC (≥8000)*
 
 ## 1. Source
 
@@ -22,7 +21,7 @@ The `asn1-extractor` agent has not yet run for this RFC. Extract the `PrivateKey
 
 | Imported types | From module | Synta crate |
 |----------------|-------------|-------------|
-|  | `CryptographicMessageSyntax-2009` | **MISSING** |
+|  | `CryptographicMessageSyntax-2009` | `synta-certificate` |
 |  | `AsymmetricKeyPackageModuleV1` | **MISSING** |
 
 Modules marked **MISSING** must be implemented before this task. Find their task files in `gap-report/tasks/` and complete them first.

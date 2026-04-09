@@ -1,17 +1,10 @@
 # Task: implement `AsymmetricKeyPackageModuleV1` in synta
 
 **Status:** missing  
-**Priority:** 45  
+**Priority:** 80  
 **RFC:** 5958 (`origin/rfc5958.txt`)  
 **Area:** security  
 **Target crate:** `synta-certificate`  
-
-> **BLOCKED** — implement these missing dependencies first:
-> - `CryptographicMessageSyntax-2009`
-> - `PKIX-CommonTypes-2009`
-> - `AlgorithmInformation-2009`
-
-*Blocked by 3 missing import(s): CryptographicMessageSyntax-2009, PKIX-CommonTypes-2009, AlgorithmInformation-2009*
 
 ## 1. Source
 
@@ -23,11 +16,9 @@ The `asn1-extractor` agent has not yet run for this RFC. Extract the `Asymmetric
 
 | Imported types | From module | Synta crate |
 |----------------|-------------|-------------|
-|  | `CryptographicMessageSyntax-2009` | **MISSING** |
-|  | `PKIX-CommonTypes-2009` | **MISSING** |
-|  | `AlgorithmInformation-2009` | **MISSING** |
-
-Modules marked **MISSING** must be implemented before this task. Find their task files in `gap-report/tasks/` and complete them first.
+|  | `CryptographicMessageSyntax-2009` | `synta-certificate` |
+|  | `PKIX-CommonTypes-2009` | `synta-certificate` |
+|  | `AlgorithmInformation-2009` | `synta-certificate` |
 
 ## 3. Implementation steps
 

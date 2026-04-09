@@ -1,15 +1,12 @@
 # Task: implement `CMSORIforPSK-2019` in synta
 
 **Status:** missing  
-**Priority:** 75  
+**Priority:** 90  
 **RFC:** 8696 (`origin/rfc8696.txt`)  
 **Area:** security  
 **Target crate:** `synta-certificate`  
 
-> **BLOCKED** — implement these missing dependencies first:
-> - `AlgorithmInformation-2009`
-
-*Blocked by 1 missing import(s): AlgorithmInformation-2009; Recent RFC (≥8000)*
+*Recent RFC (≥8000)*
 
 ## 1. Source
 
@@ -21,10 +18,8 @@ The `asn1-extractor` agent has not yet run for this RFC. Extract the `CMSORIforP
 
 | Imported types | From module | Synta crate |
 |----------------|-------------|-------------|
+|  | `AlgorithmInformation-2009` | `synta-certificate` |
 |  | `CryptographicMessageSyntax-2010` | `synta-certificate` |
-|  | `AlgorithmInformation-2009` | **MISSING** |
-
-Modules marked **MISSING** must be implemented before this task. Find their task files in `gap-report/tasks/` and complete them first.
 
 ## 3. Implementation steps
 

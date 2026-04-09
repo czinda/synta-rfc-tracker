@@ -1,15 +1,10 @@
 # Task: implement `BinarySigningTimeModule-2010` in synta
 
 **Status:** missing  
-**Priority:** 65  
+**Priority:** 80  
 **RFC:** 6268 (`origin/rfc6268.txt`)  
 **Area:** security  
 **Target crate:** `synta-certificate`  
-
-> **BLOCKED** — implement these missing dependencies first:
-> - `PKIX-CommonTypes-2009`
-
-*Blocked by 1 missing import(s): PKIX-CommonTypes-2009*
 
 ## 1. Source
 
@@ -21,9 +16,7 @@ The `asn1-extractor` agent has not yet run for this RFC. Extract the `BinarySign
 
 | Imported types | From module | Synta crate |
 |----------------|-------------|-------------|
-|  | `PKIX-CommonTypes-2009` | **MISSING** |
-
-Modules marked **MISSING** must be implemented before this task. Find their task files in `gap-report/tasks/` and complete them first.
+|  | `PKIX-CommonTypes-2009` | `synta-certificate` |
 
 ## 3. Implementation steps
 

@@ -1,15 +1,10 @@
 # Task: implement `CMSAesRsaesOaep-2009` in synta
 
 **Status:** missing  
-**Priority:** 65  
+**Priority:** 80  
 **RFC:** 5911 (`origin/rfc5911.txt`)  
 **Area:** security  
 **Target crate:** `synta-certificate`  
-
-> **BLOCKED** — implement these missing dependencies first:
-> - `AlgorithmInformation-2009`
-
-*Blocked by 1 missing import(s): AlgorithmInformation-2009*
 
 ## 1. Source
 
@@ -21,9 +16,7 @@ The `asn1-extractor` agent has not yet run for this RFC. Extract the `CMSAesRsae
 
 | Imported types | From module | Synta crate |
 |----------------|-------------|-------------|
-|  | `AlgorithmInformation-2009` | **MISSING** |
-
-Modules marked **MISSING** must be implemented before this task. Find their task files in `gap-report/tasks/` and complete them first.
+|  | `AlgorithmInformation-2009` | `synta-certificate` |
 
 ## 3. Implementation steps
 

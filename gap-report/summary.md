@@ -1,42 +1,74 @@
 # Synta ASN.1 Gap Report
 
-**Generated:** 2026-04-07T13:47:11.745909+00:00  
-**Synta:** `main` @ `1bf6e87b2f20b43fc4098a1eea8194dd738caff4`  
+**Generated:** 2026-04-09T06:16:11.433397+00:00  
+**Synta:** `feature/combined` @ `bb1e940609114685280d6bfc9e15573dab78a170`  
 **RFCs scanned:** 9970 (687 with ASN.1, 882 modules total)
 
 ## Coverage summary
 
 | Status | Modules |
 |--------|---------|
-| Covered in synta       |    21 |
-| Approved (pending impl)|    14 |
-| Missing (not in synta) |   262 |
-| Partial                |     6 |
+| Covered in synta       |    62 |
+| Approved (pending impl)|     3 |
+| Missing (not in synta) |   223 |
+| Partial                |     4 |
 | Superseded by newer RFC|    69 |
 | Out-of-scope (MIBs)    |   514 |
 | Rejected (won't implement) |    10 |
+
+## Changes since previous run
+
+Previous: `main` @ `e4bf3ad15e764c5454b421ec6cc79919d3f2493f`
+
+**Newly covered** (20):
+  - `CMS-CEK-HKDF-SHA256-Module-2023`
+  - `CMSORIforPSK-2019`
+  - `CryptographicMessageSyntax-2009`
+  - `CryptographicMessageSyntaxGMACAlgorithms`
+  - `DelegatedCredentialExtn`
+  - `HKDF-OID-2019`
+  - `NFTypeCertExtn`
+  - `NoRevAvailExtn`
+  - `OCSP-2024-08`
+  - `OCSP-2024-88`
+  - `PKCS12-PBMAC1-2023`
+  - `PKIX1-PSS-OAEP-Algorithms-2009`
+  - `PrivateKeyValidationAttrV1`
+  - `RPCwithTLS-2021`
+  - `RPKIManifest`
+  - `SLH-DSA-Module-2024`
+  - `SecureMimeMessageV3dot1`
+  - `TLS-Feature-Module-2015`
+  - `X509-ML-DSA-2025`
+  - `X509-ML-KEM-2025`
 
 ## Top missing modules (by priority)
 
 | Priority | Module | RFC | Area | Imports OK | Suggested crate |
 |----------|--------|-----|------|------------|-----------------|
-|  90 | `PKIXTestCertPolicies` | 7229 | security | ✓ | `synta-certificate` |
+|  90 | `KeyPackageReceiptAndErrorModuleV2` | 7191 | security | ✓ | `synta-certificate` |
 |  90 | `CertBundle` | 7296 | security | ✓ | `synta-certificate` |
-|  90 | `KerberosV5CAMMAC` | 7751 | security | ✓ | `synta-krb5` |
-|  90 | `ACE-88` | 7773 | security | ✓ | `synta-certificate` |
-|  90 | `PKCS5v2-1` | 8018 | security | ✓ | `synta-certificate` |
-|  90 | `KerberosV5AuthenticationIndicators` | 8129 | security | ✓ | `synta-krb5` |
-|  90 | `SecureMimeMessageV3dot1` | 8551 | security | ✓ | `synta-certificate` |
+|  90 | `PKIXNaiRealm08` | 7585 | security | ✓ | `synta-certificate` |
+|  90 | `ACE-08` | 7773 | security | ✓ | `synta-certificate` |
+|  90 | `Mod-EST-Alt-Challenge` | 7894 | security | ✓ | `synta-certificate` |
+|  90 | `TN-Module-2016` | 8226 | security | ✓ | `synta-certificate` |
 |  90 | `KerberosV5-PK-INIT-Agility-SPEC` | 8636 | security | ✓ | `synta-krb5` |
-|  90 | `CborContentTypes` | 8769 | security | ✓ | `synta-certificate` |
+|  90 | `HashedRootKeyCertExtn` | 8649 | security | ✓ | `synta-certificate` |
+|  90 | `PKIXAlgsForSHAKE-2019` | 8692 | security | ✓ | `synta-certificate` |
+|  90 | `ANIMA-ACP-2020` | 8994 | security | ✓ | `synta-certificate` |
+|  90 | `MASAURLExtnModule-2016` | 8995 | security | ✓ | `synta-certificate` |
+|  90 | `EnhancedJWTClaimConstraints-2021` | 9118 | security | ✓ | `synta-certificate` |
+|  90 | `form` | 9162 | security | ✓ | `synta-certificate` |
+|  90 | `ERS-2021` | 9169 | security | ✓ | `synta-certificate` |
+|  90 | `DTN-TCPCLv4-2021` | 9174 | security | ✓ | `synta-certificate` |
 |  90 | `RuStrongCertsSyntax` | 9215 | security | ✓ | `synta-certificate` |
-|  90 | `RPKIManifest` | 9286 | security | ✓ | `synta-certificate` |
-|  90 | `RPCwithTLS-2021` | 9289 | security | ✓ | `synta-certificate` |
-|  90 | `LogotypeCertExtn` | 9399 | security | ✓ | `synta-certificate` |
-|  90 | `CERT-IMAGE-MODULE` | 9399 | security | ✓ | `synta-certificate` |
+|  90 | `LogotypeCertExtn-2022` | 9399 | security | ✓ | `synta-certificate` |
 |  90 | `id-mod-nf-eku` | 9509 | security | ✓ | `synta-certificate` |
-|  90 | `OCSP-2024-88` | 9654 | security | ✓ | `synta-certificate` |
+|  90 | `SHA3-OIDs-2023` | 9688 | security | ✓ | `synta-certificate` |
 |  90 | `id-mod-config-update-sc-eku` | 9809 | security | ✓ | `synta-certificate` |
+|  90 | `PrivateKeyPossessionStatement-2025` | 9883 | security | ✓ | `synta-certificate` |
+|  90 | `CRITemplateModule` | 9908 | security | ✓ | `synta-certificate` |
+|  90 | `X509-SLH-DSA-Module-2025` | 9909 | security | ✓ | `synta-certificate` |
 |  80 | `SMIMERcek` | 3185 | security | ✓ | `synta-certificate` |
 |  80 | `CryptographicMessageSyntaxAlgorithms` | 3370 | security | ✓ | `synta-certificate` |
 |  80 | `CMS-RSAES-OAEP` | 3560 | security | ✓ | `synta-certificate` |
@@ -44,41 +76,35 @@
 |  80 | `PKIXproxy88` | 3820 | security | ✓ | `synta-certificate` |
 |  80 | `PKIXpermanentidentifier88` | 4043 | security | ✓ | `synta-certificate` |
 |  80 | `PKIX1-PSS-OAEP-Algorithms` | 4055 | security | ✓ | `synta-certificate` |
-|  80 | `WarrantyExtn` | 4059 | security | ✓ | `synta-certificate` |
-|  80 | `CMSFirmwareWrapper` | 4108 | security | ✓ | `synta-certificate` |
-|  80 | `GSS-API` | 4121 | security | ✓ | `synta-krb5` |
-|  80 | `WLANCertExtn` | 4334 | security | ✓ | `synta-certificate` |
-|  80 | `AcPolicies` | 4476 | security | ✓ | `synta-certificate` |
-|  80 | `PKIXSIM` | 4683 | security | ✓ | `synta-certificate` |
 
-*… and 232 more (see missing.json)*
+*… and 193 more (see missing.json)*
 
 ## Implementation order
 
-**Ready to implement** (all imports satisfied): 113 modules  
-**Blocked** (needs dependency first): 149 modules
+**Ready to implement** (all imports satisfied): 137 modules  
+**Blocked** (needs dependency first): 86 modules
 
 Top 10 ready to implement:
-  - `PKIXTestCertPolicies` (RFC 7229, priority 90)
+  - `KeyPackageReceiptAndErrorModuleV2` (RFC 7191, priority 90)
   - `CertBundle` (RFC 7296, priority 90)
-  - `KerberosV5CAMMAC` (RFC 7751, priority 90)
-  - `ACE-88` (RFC 7773, priority 90)
-  - `PKCS5v2-1` (RFC 8018, priority 90)
-  - `KerberosV5AuthenticationIndicators` (RFC 8129, priority 90)
-  - `SecureMimeMessageV3dot1` (RFC 8551, priority 90)
+  - `PKIXNaiRealm08` (RFC 7585, priority 90)
+  - `ACE-08` (RFC 7773, priority 90)
+  - `Mod-EST-Alt-Challenge` (RFC 7894, priority 90)
+  - `TN-Module-2016` (RFC 8226, priority 90)
   - `KerberosV5-PK-INIT-Agility-SPEC` (RFC 8636, priority 90)
-  - `CborContentTypes` (RFC 8769, priority 90)
-  - `RuStrongCertsSyntax` (RFC 9215, priority 90)
+  - `HashedRootKeyCertExtn` (RFC 8649, priority 90)
+  - `PKIXAlgsForSHAKE-2019` (RFC 8692, priority 90)
+  - `ANIMA-ACP-2020` (RFC 8994, priority 90)
 
 ## Missing modules by technology area
 
 | Area | Missing |
 |------|---------|
-| security | 153 |
-| applications | 52 |
-| ops | 34 |
-| routing | 8 |
+| security | 119 |
+| applications | 50 |
+| ops | 33 |
 | uncategorized | 7 |
+| routing | 6 |
 | internet | 3 |
 | transport | 3 |
 | realtime | 2 |
@@ -87,10 +113,15 @@ Top 10 ready to implement:
 
 | Module | RFC | Synta crate | Schema file |
 |--------|-----|-------------|-------------|
+| `GSSAPI` | 1507 | `synta-krb5` | `GSSAPI.asn1` |
+| `ExtendedSecurityServices` | 2634 | `synta-certificate` | `ESS.asn1` |
+| `GSS-API` | 2743 | `synta-krb5` | `GSS-API.asn1` |
 | `PKCS-9` | 2985 | `synta-certificate` | `PKCS9.asn1` |
 | `PKCS-10` | 2986 | `synta-certificate` | `PKCS10-CSR.asn1` |
+| `PKIXTSP` | 3161 | `synta-certificate` | `PKIXTSP.asn1` |
 | `PKIX1Algorithms88` | 3279 | `synta-certificate` | `PKIXAlgs.asn1` |
 | `KerberosV5Spec2` | 4120 | `synta-krb5` | `KerberosV5.asn1` |
+| `GSS-API` | 4121 | `synta-krb5` | `GSS-API.asn1` |
 | `SPNEGOASNOneSpec` | 4178 | `synta-krb5` | `GssapiSpnego.asn1` |
 | `PKIXCRMF-2005` | 4211 | `synta-certificate` | `CRMF.asn1` |
 | `KerberosV5-PK-INIT-SPEC` | 4556 | `synta-certificate` | `PKINIT.asn1` |
@@ -98,16 +129,52 @@ Top 10 ready to implement:
 | `PKIX1Implicit88` | 5280 | `synta-certificate` | `X509-Certificate.asn1` |
 | `CryptographicMessageSyntax2004` | 5652 | `synta-certificate` | `CMS-RFC5652.asn1` |
 | `PKIXAttributeCertificate-2008` | 5755 | `synta-certificate` | `AttributeCertificate.asn1` |
+| `CryptographicMessageSyntax-2009` | 5911 | `synta-certificate` | `CryptographicMessageSyntax-2009.asn1` |
+| `PKIX-CommonTypes-2009` | 5912 | `synta-certificate` | `PKIX-CommonTypes-2009.asn1` |
+| `AlgorithmInformation-2009` | 5912 | `synta-certificate` | `AlgorithmInformation-2009.asn1` |
 | `PKCS-10` | 5912 | `synta-certificate` | `PKCS10-CSR.asn1` |
-| `KerberosPreauthFramework` | 6113 | `synta-krb5` | `KerberosFast.asn1` |
+| `PKIXAlgs-2009` | 5912 | `synta-certificate` | `PKIXAlgs-2009.asn1` |
+| `PKIX1-PSS-OAEP-Algorithms-2009` | 5912 | `synta-certificate` | `PKIX1-PSS-OAEP-Algorithms-2009.asn1` |
+| `PKIX1Explicit-2009` | 5912 | `synta-certificate` | `PKIX1Explicit-2009.asn1` |
+| `PKIX1Implicit-2009` | 5912 | `synta-certificate` | `PKIX1Implicit-2009.asn1` |
+| `KerberosPreauthFramework` | 6113 | `synta-krb5` | `KerberosPreauthFramework.asn1` |
 | `CryptographicMessageSyntax-2010` | 6268 | `synta-certificate` | `CMS-2010.asn1` |
+| `OTPKerberos` | 6560 | `synta-krb5` | `OTPKerberos.asn1` |
 | `OCSP-2013-88` | 6960 | `synta-certificate` | `OCSP.asn1` |
+| `GSS-API` | 7055 | `synta-krb5` | `GSS-API.asn1` |
+| `PKIXTestCertPolicies` | 7229 | `synta-certificate` | `PKIXTestCertPolicies.asn1` |
 | `PKCS-12` | 7292 | `synta-certificate` | `PKCS12.asn1` |
+| `TLS-Feature-Module-2015` | 7633 | `synta-certificate` | `TLS-Feature-Module-2015.asn1` |
+| `KerberosV5CAMMAC` | 7751 | `synta-krb5` | `KerberosV5CAMMAC.asn1` |
+| `ACE-88` | 7773 | `synta-certificate` | `ACE-88.asn1` |
 | `PKCS-1` | 8017 | `synta-certificate` | `PKCS1.asn1` |
+| `PKCS5v2-1` | 8018 | `synta-certificate` | `PKCS5v2-1.asn1` |
+| `KerberosV5AuthenticationIndicators` | 8129 | `synta-krb5` | `KerberosV5AuthenticationIndicators.asn1` |
+| `PrivateKeyValidationAttrV1` | 8479 | `synta-certificate` | `PrivateKeyValidationAttrV1.asn1` |
+| `SecureMimeMessageV3dot1` | 8551 | `synta-certificate` | `SecureMimeMessageV3dot1.asn1` |
+| `HKDF-OID-2019` | 8619 | `synta-certificate` | `HKDF-OID-2019.asn1` |
+| `CMSORIforPSK-2019` | 8696 | `synta-certificate` | `CMSORIforPSK-2019.asn1` |
+| `CborContentTypes` | 8769 | `synta-certificate` | `CborContentTypes.asn1` |
+| `CryptographicMessageSyntaxGMACAlgorithms` | 9044 | `synta-certificate` | `CryptographicMessageSyntaxGMACAlgorithms.asn1` |
+| `RPKIManifest` | 9286 | `synta-certificate` | `RPKIManifest.asn1` |
+| `RPCwithTLS-2021` | 9289 | `synta-certificate` | `RPCwithTLS-2021.asn1` |
+| `NFTypeCertExtn` | 9310 | `synta-certificate` | `NFTypeCertExtn.asn1` |
+| `DelegatedCredentialExtn` | 9345 | `synta-certificate` | `DelegatedCredentialExtn.asn1` |
+| `LogotypeCertExtn` | 9399 | `synta-certificate` | `LogotypeCertExtn.asn1` |
+| `CERT-IMAGE-MODULE` | 9399 | `synta-certificate` | `CERT-IMAGE-MODULE.asn1` |
+| `KerberosV5SPAKE` | 9588 | `synta-krb5` | `KerberosV5SPAKE.asn1` |
+| `NoRevAvailExtn` | 9608 | `synta-certificate` | `NoRevAvailExtn.asn1` |
 | `KEMAlgorithmInformation-2023` | 9629 | `synta-certificate` | `KEMAlgorithmInformation.asn1` |
 | `CMS-KEMRecipientInfo-2023` | 9629 | `synta-certificate` | `CMS-KEM.asn1` |
+| `OCSP-2024-88` | 9654 | `synta-certificate` | `OCSP-2024-88.asn1` |
+| `OCSP-2024-08` | 9654 | `synta-certificate` | `OCSP-2024-08.asn1` |
+| `CMS-CEK-HKDF-SHA256-Module-2023` | 9709 | `synta-certificate` | `CMS-CEK-HKDF-SHA256-Module-2023.asn1` |
 | `PKIXCMP-2023` | 9810 | `synta-certificate` | `CMP.asn1` |
+| `SLH-DSA-Module-2024` | 9814 | `synta-certificate` | `SLH-DSA-Module-2024.asn1` |
+| `PKCS12-PBMAC1-2023` | 9879 | `synta-certificate` | `PKCS12-PBMAC1-2023.asn1` |
+| `X509-ML-DSA-2025` | 9881 | `synta-certificate` | `X509-ML-DSA-2025.asn1` |
 | `SignatureAlgorithmNone` | 9925 | `synta-certificate` | `RFC9925-UnsignedCert.asn1` |
+| `X509-ML-KEM-2025` | 9935 | `synta-certificate` | `X509-ML-KEM-2025.asn1` |
 
 ## Approved for implementation
 
@@ -115,20 +182,9 @@ These modules have been explicitly approved; they remain in the missing/partial 
 
 | Priority | Module | RFC | Crate | Approved | Reason |
 |----------|--------|-----|-------|----------|--------|
-|  90 | `ACE-88` | 7773 | `synta-certificate` | 2026-04-06 | Approved for implementation in synta-certificate. RFC 7773 Internet Standard; X.509 authentication context certificate extension, no import dependencies. |
-|  90 | `CERT-IMAGE-MODULE` | 9399 | `synta-certificate` | 2026-04-06 | Approved for implementation in synta-certificate. RFC 9399 Internet Standard; certificate logotype/image extension with no import dependencies. |
-|  90 | `CborContentTypes` | 8769 | `synta-certificate` | 2026-04-06 | Approved for implementation in synta-certificate. RFC 8769 Internet Standard; CBOR content type OIDs for CMS, all imports satisfied. |
 |  90 | `CertBundle` | 7296 | `synta-certificate` | 2026-04-06 | Approved for implementation in synta. |
 |  90 | `KerberosV5-PK-INIT-Agility-SPEC` | 8636 | `synta-krb5` | 2026-04-06 | Approved for implementation in synta. |
-|  90 | `KerberosV5AuthenticationIndicators` | 8129 | `synta-krb5` | 2026-04-06 | Approved for implementation in synta-krb5. RFC 8129 Internet Standard; Kerberos authentication indicator extension, no import dependencies. |
-|  90 | `KerberosV5CAMMAC` | 7751 | `synta-krb5` | 2026-04-06 | Approved for implementation in synta-krb5. RFC 7751 Internet Standard; Kerberos CAMMAC authorization data container, imports KerberosV5Spec2 already in synta-krb5. |
-|  80 | `GSS-API` | 4121 | `synta-krb5` | 2026-04-07 | Approved for implementation in synta-certificate. RFC 4121 Internet Standard; all imports satisfied. |
-|  80 | `OTPKerberos` | 6560 | `synta-krb5` | 2026-04-07 | Approved for implementation in synta-krb5. RFC 6560 Internet Standard; all imports satisfied. |
-|  70 | `GSSAPI` | 1507 | `synta-krb5` | 2026-04-07 | Approved for implementation in synta-certificate. RFC 1507 Experimental; all imports satisfied. |
 |  70 | `IDUP-GSS-API` | 2479 | `synta-new` | 2026-04-07 | Approved for implementation in synta-new. RFC 2479 Internet Standard; all imports satisfied. |
-|  65 | `KerberosV5SPAKE` | 9588 | `synta-krb5` | 2026-04-07 | Approved for implementation in synta-krb5. RFC 9588 Internet Standard; all imports satisfied. |
-|  55 | `GSS-API` | 2743 | `synta-krb5` | 2026-04-07 | Approved for implementation in synta-certificate. RFC 4121 Internet Standard; all imports satisfied. |
-|  55 | `GSS-API` | 7055 | `synta-krb5` | 2026-04-07 | Approved for implementation in synta-certificate. RFC 4121 Internet Standard; all imports satisfied. |
 
 ## Rejected modules
 

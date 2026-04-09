@@ -1,16 +1,12 @@
 # Task: implement `PrivateKeyPossessionStatement-2025` in synta
 
 **Status:** missing  
-**Priority:** 55  
+**Priority:** 90  
 **RFC:** 9883 (`origin/rfc9883.txt`)  
 **Area:** security  
 **Target crate:** `synta-certificate`  
 
-> **BLOCKED** — implement these missing dependencies first:
-> - `PKIX-CommonTypes-2009`
-> - `PKIX1Explicit-2009`
-
-*Blocked by 2 missing import(s): PKIX-CommonTypes-2009, PKIX1Explicit-2009; Recent RFC (≥8000)*
+*Recent RFC (≥8000)*
 
 ## 1. Source
 
@@ -22,11 +18,9 @@ The `asn1-extractor` agent has not yet run for this RFC. Extract the `PrivateKey
 
 | Imported types | From module | Synta crate |
 |----------------|-------------|-------------|
+|  | `PKIX-CommonTypes-2009` | `synta-certificate` |
+|  | `PKIX1Explicit-2009` | `synta-certificate` |
 |  | `CryptographicMessageSyntax-2010` | `synta-certificate` |
-|  | `PKIX-CommonTypes-2009` | **MISSING** |
-|  | `PKIX1Explicit-2009` | **MISSING** |
-
-Modules marked **MISSING** must be implemented before this task. Find their task files in `gap-report/tasks/` and complete them first.
 
 ## 3. Implementation steps
 

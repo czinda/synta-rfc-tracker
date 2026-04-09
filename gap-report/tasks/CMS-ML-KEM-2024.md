@@ -7,12 +7,10 @@
 **Target crate:** `synta-certificate`  
 
 > **BLOCKED** — implement these missing dependencies first:
-> - `AlgorithmInformation-2009`
-> - `HKDF-OID-2019`
 > - `CMSAesRsaesOaep-2009`
 > - `X509-ML-KEM-2024`
 
-*Blocked by 4 missing import(s): AlgorithmInformation-2009, HKDF-OID-2019, CMSAesRsaesOaep-2009…; Recent RFC (≥8000)*
+*Blocked by 2 missing import(s): CMSAesRsaesOaep-2009, X509-ML-KEM-2024; Recent RFC (≥8000)*
 
 ## 1. Source
 
@@ -24,9 +22,9 @@ The `asn1-extractor` agent has not yet run for this RFC. Extract the `CMS-ML-KEM
 
 | Imported types | From module | Synta crate |
 |----------------|-------------|-------------|
+|  | `AlgorithmInformation-2009` | `synta-certificate` |
 |  | `KEMAlgorithmInformation-2023` | `synta-certificate` |
-|  | `AlgorithmInformation-2009` | **MISSING** |
-|  | `HKDF-OID-2019` | **MISSING** |
+|  | `HKDF-OID-2019` | `synta-certificate` |
 |  | `CMSAesRsaesOaep-2009` | **MISSING** |
 |  | `X509-ML-KEM-2024` | **MISSING** |
 

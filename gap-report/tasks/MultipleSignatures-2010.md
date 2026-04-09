@@ -1,16 +1,15 @@
 # Task: implement `MultipleSignatures-2010` in synta
 
 **Status:** missing  
-**Priority:** 45  
+**Priority:** 65  
 **RFC:** 6268 (`origin/rfc6268.txt`)  
 **Area:** security  
 **Target crate:** `synta-certificate`  
 
 > **BLOCKED** — implement these missing dependencies first:
-> - `PKIX-CommonTypes-2009`
 > - `ExtendedSecurityServices-2009`
 
-*Blocked by 2 missing import(s): PKIX-CommonTypes-2009, ExtendedSecurityServices-2009*
+*Blocked by 1 missing import(s): ExtendedSecurityServices-2009*
 
 ## 1. Source
 
@@ -22,8 +21,8 @@ The `asn1-extractor` agent has not yet run for this RFC. Extract the `MultipleSi
 
 | Imported types | From module | Synta crate |
 |----------------|-------------|-------------|
+|  | `PKIX-CommonTypes-2009` | `synta-certificate` |
 |  | `CryptographicMessageSyntax-2010` | `synta-certificate` |
-|  | `PKIX-CommonTypes-2009` | **MISSING** |
 |  | `ExtendedSecurityServices-2009` | **MISSING** |
 
 Modules marked **MISSING** must be implemented before this task. Find their task files in `gap-report/tasks/` and complete them first.

@@ -1,15 +1,10 @@
 # Task: implement `ACE-08` in synta
 
 **Status:** missing  
-**Priority:** 75  
+**Priority:** 90  
 **RFC:** 7773 (`origin/rfc7773.txt`)  
 **Area:** security  
 **Target crate:** `synta-certificate`  
-
-> **BLOCKED** — implement these missing dependencies first:
-> - `PKIX-CommonTypes-2009`
-
-*Blocked by 1 missing import(s): PKIX-CommonTypes-2009*
 
 ## 1. Source
 
@@ -21,9 +16,7 @@ The `asn1-extractor` agent has not yet run for this RFC. Extract the `ACE-08 …
 
 | Imported types | From module | Synta crate |
 |----------------|-------------|-------------|
-|  | `PKIX-CommonTypes-2009` | **MISSING** |
-
-Modules marked **MISSING** must be implemented before this task. Find their task files in `gap-report/tasks/` and complete them first.
+|  | `PKIX-CommonTypes-2009` | `synta-certificate` |
 
 ## 3. Implementation steps
 

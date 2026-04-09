@@ -1,16 +1,15 @@
 # Task: implement `DeviceOwnerAttribute-2008` in synta
 
 **Status:** missing  
-**Priority:** 35  
+**Priority:** 55  
 **RFC:** 5916 (`origin/rfc5916.txt`)  
 **Area:** applications  
-**Target crate:** `synta-new`  
+**Target crate:** `synta-certificate`  
 
 > **BLOCKED** — implement these missing dependencies first:
-> - `PKIX-CommonTypes-2009`
 > - `InformationFramework`
 
-*Blocked by 2 missing import(s): PKIX-CommonTypes-2009, InformationFramework*
+*Blocked by 1 missing import(s): InformationFramework*
 
 ## 1. Source
 
@@ -22,33 +21,22 @@ The `asn1-extractor` agent has not yet run for this RFC. Extract the `DeviceOwne
 
 | Imported types | From module | Synta crate |
 |----------------|-------------|-------------|
-|  | `PKIX-CommonTypes-2009` | **MISSING** |
+|  | `PKIX-CommonTypes-2009` | `synta-certificate` |
 |  | `InformationFramework` | **MISSING** |
 
 Modules marked **MISSING** must be implemented before this task. Find their task files in `gap-report/tasks/` and complete them first.
 
 ## 3. Implementation steps
 
-This module requires a **new crate** `synta-applications` (no existing synta crate covers this area).
+Add to the **existing** `synta-certificate` crate.
 
-### 3a. Scaffold the new crate
-
-```
-mkdir -p /path/to/synta/synta-applications/src
-mkdir -p /path/to/synta/synta-applications/asn1
-```
-
-Model `Cargo.toml` and `build.rs` on `synta-krb5` (the simplest multi-schema crate). Add the new crate to the workspace `members` list in the root `Cargo.toml`.
-
-Then continue with step 3b using the new crate directory.
-
-### 3b. Add the schema and wire code generation
+### 3a. Copy the schema
 
 Copy (or symlink) the extracted schema to `synta/asn1/DeviceOwnerAttribute-2008.asn1`.
 
 ### 3b. Wire code generation in `build.rs`
 
-Open `synta-new/build.rs` and add an entry following the existing pattern:
+Open `synta-certificate/build.rs` and add an entry following the existing pattern:
 
 ```rust
 println!("cargo:rerun-if-changed={}", asn1_dir.join("DeviceOwnerAttribute-2008.asn1").display());
@@ -62,7 +50,7 @@ Then add the schema to the `schemas` slice:
 
 ### 3c. Include generated types in `lib.rs`
 
-In `synta-new/src/lib.rs` (or the appropriate sub-module), add:
+In `synta-certificate/src/lib.rs` (or the appropriate sub-module), add:
 
 ```rust
 include!(concat!(env!("OUT_DIR"), "/device_owner_attribute_2008_generated.rs"));
@@ -75,7 +63,7 @@ If the generated code references types from another synta crate, ensure that cra
 ### 3e. Build
 
 ```bash
-cargo build -p synta-new
+cargo build -p synta-certificate
 ```
 
 Fix any compilation errors. Common issues:
@@ -98,7 +86,7 @@ fn roundtrip_device_owner_attribute_2008() {
 ### 3g. Run tests
 
 ```bash
-cargo test -p synta-new
+cargo test -p synta-certificate
 ```
 
 ## 4. Mark as done

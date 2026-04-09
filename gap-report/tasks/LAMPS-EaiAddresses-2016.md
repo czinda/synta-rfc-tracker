@@ -1,16 +1,12 @@
 # Task: implement `LAMPS-EaiAddresses-2016` in synta
 
 **Status:** missing  
-**Priority:** 45  
+**Priority:** 80  
 **RFC:** 9598 (`origin/rfc9598.txt`)  
 **Area:** applications  
-**Target crate:** `synta-new`  
+**Target crate:** `synta-certificate`  
 
-> **BLOCKED** — implement these missing dependencies first:
-> - `PKIX1Implicit-2009`
-> - `PKIX1Explicit-2009`
-
-*Blocked by 2 missing import(s): PKIX1Implicit-2009, PKIX1Explicit-2009; Recent RFC (≥8000)*
+*Recent RFC (≥8000)*
 
 ## 1. Source
 
@@ -22,33 +18,20 @@ The `asn1-extractor` agent has not yet run for this RFC. Extract the `LAMPS-EaiA
 
 | Imported types | From module | Synta crate |
 |----------------|-------------|-------------|
-|  | `PKIX1Implicit-2009` | **MISSING** |
-|  | `PKIX1Explicit-2009` | **MISSING** |
-
-Modules marked **MISSING** must be implemented before this task. Find their task files in `gap-report/tasks/` and complete them first.
+|  | `PKIX1Implicit-2009` | `synta-certificate` |
+|  | `PKIX1Explicit-2009` | `synta-certificate` |
 
 ## 3. Implementation steps
 
-This module requires a **new crate** `synta-applications` (no existing synta crate covers this area).
+Add to the **existing** `synta-certificate` crate.
 
-### 3a. Scaffold the new crate
-
-```
-mkdir -p /path/to/synta/synta-applications/src
-mkdir -p /path/to/synta/synta-applications/asn1
-```
-
-Model `Cargo.toml` and `build.rs` on `synta-krb5` (the simplest multi-schema crate). Add the new crate to the workspace `members` list in the root `Cargo.toml`.
-
-Then continue with step 3b using the new crate directory.
-
-### 3b. Add the schema and wire code generation
+### 3a. Copy the schema
 
 Copy (or symlink) the extracted schema to `synta/asn1/LAMPS-EaiAddresses-2016.asn1`.
 
 ### 3b. Wire code generation in `build.rs`
 
-Open `synta-new/build.rs` and add an entry following the existing pattern:
+Open `synta-certificate/build.rs` and add an entry following the existing pattern:
 
 ```rust
 println!("cargo:rerun-if-changed={}", asn1_dir.join("LAMPS-EaiAddresses-2016.asn1").display());
@@ -62,7 +45,7 @@ Then add the schema to the `schemas` slice:
 
 ### 3c. Include generated types in `lib.rs`
 
-In `synta-new/src/lib.rs` (or the appropriate sub-module), add:
+In `synta-certificate/src/lib.rs` (or the appropriate sub-module), add:
 
 ```rust
 include!(concat!(env!("OUT_DIR"), "/lamps_eai_addresses_2016_generated.rs"));
@@ -75,7 +58,7 @@ If the generated code references types from another synta crate, ensure that cra
 ### 3e. Build
 
 ```bash
-cargo build -p synta-new
+cargo build -p synta-certificate
 ```
 
 Fix any compilation errors. Common issues:
@@ -98,7 +81,7 @@ fn roundtrip_lamps_eai_addresses_2016() {
 ### 3g. Run tests
 
 ```bash
-cargo test -p synta-new
+cargo test -p synta-certificate
 ```
 
 ## 4. Mark as done

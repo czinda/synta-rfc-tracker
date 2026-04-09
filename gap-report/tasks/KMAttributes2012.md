@@ -9,15 +9,11 @@
 > **BLOCKED** — implement these missing dependencies first:
 > - `CMSFirmwareWrapper-2009`
 > - `ExtendedSecurityServices-2009`
-> - `AlgorithmInformation-2009`
-> - `PKIX1Explicit-2009`
-> - `PKIX1Implicit-2009`
-> - `PKIX-CommonTypes-2009`
 > - `CMSContentConstraintsCertExtn`
 > - `BinarySigningTimeModule-2010`
 > - `KeyPackageReceiptAndErrorModuleV2`
 
-*Blocked by 9 missing import(s): CMSFirmwareWrapper-2009, ExtendedSecurityServices-2009, AlgorithmInformation-2009…*
+*Blocked by 5 missing import(s): CMSFirmwareWrapper-2009, ExtendedSecurityServices-2009, CMSContentConstraintsCertExtn…*
 
 ## 1. Source
 
@@ -29,14 +25,14 @@ The `asn1-extractor` agent has not yet run for this RFC. Extract the `KMAttribut
 
 | Imported types | From module | Synta crate |
 |----------------|-------------|-------------|
+|  | `AlgorithmInformation-2009` | `synta-certificate` |
+|  | `PKIX1Explicit-2009` | `synta-certificate` |
+|  | `PKIX1Implicit-2009` | `synta-certificate` |
+|  | `PKIX-CommonTypes-2009` | `synta-certificate` |
 |  | `CryptographicMessageSyntax-2010` | `synta-certificate` |
 |  | `CertificateExtensions` | `synta-certificate` *(via alias → `X509-Certificate`)* |
 |  | `CMSFirmwareWrapper-2009` | **MISSING** |
 |  | `ExtendedSecurityServices-2009` | **MISSING** |
-|  | `AlgorithmInformation-2009` | **MISSING** |
-|  | `PKIX1Explicit-2009` | **MISSING** |
-|  | `PKIX1Implicit-2009` | **MISSING** |
-|  | `PKIX-CommonTypes-2009` | **MISSING** |
 |  | `CMSContentConstraintsCertExtn` | **MISSING** |
 |  | `BinarySigningTimeModule-2010` | **MISSING** |
 |  | `KeyPackageReceiptAndErrorModuleV2` | **MISSING** |

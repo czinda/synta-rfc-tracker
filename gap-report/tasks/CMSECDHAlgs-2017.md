@@ -8,10 +8,9 @@
 
 > **BLOCKED** — implement these missing dependencies first:
 > - `CryptographicMessageSyntaxAlgorithms-2009`
-> - `AlgorithmInformation-2009`
 > - `CMSECCAlgs-2009-02`
 
-*Blocked by 3 missing import(s): CryptographicMessageSyntaxAlgorithms-2009, AlgorithmInformation-2009, CMSECCAlgs-2009-02; Recent RFC (≥8000)*
+*Blocked by 2 missing import(s): CryptographicMessageSyntaxAlgorithms-2009, CMSECCAlgs-2009-02; Recent RFC (≥8000)*
 
 ## 1. Source
 
@@ -23,8 +22,8 @@ The `asn1-extractor` agent has not yet run for this RFC. Extract the `CMSECDHAlg
 
 | Imported types | From module | Synta crate |
 |----------------|-------------|-------------|
+|  | `AlgorithmInformation-2009` | `synta-certificate` |
 |  | `CryptographicMessageSyntaxAlgorithms-2009` | **MISSING** |
-|  | `AlgorithmInformation-2009` | **MISSING** |
 |  | `CMSECCAlgs-2009-02` | **MISSING** |
 
 Modules marked **MISSING** must be implemented before this task. Find their task files in `gap-report/tasks/` and complete them first.

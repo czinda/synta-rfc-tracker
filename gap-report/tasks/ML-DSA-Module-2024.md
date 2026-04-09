@@ -1,16 +1,15 @@
 # Task: implement `ML-DSA-Module-2024` in synta
 
 **Status:** missing  
-**Priority:** 55  
+**Priority:** 75  
 **RFC:** 9882 (`origin/rfc9882.txt`)  
 **Area:** security  
 **Target crate:** `synta-certificate`  
 
 > **BLOCKED** — implement these missing dependencies first:
-> - `AlgorithmInformation-2009`
 > - `X509-ML-DSA-2024`
 
-*Blocked by 2 missing import(s): AlgorithmInformation-2009, X509-ML-DSA-2024; Recent RFC (≥8000)*
+*Blocked by 1 missing import(s): X509-ML-DSA-2024; Recent RFC (≥8000)*
 
 ## 1. Source
 
@@ -22,7 +21,7 @@ The `asn1-extractor` agent has not yet run for this RFC. Extract the `ML-DSA-Mod
 
 | Imported types | From module | Synta crate |
 |----------------|-------------|-------------|
-|  | `AlgorithmInformation-2009` | **MISSING** |
+|  | `AlgorithmInformation-2009` | `synta-certificate` |
 |  | `X509-ML-DSA-2024` | **MISSING** |
 
 Modules marked **MISSING** must be implemented before this task. Find their task files in `gap-report/tasks/` and complete them first.

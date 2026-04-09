@@ -1,19 +1,15 @@
 # Task: implement `TAMP-Protocol-v2` in synta
 
 **Status:** missing  
-**Priority:** 45  
+**Priority:** 65  
 **RFC:** 5934 (`origin/rfc5934.txt`)  
 **Area:** security  
 **Target crate:** `synta-certificate`  
 
 > **BLOCKED** — implement these missing dependencies first:
 > - `TrustAnchorInfoModule`
-> - `AlgorithmInformation-2009`
-> - `PKIX1Explicit-2009`
-> - `PKIX1Implicit-2009`
-> - `PKIX-CommonTypes-2009`
 
-*Blocked by 5 missing import(s): TrustAnchorInfoModule, AlgorithmInformation-2009, PKIX1Explicit-2009…*
+*Blocked by 1 missing import(s): TrustAnchorInfoModule*
 
 ## 1. Source
 
@@ -25,11 +21,11 @@ The `asn1-extractor` agent has not yet run for this RFC. Extract the `TAMP-Proto
 
 | Imported types | From module | Synta crate |
 |----------------|-------------|-------------|
+|  | `AlgorithmInformation-2009` | `synta-certificate` |
+|  | `PKIX1Explicit-2009` | `synta-certificate` |
+|  | `PKIX1Implicit-2009` | `synta-certificate` |
+|  | `PKIX-CommonTypes-2009` | `synta-certificate` |
 |  | `TrustAnchorInfoModule` | **MISSING** |
-|  | `AlgorithmInformation-2009` | **MISSING** |
-|  | `PKIX1Explicit-2009` | **MISSING** |
-|  | `PKIX1Implicit-2009` | **MISSING** |
-|  | `PKIX-CommonTypes-2009` | **MISSING** |
 
 Modules marked **MISSING** must be implemented before this task. Find their task files in `gap-report/tasks/` and complete them first.
 

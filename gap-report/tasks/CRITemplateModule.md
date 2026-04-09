@@ -1,18 +1,12 @@
 # Task: implement `CRITemplateModule` in synta
 
 **Status:** missing  
-**Priority:** 55  
+**Priority:** 90  
 **RFC:** 9908 (`origin/rfc9908.txt`)  
 **Area:** security  
 **Target crate:** `synta-certificate`  
 
-> **BLOCKED** — implement these missing dependencies first:
-> - `PKIX1Explicit-2009`
-> - `PKIX-CommonTypes-2009`
-> - `AlgorithmInformation-2009`
-> - `PKIX1Implicit-2009`
-
-*Blocked by 4 missing import(s): PKIX1Explicit-2009, PKIX-CommonTypes-2009, AlgorithmInformation-2009…; Recent RFC (≥8000)*
+*Recent RFC (≥8000)*
 
 ## 1. Source
 
@@ -24,13 +18,11 @@ The `asn1-extractor` agent has not yet run for this RFC. Extract the `CRITemplat
 
 | Imported types | From module | Synta crate |
 |----------------|-------------|-------------|
+|  | `PKIX1Explicit-2009` | `synta-certificate` |
+|  | `PKIX-CommonTypes-2009` | `synta-certificate` |
+|  | `AlgorithmInformation-2009` | `synta-certificate` |
+|  | `PKIX1Implicit-2009` | `synta-certificate` |
 |  | `PKCS-10` | `synta-certificate` |
-|  | `PKIX1Explicit-2009` | **MISSING** |
-|  | `PKIX-CommonTypes-2009` | **MISSING** |
-|  | `AlgorithmInformation-2009` | **MISSING** |
-|  | `PKIX1Implicit-2009` | **MISSING** |
-
-Modules marked **MISSING** must be implemented before this task. Find their task files in `gap-report/tasks/` and complete them first.
 
 ## 3. Implementation steps
 

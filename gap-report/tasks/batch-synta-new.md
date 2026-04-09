@@ -1,7 +1,7 @@
 # Batch task: implement missing modules in `synta-new`
 
-**89 modules** to implement, in dependency order.
-**44 ready** (no blocked imports) · **45 blocked** (need dependencies first).
+**75 modules** to implement, in dependency order.
+**44 ready** (no blocked imports) · **31 blocked** (need dependencies first).
 
 Work through this list top-to-bottom. Each module's detailed task file
 is in `gap-report/tasks/<ModuleName>.md`.
@@ -86,22 +86,8 @@ is in `gap-report/tasks/<ModuleName>.md`.
 |   0 | `SMUX` | 1227 | `RFC1155-SMI`, `RFC1157-SNMP` | [`SMUX.md`](SMUX.md) |
 |  -5 | `SNMPv2-TM` | — | `SNMPv2-SMI`, `SNMPv2-TC` | [`SNMPv2-TM.md`](SNMPv2-TM.md) |
 |  35 | `GostR3410-2001-ParamSetSyntax` | 4357 | `Cryptographic-Gost-Useful-Definitions`, `GostR3410-2001-PKISyntax` | [`GostR3410-2001-ParamSetSyntax.md`](GostR3410-2001-ParamSetSyntax.md) |
-|  65 | `mod-SMimeSecureHeadersV1` | 7508 | `SecureMimeMessageV3dot1` | [`mod-SMimeSecureHeadersV1.md`](mod-SMimeSecureHeadersV1.md) |
 |  65 | `ResourceRecord` | 7958 | `SelectedAttributeTypes` | [`ResourceRecord.md`](ResourceRecord.md) |
-|  65 | `CMS-AEADChaCha20Poly1305` | 8103 | `AlgorithmInformation-2009` | [`CMS-AEADChaCha20Poly1305.md`](CMS-AEADChaCha20Poly1305.md) |
-|  65 | `MTS-HashSig-2013` | 9708 | `AlgorithmInformation-2009` | [`MTS-HashSig-2013.md`](MTS-HashSig-2013.md) |
-|  65 | `SLH-DSA-Module-2024` | 9814 | `AlgorithmInformation-2009` | [`SLH-DSA-Module-2024.md`](SLH-DSA-Module-2024.md) |
 |  55 | `CMSAesRsaesOaep` | 3565 | `PKIXExplicit88` | [`CMSAesRsaesOaep.md`](CMSAesRsaesOaep.md) |
-|  55 | `AESKeyWrapWithPad-02` | 5649 | `AlgorithmInformation-2009` | [`AESKeyWrapWithPad-02.md`](AESKeyWrapWithPad-02.md) |
-|  45 | `LAMPS-EaiAddresses-2016` | 9598 | `PKIX1Implicit-2009`, `PKIX1Explicit-2009` | [`LAMPS-EaiAddresses-2016.md`](LAMPS-EaiAddresses-2016.md) |
-|  45 | `RPKISignedTrustAnchorList-2021` | 9691 | `CryptographicMessageSyntax-2009`, `PKIX1Explicit-2009` | [`RPKISignedTrustAnchorList-2021.md`](RPKISignedTrustAnchorList-2021.md) |
-|  35 | `DeviceOwnerAttribute-2008` | 5916 | `PKIX-CommonTypes-2009`, `InformationFramework` | [`DeviceOwnerAttribute-2008.md`](DeviceOwnerAttribute-2008.md) |
-|  35 | `ClearanceSponsorAttribute-2008` | 5917 | `PKIX-CommonTypes-2009`, `SelectedAttributeTypes` | [`ClearanceSponsorAttribute-2008.md`](ClearanceSponsorAttribute-2008.md) |
-|  35 | `MD5-HASH-EXPERIMENT` | 6210 | `CryptographicMessageSyntax-2009`, `PKIX-CommonTypes-2009` | [`MD5-HASH-EXPERIMENT.md`](MD5-HASH-EXPERIMENT.md) |
-|  30 | `IPAddrAndASCertExtn-2010v2` | 8360 | `PKIX1Explicit-2009`, `PKIX-CommonTypes-2009` … | [`IPAddrAndASCertExtn-2010v2.md`](IPAddrAndASCertExtn-2010v2.md) |
-|  20 | `SymmetricKeyPackageModulev1` | 6031 | `PKIX-CommonTypes-2009`, `CryptographicMessageSyntax-2009` | [`SymmetricKeyPackageModulev1.md`](SymmetricKeyPackageModulev1.md) |
-|  20 | `PSKCAttributesModule` | 6031 | `PKIX-CommonTypes-2009`, `BinarySigningTimeModule` … | [`PSKCAttributesModule.md`](PSKCAttributesModule.md) |
-|  15 | `TrustAnchorInfoModule` | 5914 | `PKIX1Explicit-2009`, `PKIX1Implicit-2009` … | [`TrustAnchorInfoModule.md`](TrustAnchorInfoModule.md) |
 |  10 | `RFC-1303` | 1303 | `RFC1155-SMI`, `RFC1213-MIB` | [`RFC-1303.md`](RFC-1303.md) |
 |  10 | `FourBSD-ISODE` | 1303 | `RFC-1303`, `RFCxxxx-MIB` … | [`FourBSD-ISODE.md`](FourBSD-ISODE.md) |
 |  10 | `HOST-RESOURCES-TYPES` | 2790 | `SNMPv2-SMI`, `HOST-RESOURCES-MIB` | [`HOST-RESOURCES-TYPES.md`](HOST-RESOURCES-TYPES.md) |

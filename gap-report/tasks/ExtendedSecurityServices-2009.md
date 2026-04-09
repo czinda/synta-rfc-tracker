@@ -1,20 +1,10 @@
 # Task: implement `ExtendedSecurityServices-2009` in synta
 
 **Status:** missing  
-**Priority:** 45  
+**Priority:** 80  
 **RFC:** 5911 (`origin/rfc5911.txt`)  
 **Area:** security  
 **Target crate:** `synta-certificate`  
-
-> **BLOCKED** — implement these missing dependencies first:
-> - `PKIX-CommonTypes-2009`
-> - `AlgorithmInformation-2009`
-> - `CryptographicMessageSyntax-2009`
-> - `PKIX1Explicit-2009`
-> - `PKIX1Implicit-2009`
-> - `PKIX1-PSS-OAEP-Algorithms-2009`
-
-*Blocked by 6 missing import(s): PKIX-CommonTypes-2009, AlgorithmInformation-2009, CryptographicMessageSyntax-2009…*
 
 ## 1. Source
 
@@ -26,14 +16,12 @@ The `asn1-extractor` agent has not yet run for this RFC. Extract the `ExtendedSe
 
 | Imported types | From module | Synta crate |
 |----------------|-------------|-------------|
-|  | `PKIX-CommonTypes-2009` | **MISSING** |
-|  | `AlgorithmInformation-2009` | **MISSING** |
-|  | `CryptographicMessageSyntax-2009` | **MISSING** |
-|  | `PKIX1Explicit-2009` | **MISSING** |
-|  | `PKIX1Implicit-2009` | **MISSING** |
-|  | `PKIX1-PSS-OAEP-Algorithms-2009` | **MISSING** |
-
-Modules marked **MISSING** must be implemented before this task. Find their task files in `gap-report/tasks/` and complete them first.
+|  | `PKIX-CommonTypes-2009` | `synta-certificate` |
+|  | `AlgorithmInformation-2009` | `synta-certificate` |
+|  | `CryptographicMessageSyntax-2009` | `synta-certificate` |
+|  | `PKIX1Explicit-2009` | `synta-certificate` |
+|  | `PKIX1Implicit-2009` | `synta-certificate` |
+|  | `PKIX1-PSS-OAEP-Algorithms-2009` | `synta-certificate` |
 
 ## 3. Implementation steps
 

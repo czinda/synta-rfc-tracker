@@ -1,16 +1,15 @@
 # Task: implement `ClearanceConstraints` in synta
 
 **Status:** missing  
-**Priority:** 45  
+**Priority:** 65  
 **RFC:** 5913 (`origin/rfc5913.txt`)  
 **Area:** security  
 **Target crate:** `synta-certificate`  
 
 > **BLOCKED** — implement these missing dependencies first:
 > - `PKIXAttributeCertificate-2009`
-> - `PKIX-CommonTypes-2009`
 
-*Blocked by 2 missing import(s): PKIXAttributeCertificate-2009, PKIX-CommonTypes-2009*
+*Blocked by 1 missing import(s): PKIXAttributeCertificate-2009*
 
 ## 1. Source
 
@@ -22,8 +21,8 @@ The `asn1-extractor` agent has not yet run for this RFC. Extract the `ClearanceC
 
 | Imported types | From module | Synta crate |
 |----------------|-------------|-------------|
+|  | `PKIX-CommonTypes-2009` | `synta-certificate` |
 |  | `PKIXAttributeCertificate-2009` | **MISSING** |
-|  | `PKIX-CommonTypes-2009` | **MISSING** |
 
 Modules marked **MISSING** must be implemented before this task. Find their task files in `gap-report/tasks/` and complete them first.
 

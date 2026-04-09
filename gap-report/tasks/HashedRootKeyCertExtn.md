@@ -1,16 +1,12 @@
 # Task: implement `HashedRootKeyCertExtn` in synta
 
 **Status:** missing  
-**Priority:** 55  
+**Priority:** 90  
 **RFC:** 8649 (`origin/rfc8649.txt`)  
 **Area:** security  
 **Target crate:** `synta-certificate`  
 
-> **BLOCKED** — implement these missing dependencies first:
-> - `PKIX1-PSS-OAEP-Algorithms-2009`
-> - `PKIX-CommonTypes-2009`
-
-*Blocked by 2 missing import(s): PKIX1-PSS-OAEP-Algorithms-2009, PKIX-CommonTypes-2009; Recent RFC (≥8000)*
+*Recent RFC (≥8000)*
 
 ## 1. Source
 
@@ -22,10 +18,8 @@ The `asn1-extractor` agent has not yet run for this RFC. Extract the `HashedRoot
 
 | Imported types | From module | Synta crate |
 |----------------|-------------|-------------|
-|  | `PKIX1-PSS-OAEP-Algorithms-2009` | **MISSING** |
-|  | `PKIX-CommonTypes-2009` | **MISSING** |
-
-Modules marked **MISSING** must be implemented before this task. Find their task files in `gap-report/tasks/` and complete them first.
+|  | `PKIX1-PSS-OAEP-Algorithms-2009` | `synta-certificate` |
+|  | `PKIX-CommonTypes-2009` | `synta-certificate` |
 
 ## 3. Implementation steps
 

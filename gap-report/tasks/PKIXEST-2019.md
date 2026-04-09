@@ -1,15 +1,12 @@
 # Task: implement `PKIXEST-2019` in synta
 
 **Status:** missing  
-**Priority:** 65  
+**Priority:** 80  
 **RFC:** 8951 (`origin/rfc8951.txt`)  
 **Area:** applications  
 **Target crate:** `synta-certificate`  
 
-> **BLOCKED** — implement these missing dependencies first:
-> - `PKIX-CommonTypes-2009`
-
-*Blocked by 1 missing import(s): PKIX-CommonTypes-2009; Recent RFC (≥8000)*
+*Recent RFC (≥8000)*
 
 ## 1. Source
 
@@ -22,9 +19,7 @@ The `asn1-extractor` agent has not yet run for this RFC. Extract the `PKIXEST-20
 | Imported types | From module | Synta crate |
 |----------------|-------------|-------------|
 |  | `CryptographicMessageSyntax-2010` | `synta-certificate` |
-|  | `PKIX-CommonTypes-2009` | **MISSING** |
-
-Modules marked **MISSING** must be implemented before this task. Find their task files in `gap-report/tasks/` and complete them first.
+|  | `PKIX-CommonTypes-2009` | `synta-certificate` |
 
 ## 3. Implementation steps
 

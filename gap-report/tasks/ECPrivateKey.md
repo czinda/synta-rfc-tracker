@@ -1,15 +1,10 @@
 # Task: implement `ECPrivateKey` in synta
 
 **Status:** missing  
-**Priority:** 65  
+**Priority:** 80  
 **RFC:** 5915 (`origin/rfc5915.txt`)  
 **Area:** security  
 **Target crate:** `synta-certificate`  
-
-> **BLOCKED** — implement these missing dependencies first:
-> - `PKIXAlgs-2009`
-
-*Blocked by 1 missing import(s): PKIXAlgs-2009*
 
 ## 1. Source
 
@@ -21,9 +16,7 @@ The `asn1-extractor` agent has not yet run for this RFC. Extract the `ECPrivateK
 
 | Imported types | From module | Synta crate |
 |----------------|-------------|-------------|
-|  | `PKIXAlgs-2009` | **MISSING** |
-
-Modules marked **MISSING** must be implemented before this task. Find their task files in `gap-report/tasks/` and complete them first.
+|  | `PKIXAlgs-2009` | `synta-certificate` |
 
 ## 3. Implementation steps
 

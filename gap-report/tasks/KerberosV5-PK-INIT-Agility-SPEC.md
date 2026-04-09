@@ -11,8 +11,9 @@
 ## 1. Source
 
 The ASN.1 module is in `origin/rfc8636.txt`.
+A pre-extracted copy is at `schemas/security/KerberosV5-PK-INIT-Agility-SPEC.asn1`.
 
-The `asn1-extractor` agent has not yet run for this RFC. Extract the `KerberosV5-PK-INIT-Agility-SPEC … DEFINITIONS … BEGIN … END` block from `origin/rfc8636.txt` manually (the module name appears within a few lines of the `DEFINITIONS` keyword).
+Use the pre-extracted copy as the schema source if it exists; otherwise extract the `DEFINITIONS … BEGIN … END` block manually from the RFC text.
 
 ## 2. IMPORTS
 

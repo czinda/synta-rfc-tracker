@@ -1,16 +1,15 @@
 # Task: implement `TimeStampedDataModule` in synta
 
 **Status:** missing  
-**Priority:** 35  
+**Priority:** 55  
 **RFC:** 5544 (`origin/rfc5544.txt`)  
 **Area:** applications  
 **Target crate:** `synta-certificate`  
 
 > **BLOCKED** — implement these missing dependencies first:
-> - `PKIXTSP`
 > - `ERS`
 
-*Blocked by 2 missing import(s): PKIXTSP, ERS*
+*Blocked by 1 missing import(s): ERS*
 
 ## 1. Source
 
@@ -23,8 +22,8 @@ The `asn1-extractor` agent has not yet run for this RFC. Extract the `TimeStampe
 | Imported types | From module | Synta crate |
 |----------------|-------------|-------------|
 |  | `CryptographicMessageSyntax2004` | `synta-certificate` |
+|  | `PKIXTSP` | `synta-certificate` |
 |  | `PKIX1Explicit88` | `synta-certificate` *(via alias → `X509-Certificate`)* |
-|  | `PKIXTSP` | **MISSING** |
 |  | `ERS` | **MISSING** |
 
 Modules marked **MISSING** must be implemented before this task. Find their task files in `gap-report/tasks/` and complete them first.

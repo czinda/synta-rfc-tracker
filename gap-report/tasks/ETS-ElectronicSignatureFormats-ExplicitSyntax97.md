@@ -8,10 +8,9 @@
 
 > **BLOCKED** — implement these missing dependencies first:
 > - `ExtendedSecurityServices-2006`
-> - `PKIXTSP`
 > - `SelectedAttributeTypes`
 
-*Blocked by 3 missing import(s): ExtendedSecurityServices-2006, PKIXTSP, SelectedAttributeTypes*
+*Blocked by 2 missing import(s): ExtendedSecurityServices-2006, SelectedAttributeTypes*
 
 ## 1. Source
 
@@ -28,8 +27,8 @@ The `asn1-extractor` agent has not yet run for this RFC. Extract the `ETS-Electr
 |  | `PKIX1Implicit88` | `synta-certificate` *(via alias → `X509-Certificate`)* |
 |  | `PKIXAttributeCertificate` | `synta-certificate` *(via alias → `AttributeCertificate-v2`)* |
 |  | `OCSP` | `synta-certificate` |
+|  | `PKIXTSP` | `synta-certificate` |
 |  | `ExtendedSecurityServices-2006` | **MISSING** |
-|  | `PKIXTSP` | **MISSING** |
 |  | `SelectedAttributeTypes` | **MISSING** |
 
 Modules marked **MISSING** must be implemented before this task. Find their task files in `gap-report/tasks/` and complete them first.

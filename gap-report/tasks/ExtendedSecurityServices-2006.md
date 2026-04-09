@@ -1,10 +1,12 @@
 # Task: implement `ExtendedSecurityServices-2006` in synta
 
-**Status:** missing  
+**Status:** partial  
 **Priority:** 70  
 **RFC:** 5035 (`origin/rfc5035.txt`)  
 **Area:** applications  
 **Target crate:** `synta-certificate`  
+
+*Some types already implemented in synta source*
 
 ## 1. Source
 

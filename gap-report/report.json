@@ -1,24 +1,54 @@
 {
   "meta": {
-    "generated": "2026-04-07T13:47:11.745909+00:00",
+    "generated": "2026-04-09T06:16:11.433397+00:00",
     "synta_dir": "/var/home/abokovoy/workspace/synta",
-    "synta_commit": "1bf6e87b2f20b43fc4098a1eea8194dd738caff4",
-    "synta_branch": "main",
+    "synta_commit": "bb1e940609114685280d6bfc9e15573dab78a170",
+    "synta_branch": "feature/combined",
     "manifest_path": "/var/home/abokovoy/workspace/rfcs/asn1-manifest.json",
     "rfcs_scanned": 9970,
     "rfcs_with_asn1": 687,
     "total_modules": 882,
     "counts": {
-      "covered": 21,
-      "missing": 262,
-      "partial": 6,
+      "covered": 62,
+      "missing": 223,
+      "partial": 4,
       "superseded": 69,
       "ops_mib": 514,
       "rejected": 10,
-      "approved": 14
+      "approved": 3
     }
   },
   "covered": [
+    {
+      "module": "GSSAPI",
+      "rfc": 1507,
+      "file": "origin/rfc1507.txt",
+      "area": "security",
+      "synta_crate": "synta-krb5",
+      "synta_schema": "GSSAPI.asn1",
+      "synta_module": "GSSAPI",
+      "matched_via": "exact"
+    },
+    {
+      "module": "ExtendedSecurityServices",
+      "rfc": 2634,
+      "file": "origin/rfc2634.txt",
+      "area": "security",
+      "synta_crate": "synta-certificate",
+      "synta_schema": "ESS.asn1",
+      "synta_module": "ExtendedSecurityServices",
+      "matched_via": "exact"
+    },
+    {
+      "module": "GSS-API",
+      "rfc": 2743,
+      "file": "origin/rfc2743.txt",
+      "area": "routing",
+      "synta_crate": "synta-krb5",
+      "synta_schema": "GSS-API.asn1",
+      "synta_module": "GSS-API",
+      "matched_via": "exact"
+    },
     {
       "module": "PKCS-9",
       "rfc": 2985,
@@ -40,6 +70,16 @@
       "matched_via": "exact"
     },
     {
+      "module": "PKIXTSP",
+      "rfc": 3161,
+      "file": "origin/rfc3161.txt",
+      "area": "security",
+      "synta_crate": "synta-certificate",
+      "synta_schema": "PKIXTSP.asn1",
+      "synta_module": "PKIXTSP",
+      "matched_via": "exact"
+    },
+    {
       "module": "PKIX1Algorithms88",
       "rfc": 3279,
       "file": "origin/rfc3279.txt",
@@ -57,6 +97,16 @@
       "synta_crate": "synta-krb5",
       "synta_schema": "KerberosV5.asn1",
       "synta_module": "KerberosV5Spec2",
+      "matched_via": "exact"
+    },
+    {
+      "module": "GSS-API",
+      "rfc": 4121,
+      "file": "origin/rfc4121.txt",
+      "area": "security",
+      "synta_crate": "synta-krb5",
+      "synta_schema": "GSS-API.asn1",
+      "synta_module": "GSS-API",
       "matched_via": "exact"
     },
     {
@@ -130,6 +180,36 @@
       "matched_via": "alias"
     },
     {
+      "module": "CryptographicMessageSyntax-2009",
+      "rfc": 5911,
+      "file": "origin/rfc5911.txt",
+      "area": "security",
+      "synta_crate": "synta-certificate",
+      "synta_schema": "CryptographicMessageSyntax-2009.asn1",
+      "synta_module": "CryptographicMessageSyntax-2009",
+      "matched_via": "exact"
+    },
+    {
+      "module": "PKIX-CommonTypes-2009",
+      "rfc": 5912,
+      "file": "origin/rfc5912.txt",
+      "area": "security",
+      "synta_crate": "synta-certificate",
+      "synta_schema": "PKIX-CommonTypes-2009.asn1",
+      "synta_module": "PKIX-CommonTypes-2009",
+      "matched_via": "exact"
+    },
+    {
+      "module": "AlgorithmInformation-2009",
+      "rfc": 5912,
+      "file": "origin/rfc5912.txt",
+      "area": "security",
+      "synta_crate": "synta-certificate",
+      "synta_schema": "AlgorithmInformation-2009.asn1",
+      "synta_module": "AlgorithmInformation-2009",
+      "matched_via": "exact"
+    },
+    {
       "module": "PKCS-10",
       "rfc": 5912,
       "file": "origin/rfc5912.txt",
@@ -140,14 +220,54 @@
       "matched_via": "exact"
     },
     {
+      "module": "PKIXAlgs-2009",
+      "rfc": 5912,
+      "file": "origin/rfc5912.txt",
+      "area": "security",
+      "synta_crate": "synta-certificate",
+      "synta_schema": "PKIXAlgs-2009.asn1",
+      "synta_module": "PKIXAlgs-2009",
+      "matched_via": "exact"
+    },
+    {
+      "module": "PKIX1-PSS-OAEP-Algorithms-2009",
+      "rfc": 5912,
+      "file": "origin/rfc5912.txt",
+      "area": "security",
+      "synta_crate": "synta-certificate",
+      "synta_schema": "PKIX1-PSS-OAEP-Algorithms-2009.asn1",
+      "synta_module": "PKIX1-PSS-OAEP-Algorithms-2009",
+      "matched_via": "exact"
+    },
+    {
+      "module": "PKIX1Explicit-2009",
+      "rfc": 5912,
+      "file": "origin/rfc5912.txt",
+      "area": "security",
+      "synta_crate": "synta-certificate",
+      "synta_schema": "PKIX1Explicit-2009.asn1",
+      "synta_module": "PKIX1Explicit-2009",
+      "matched_via": "exact"
+    },
+    {
+      "module": "PKIX1Implicit-2009",
+      "rfc": 5912,
+      "file": "origin/rfc5912.txt",
+      "area": "security",
+      "synta_crate": "synta-certificate",
+      "synta_schema": "PKIX1Implicit-2009.asn1",
+      "synta_module": "PKIX1Implicit-2009",
+      "matched_via": "exact"
+    },
+    {
       "module": "KerberosPreauthFramework",
       "rfc": 6113,
       "file": "origin/rfc6113.txt",
       "area": "security",
       "synta_crate": "synta-krb5",
-      "synta_schema": "KerberosFast.asn1",
-      "synta_module": "KerberosFast",
-      "matched_via": "alias"
+      "synta_schema": "KerberosPreauthFramework.asn1",
+      "synta_module": "KerberosPreauthFramework",
+      "matched_via": "exact"
     },
     {
       "module": "CryptographicMessageSyntax-2010",
@@ -157,6 +277,16 @@
       "synta_crate": "synta-certificate",
       "synta_schema": "CMS-2010.asn1",
       "synta_module": "CryptographicMessageSyntax-2010",
+      "matched_via": "exact"
+    },
+    {
+      "module": "OTPKerberos",
+      "rfc": 6560,
+      "file": "origin/rfc6560.txt",
+      "area": "security",
+      "synta_crate": "synta-krb5",
+      "synta_schema": "OTPKerberos.asn1",
+      "synta_module": "OTPKerberos",
       "matched_via": "exact"
     },
     {
@@ -170,6 +300,26 @@
       "matched_via": "alias"
     },
     {
+      "module": "GSS-API",
+      "rfc": 7055,
+      "file": "origin/rfc7055.txt",
+      "area": "ops",
+      "synta_crate": "synta-krb5",
+      "synta_schema": "GSS-API.asn1",
+      "synta_module": "GSS-API",
+      "matched_via": "exact"
+    },
+    {
+      "module": "PKIXTestCertPolicies",
+      "rfc": 7229,
+      "file": "origin/rfc7229.txt",
+      "area": "security",
+      "synta_crate": "synta-certificate",
+      "synta_schema": "PKIXTestCertPolicies.asn1",
+      "synta_module": "PKIXTestCertPolicies",
+      "matched_via": "exact"
+    },
+    {
       "module": "PKCS-12",
       "rfc": 7292,
       "file": "origin/rfc7292.txt",
@@ -180,6 +330,36 @@
       "matched_via": "exact"
     },
     {
+      "module": "TLS-Feature-Module-2015",
+      "rfc": 7633,
+      "file": "origin/rfc7633.txt",
+      "area": "security",
+      "synta_crate": "synta-certificate",
+      "synta_schema": "TLS-Feature-Module-2015.asn1",
+      "synta_module": "TLS-Feature-Module-2015",
+      "matched_via": "exact"
+    },
+    {
+      "module": "KerberosV5CAMMAC",
+      "rfc": 7751,
+      "file": "origin/rfc7751.txt",
+      "area": "security",
+      "synta_crate": "synta-krb5",
+      "synta_schema": "KerberosV5CAMMAC.asn1",
+      "synta_module": "KerberosV5CAMMAC",
+      "matched_via": "exact"
+    },
+    {
+      "module": "ACE-88",
+      "rfc": 7773,
+      "file": "origin/rfc7773.txt",
+      "area": "security",
+      "synta_crate": "synta-certificate",
+      "synta_schema": "ACE-88.asn1",
+      "synta_module": "ACE-88",
+      "matched_via": "exact"
+    },
+    {
       "module": "PKCS-1",
       "rfc": 8017,
       "file": "origin/rfc8017.txt",
@@ -187,6 +367,166 @@
       "synta_crate": "synta-certificate",
       "synta_schema": "PKCS1.asn1",
       "synta_module": "PKCS-1",
+      "matched_via": "exact"
+    },
+    {
+      "module": "PKCS5v2-1",
+      "rfc": 8018,
+      "file": "origin/rfc8018.txt",
+      "area": "security",
+      "synta_crate": "synta-certificate",
+      "synta_schema": "PKCS5v2-1.asn1",
+      "synta_module": "PKCS5v2-1",
+      "matched_via": "exact"
+    },
+    {
+      "module": "KerberosV5AuthenticationIndicators",
+      "rfc": 8129,
+      "file": "origin/rfc8129.txt",
+      "area": "security",
+      "synta_crate": "synta-krb5",
+      "synta_schema": "KerberosV5AuthenticationIndicators.asn1",
+      "synta_module": "KerberosV5AuthenticationIndicators",
+      "matched_via": "exact"
+    },
+    {
+      "module": "PrivateKeyValidationAttrV1",
+      "rfc": 8479,
+      "file": "origin/rfc8479.txt",
+      "area": "security",
+      "synta_crate": "synta-certificate",
+      "synta_schema": "PrivateKeyValidationAttrV1.asn1",
+      "synta_module": "PrivateKeyValidationAttrV1",
+      "matched_via": "exact"
+    },
+    {
+      "module": "SecureMimeMessageV3dot1",
+      "rfc": 8551,
+      "file": "origin/rfc8551.txt",
+      "area": "security",
+      "synta_crate": "synta-certificate",
+      "synta_schema": "SecureMimeMessageV3dot1.asn1",
+      "synta_module": "SecureMimeMessageV3dot1",
+      "matched_via": "exact"
+    },
+    {
+      "module": "HKDF-OID-2019",
+      "rfc": 8619,
+      "file": "origin/rfc8619.txt",
+      "area": "security",
+      "synta_crate": "synta-certificate",
+      "synta_schema": "HKDF-OID-2019.asn1",
+      "synta_module": "HKDF-OID-2019",
+      "matched_via": "exact"
+    },
+    {
+      "module": "CMSORIforPSK-2019",
+      "rfc": 8696,
+      "file": "origin/rfc8696.txt",
+      "area": "security",
+      "synta_crate": "synta-certificate",
+      "synta_schema": "CMSORIforPSK-2019.asn1",
+      "synta_module": "CMSORIforPSK-2019",
+      "matched_via": "exact"
+    },
+    {
+      "module": "CborContentTypes",
+      "rfc": 8769,
+      "file": "origin/rfc8769.txt",
+      "area": "security",
+      "synta_crate": "synta-certificate",
+      "synta_schema": "CborContentTypes.asn1",
+      "synta_module": "CborContentTypes",
+      "matched_via": "exact"
+    },
+    {
+      "module": "CryptographicMessageSyntaxGMACAlgorithms",
+      "rfc": 9044,
+      "file": "origin/rfc9044.txt",
+      "area": "security",
+      "synta_crate": "synta-certificate",
+      "synta_schema": "CryptographicMessageSyntaxGMACAlgorithms.asn1",
+      "synta_module": "CryptographicMessageSyntaxGMACAlgorithms",
+      "matched_via": "exact"
+    },
+    {
+      "module": "RPKIManifest",
+      "rfc": 9286,
+      "file": "origin/rfc9286.txt",
+      "area": "security",
+      "synta_crate": "synta-certificate",
+      "synta_schema": "RPKIManifest.asn1",
+      "synta_module": "RPKIManifest",
+      "matched_via": "exact"
+    },
+    {
+      "module": "RPCwithTLS-2021",
+      "rfc": 9289,
+      "file": "origin/rfc9289.txt",
+      "area": "security",
+      "synta_crate": "synta-certificate",
+      "synta_schema": "RPCwithTLS-2021.asn1",
+      "synta_module": "RPCwithTLS-2021",
+      "matched_via": "exact"
+    },
+    {
+      "module": "NFTypeCertExtn",
+      "rfc": 9310,
+      "file": "origin/rfc9310.txt",
+      "area": "security",
+      "synta_crate": "synta-certificate",
+      "synta_schema": "NFTypeCertExtn.asn1",
+      "synta_module": "NFTypeCertExtn",
+      "matched_via": "exact"
+    },
+    {
+      "module": "DelegatedCredentialExtn",
+      "rfc": 9345,
+      "file": "origin/rfc9345.txt",
+      "area": "security",
+      "synta_crate": "synta-certificate",
+      "synta_schema": "DelegatedCredentialExtn.asn1",
+      "synta_module": "DelegatedCredentialExtn",
+      "matched_via": "exact"
+    },
+    {
+      "module": "LogotypeCertExtn",
+      "rfc": 9399,
+      "file": "origin/rfc9399.txt",
+      "area": "security",
+      "synta_crate": "synta-certificate",
+      "synta_schema": "LogotypeCertExtn.asn1",
+      "synta_module": "LogotypeCertExtn",
+      "matched_via": "exact"
+    },
+    {
+      "module": "CERT-IMAGE-MODULE",
+      "rfc": 9399,
+      "file": "origin/rfc9399.txt",
+      "area": "security",
+      "synta_crate": "synta-certificate",
+      "synta_schema": "CERT-IMAGE-MODULE.asn1",
+      "synta_module": "CERT-IMAGE-MODULE",
+      "matched_via": "exact"
+    },
+    {
+      "module": "KerberosV5SPAKE",
+      "rfc": 9588,
+      "file": "origin/rfc9588.txt",
+      "area": "routing",
+      "synta_crate": "synta-krb5",
+      "synta_schema": "KerberosV5SPAKE.asn1",
+      "synta_module": "KerberosV5SPAKE",
+      "matched_via": "exact"
+    },
+    {
+      "module": "NoRevAvailExtn",
+      "rfc": 9608,
+      "file": "origin/rfc9608.txt",
+      "area": "security",
+      "synta_crate": "synta-certificate",
+      "synta_schema": "NoRevAvailExtn.asn1",
+      "synta_module": "NoRevAvailExtn",
       "matched_via": "exact"
     },
     {
@@ -210,6 +550,36 @@
       "matched_via": "exact"
     },
     {
+      "module": "OCSP-2024-88",
+      "rfc": 9654,
+      "file": "origin/rfc9654.txt",
+      "area": "security",
+      "synta_crate": "synta-certificate",
+      "synta_schema": "OCSP-2024-88.asn1",
+      "synta_module": "OCSP-2024-88",
+      "matched_via": "exact"
+    },
+    {
+      "module": "OCSP-2024-08",
+      "rfc": 9654,
+      "file": "origin/rfc9654.txt",
+      "area": "security",
+      "synta_crate": "synta-certificate",
+      "synta_schema": "OCSP-2024-08.asn1",
+      "synta_module": "OCSP-2024-08",
+      "matched_via": "exact"
+    },
+    {
+      "module": "CMS-CEK-HKDF-SHA256-Module-2023",
+      "rfc": 9709,
+      "file": "origin/rfc9709.txt",
+      "area": "security",
+      "synta_crate": "synta-certificate",
+      "synta_schema": "CMS-CEK-HKDF-SHA256-Module-2023.asn1",
+      "synta_module": "CMS-CEK-HKDF-SHA256-Module-2023",
+      "matched_via": "exact"
+    },
+    {
       "module": "PKIXCMP-2023",
       "rfc": 9810,
       "file": "origin/rfc9810.txt",
@@ -220,6 +590,36 @@
       "matched_via": "alias"
     },
     {
+      "module": "SLH-DSA-Module-2024",
+      "rfc": 9814,
+      "file": "origin/rfc9814.txt",
+      "area": "applications",
+      "synta_crate": "synta-certificate",
+      "synta_schema": "SLH-DSA-Module-2024.asn1",
+      "synta_module": "SLH-DSA-Module-2024",
+      "matched_via": "exact"
+    },
+    {
+      "module": "PKCS12-PBMAC1-2023",
+      "rfc": 9879,
+      "file": "origin/rfc9879.txt",
+      "area": "security",
+      "synta_crate": "synta-certificate",
+      "synta_schema": "PKCS12-PBMAC1-2023.asn1",
+      "synta_module": "PKCS12-PBMAC1-2023",
+      "matched_via": "exact"
+    },
+    {
+      "module": "X509-ML-DSA-2025",
+      "rfc": 9881,
+      "file": "origin/rfc9881.txt",
+      "area": "security",
+      "synta_crate": "synta-certificate",
+      "synta_schema": "X509-ML-DSA-2025.asn1",
+      "synta_module": "X509-ML-DSA-2025",
+      "matched_via": "exact"
+    },
+    {
       "module": "SignatureAlgorithmNone",
       "rfc": 9925,
       "file": "origin/rfc9925.txt",
@@ -228,13 +628,23 @@
       "synta_schema": "RFC9925-UnsignedCert.asn1",
       "synta_module": "SignatureAlgorithmNone",
       "matched_via": "exact"
+    },
+    {
+      "module": "X509-ML-KEM-2025",
+      "rfc": 9935,
+      "file": "origin/rfc9935.txt",
+      "area": "security",
+      "synta_crate": "synta-certificate",
+      "synta_schema": "X509-ML-KEM-2025.asn1",
+      "synta_module": "X509-ML-KEM-2025",
+      "matched_via": "exact"
     }
   ],
   "missing": [
     {
-      "module": "PKIXTestCertPolicies",
-      "rfc": 7229,
-      "rfc_file": "origin/rfc7229.txt",
+      "module": "KeyPackageReceiptAndErrorModuleV2",
+      "rfc": 7191,
+      "rfc_file": "origin/rfc7191.txt",
       "schema_file": null,
       "area": "security",
       "rfc_status": "INTERNET STANDARD",
@@ -242,7 +652,11 @@
       "status": "missing",
       "decision": null,
       "imports": {
-        "covered": [],
+        "covered": [
+          "CryptographicMessageSyntax-2010",
+          "PKIX-CommonTypes-2009",
+          "PKIX1Explicit-2009"
+        ],
         "missing": []
       },
       "suggested_synta_crate": "synta-certificate",
@@ -273,31 +687,27 @@
       "notes": ""
     },
     {
-      "module": "KerberosV5CAMMAC",
-      "rfc": 7751,
-      "rfc_file": "origin/rfc7751.txt",
+      "module": "PKIXNaiRealm08",
+      "rfc": 7585,
+      "rfc_file": "origin/rfc7585.txt",
       "schema_file": null,
       "area": "security",
       "rfc_status": "INTERNET STANDARD",
       "priority": 90,
       "status": "missing",
-      "decision": {
-        "status": "approved",
-        "reason": "Approved for implementation in synta-krb5. RFC 7751 Internet Standard; Kerberos CAMMAC authorization data container, imports KerberosV5Spec2 already in synta-krb5.",
-        "rfc": 7751,
-        "decided": "2026-04-06"
-      },
+      "decision": null,
       "imports": {
         "covered": [
-          "KerberosV5Spec2"
+          "PKIX1Explicit-2009",
+          "PKIX1Implicit-2009"
         ],
         "missing": []
       },
-      "suggested_synta_crate": "synta-krb5",
+      "suggested_synta_crate": "synta-certificate",
       "notes": ""
     },
     {
-      "module": "ACE-88",
+      "module": "ACE-08",
       "rfc": 7773,
       "rfc_file": "origin/rfc7773.txt",
       "schema_file": null,
@@ -305,62 +715,20 @@
       "rfc_status": "INTERNET STANDARD",
       "priority": 90,
       "status": "missing",
-      "decision": {
-        "status": "approved",
-        "reason": "Approved for implementation in synta-certificate. RFC 7773 Internet Standard; X.509 authentication context certificate extension, no import dependencies.",
-        "rfc": 7773,
-        "decided": "2026-04-06"
-      },
+      "decision": null,
       "imports": {
-        "covered": [],
+        "covered": [
+          "PKIX-CommonTypes-2009"
+        ],
         "missing": []
       },
       "suggested_synta_crate": "synta-certificate",
       "notes": ""
     },
     {
-      "module": "PKCS5v2-1",
-      "rfc": 8018,
-      "rfc_file": "origin/rfc8018.txt",
-      "schema_file": null,
-      "area": "security",
-      "rfc_status": "INTERNET STANDARD",
-      "priority": 90,
-      "status": "missing",
-      "decision": null,
-      "imports": {
-        "covered": [],
-        "missing": []
-      },
-      "suggested_synta_crate": "synta-certificate",
-      "notes": "Recent RFC (\u22658000)"
-    },
-    {
-      "module": "KerberosV5AuthenticationIndicators",
-      "rfc": 8129,
-      "rfc_file": "origin/rfc8129.txt",
-      "schema_file": null,
-      "area": "security",
-      "rfc_status": "INTERNET STANDARD",
-      "priority": 90,
-      "status": "missing",
-      "decision": {
-        "status": "approved",
-        "reason": "Approved for implementation in synta-krb5. RFC 8129 Internet Standard; Kerberos authentication indicator extension, no import dependencies.",
-        "rfc": 8129,
-        "decided": "2026-04-06"
-      },
-      "imports": {
-        "covered": [],
-        "missing": []
-      },
-      "suggested_synta_crate": "synta-krb5",
-      "notes": "Recent RFC (\u22658000)"
-    },
-    {
-      "module": "SecureMimeMessageV3dot1",
-      "rfc": 8551,
-      "rfc_file": "origin/rfc8551.txt",
+      "module": "Mod-EST-Alt-Challenge",
+      "rfc": 7894,
+      "rfc_file": "origin/rfc7894.txt",
       "schema_file": null,
       "area": "security",
       "rfc_status": "INTERNET STANDARD",
@@ -369,7 +737,28 @@
       "decision": null,
       "imports": {
         "covered": [
-          "CryptographicMessageSyntax"
+          "PKIX1Explicit-2009",
+          "PKIX-CommonTypes-2009"
+        ],
+        "missing": []
+      },
+      "suggested_synta_crate": "synta-certificate",
+      "notes": ""
+    },
+    {
+      "module": "TN-Module-2016",
+      "rfc": 8226,
+      "rfc_file": "origin/rfc8226.txt",
+      "schema_file": null,
+      "area": "security",
+      "rfc_status": "INTERNET STANDARD",
+      "priority": 90,
+      "status": "missing",
+      "decision": null,
+      "imports": {
+        "covered": [
+          "PKIX1Explicit-2009",
+          "PKIX-CommonTypes-2009"
         ],
         "missing": []
       },
@@ -380,7 +769,7 @@
       "module": "KerberosV5-PK-INIT-Agility-SPEC",
       "rfc": 8636,
       "rfc_file": "origin/rfc8636.txt",
-      "schema_file": null,
+      "schema_file": "schemas/security/KerberosV5-PK-INIT-Agility-SPEC.asn1",
       "area": "security",
       "rfc_status": "INTERNET STANDARD",
       "priority": 90,
@@ -403,23 +792,161 @@
       "notes": "Recent RFC (\u22658000)"
     },
     {
-      "module": "CborContentTypes",
-      "rfc": 8769,
-      "rfc_file": "origin/rfc8769.txt",
+      "module": "HashedRootKeyCertExtn",
+      "rfc": 8649,
+      "rfc_file": "origin/rfc8649.txt",
       "schema_file": null,
       "area": "security",
       "rfc_status": "INTERNET STANDARD",
       "priority": 90,
       "status": "missing",
-      "decision": {
-        "status": "approved",
-        "reason": "Approved for implementation in synta-certificate. RFC 8769 Internet Standard; CBOR content type OIDs for CMS, all imports satisfied.",
-        "rfc": 8769,
-        "decided": "2026-04-06"
-      },
+      "decision": null,
       "imports": {
         "covered": [
-          "CryptographicMessageSyntax-2010"
+          "PKIX1-PSS-OAEP-Algorithms-2009",
+          "PKIX-CommonTypes-2009"
+        ],
+        "missing": []
+      },
+      "suggested_synta_crate": "synta-certificate",
+      "notes": "Recent RFC (\u22658000)"
+    },
+    {
+      "module": "PKIXAlgsForSHAKE-2019",
+      "rfc": 8692,
+      "rfc_file": "origin/rfc8692.txt",
+      "schema_file": null,
+      "area": "security",
+      "rfc_status": "INTERNET STANDARD",
+      "priority": 90,
+      "status": "missing",
+      "decision": null,
+      "imports": {
+        "covered": [
+          "AlgorithmInformation-2009",
+          "PKIXAlgs-2009"
+        ],
+        "missing": []
+      },
+      "suggested_synta_crate": "synta-certificate",
+      "notes": "Recent RFC (\u22658000)"
+    },
+    {
+      "module": "ANIMA-ACP-2020",
+      "rfc": 8994,
+      "rfc_file": "origin/rfc8994.txt",
+      "schema_file": null,
+      "area": "security",
+      "rfc_status": "INTERNET STANDARD",
+      "priority": 90,
+      "status": "missing",
+      "decision": null,
+      "imports": {
+        "covered": [
+          "PKIX1Implicit-2009",
+          "PKIX1Explicit-2009"
+        ],
+        "missing": []
+      },
+      "suggested_synta_crate": "synta-certificate",
+      "notes": "Recent RFC (\u22658000)"
+    },
+    {
+      "module": "MASAURLExtnModule-2016",
+      "rfc": 8995,
+      "rfc_file": "origin/rfc8995.txt",
+      "schema_file": null,
+      "area": "security",
+      "rfc_status": "INTERNET STANDARD",
+      "priority": 90,
+      "status": "missing",
+      "decision": null,
+      "imports": {
+        "covered": [
+          "PKIX-CommonTypes-2009",
+          "PKIX1Explicit-2009"
+        ],
+        "missing": []
+      },
+      "suggested_synta_crate": "synta-certificate",
+      "notes": "Recent RFC (\u22658000)"
+    },
+    {
+      "module": "EnhancedJWTClaimConstraints-2021",
+      "rfc": 9118,
+      "rfc_file": "origin/rfc9118.txt",
+      "schema_file": null,
+      "area": "security",
+      "rfc_status": "INTERNET STANDARD",
+      "priority": 90,
+      "status": "missing",
+      "decision": null,
+      "imports": {
+        "covered": [
+          "PKIX1Explicit-2009",
+          "PKIX-CommonTypes-2009"
+        ],
+        "missing": []
+      },
+      "suggested_synta_crate": "synta-certificate",
+      "notes": "Recent RFC (\u22658000)"
+    },
+    {
+      "module": "form",
+      "rfc": 9162,
+      "rfc_file": "origin/rfc9162.txt",
+      "schema_file": null,
+      "area": "security",
+      "rfc_status": "INTERNET STANDARD",
+      "priority": 90,
+      "status": "missing",
+      "decision": null,
+      "imports": {
+        "covered": [
+          "PKIX-CommonTypes-2009",
+          "CryptographicMessageSyntax-2010",
+          "PKIX1Explicit-2009"
+        ],
+        "missing": []
+      },
+      "suggested_synta_crate": "synta-certificate",
+      "notes": "Recent RFC (\u22658000)"
+    },
+    {
+      "module": "ERS-2021",
+      "rfc": 9169,
+      "rfc_file": "origin/rfc9169.txt",
+      "schema_file": null,
+      "area": "security",
+      "rfc_status": "INTERNET STANDARD",
+      "priority": 90,
+      "status": "missing",
+      "decision": null,
+      "imports": {
+        "covered": [
+          "CryptographicMessageSyntax-2010",
+          "AlgorithmInformation-2009",
+          "PKIX-CommonTypes-2009"
+        ],
+        "missing": []
+      },
+      "suggested_synta_crate": "synta-certificate",
+      "notes": "Recent RFC (\u22658000)"
+    },
+    {
+      "module": "DTN-TCPCLv4-2021",
+      "rfc": 9174,
+      "rfc_file": "origin/rfc9174.txt",
+      "schema_file": null,
+      "area": "security",
+      "rfc_status": "INTERNET STANDARD",
+      "priority": 90,
+      "status": "missing",
+      "decision": null,
+      "imports": {
+        "covered": [
+          "PKIX1Implicit-2009",
+          "PKIX1Explicit-2009"
         ],
         "missing": []
       },
@@ -444,43 +971,7 @@
       "notes": "Recent RFC (\u22658000)"
     },
     {
-      "module": "RPKIManifest",
-      "rfc": 9286,
-      "rfc_file": "origin/rfc9286.txt",
-      "schema_file": null,
-      "area": "security",
-      "rfc_status": "INTERNET STANDARD",
-      "priority": 90,
-      "status": "missing",
-      "decision": null,
-      "imports": {
-        "covered": [
-          "CryptographicMessageSyntax-2010"
-        ],
-        "missing": []
-      },
-      "suggested_synta_crate": "synta-certificate",
-      "notes": "Recent RFC (\u22658000)"
-    },
-    {
-      "module": "RPCwithTLS-2021",
-      "rfc": 9289,
-      "rfc_file": "origin/rfc9289.txt",
-      "schema_file": null,
-      "area": "security",
-      "rfc_status": "INTERNET STANDARD",
-      "priority": 90,
-      "status": "missing",
-      "decision": null,
-      "imports": {
-        "covered": [],
-        "missing": []
-      },
-      "suggested_synta_crate": "synta-certificate",
-      "notes": "Recent RFC (\u22658000)"
-    },
-    {
-      "module": "LogotypeCertExtn",
+      "module": "LogotypeCertExtn-2022",
       "rfc": 9399,
       "rfc_file": "origin/rfc9399.txt",
       "schema_file": null,
@@ -491,30 +982,9 @@
       "decision": null,
       "imports": {
         "covered": [
-          "PKIX1Explicit88"
+          "PKIX-CommonTypes-2009",
+          "AlgorithmInformation-2009"
         ],
-        "missing": []
-      },
-      "suggested_synta_crate": "synta-certificate",
-      "notes": "Recent RFC (\u22658000)"
-    },
-    {
-      "module": "CERT-IMAGE-MODULE",
-      "rfc": 9399,
-      "rfc_file": "origin/rfc9399.txt",
-      "schema_file": null,
-      "area": "security",
-      "rfc_status": "INTERNET STANDARD",
-      "priority": 90,
-      "status": "missing",
-      "decision": {
-        "status": "approved",
-        "reason": "Approved for implementation in synta-certificate. RFC 9399 Internet Standard; certificate logotype/image extension with no import dependencies.",
-        "rfc": 9399,
-        "decided": "2026-04-06"
-      },
-      "imports": {
-        "covered": [],
         "missing": []
       },
       "suggested_synta_crate": "synta-certificate",
@@ -538,9 +1008,9 @@
       "notes": "Recent RFC (\u22658000)"
     },
     {
-      "module": "OCSP-2024-88",
-      "rfc": 9654,
-      "rfc_file": "origin/rfc9654.txt",
+      "module": "SHA3-OIDs-2023",
+      "rfc": 9688,
+      "rfc_file": "origin/rfc9688.txt",
       "schema_file": null,
       "area": "security",
       "rfc_status": "INTERNET STANDARD",
@@ -549,8 +1019,9 @@
       "decision": null,
       "imports": {
         "covered": [
-          "PKIX1Implicit88",
-          "PKIX1Explicit88"
+          "AlgorithmInformation-2009",
+          "PKIXAlgs-2009",
+          "PKIX1-PSS-OAEP-Algorithms-2009"
         ],
         "missing": []
       },
@@ -569,6 +1040,70 @@
       "decision": null,
       "imports": {
         "covered": [],
+        "missing": []
+      },
+      "suggested_synta_crate": "synta-certificate",
+      "notes": "Recent RFC (\u22658000)"
+    },
+    {
+      "module": "PrivateKeyPossessionStatement-2025",
+      "rfc": 9883,
+      "rfc_file": "origin/rfc9883.txt",
+      "schema_file": null,
+      "area": "security",
+      "rfc_status": "INTERNET STANDARD",
+      "priority": 90,
+      "status": "missing",
+      "decision": null,
+      "imports": {
+        "covered": [
+          "PKIX-CommonTypes-2009",
+          "PKIX1Explicit-2009",
+          "CryptographicMessageSyntax-2010"
+        ],
+        "missing": []
+      },
+      "suggested_synta_crate": "synta-certificate",
+      "notes": "Recent RFC (\u22658000)"
+    },
+    {
+      "module": "CRITemplateModule",
+      "rfc": 9908,
+      "rfc_file": "origin/rfc9908.txt",
+      "schema_file": null,
+      "area": "security",
+      "rfc_status": "INTERNET STANDARD",
+      "priority": 90,
+      "status": "missing",
+      "decision": null,
+      "imports": {
+        "covered": [
+          "PKIX1Explicit-2009",
+          "PKIX-CommonTypes-2009",
+          "AlgorithmInformation-2009",
+          "PKIX1Implicit-2009",
+          "PKCS-10"
+        ],
+        "missing": []
+      },
+      "suggested_synta_crate": "synta-certificate",
+      "notes": "Recent RFC (\u22658000)"
+    },
+    {
+      "module": "X509-SLH-DSA-Module-2025",
+      "rfc": 9909,
+      "rfc_file": "origin/rfc9909.txt",
+      "schema_file": null,
+      "area": "security",
+      "rfc_status": "INTERNET STANDARD",
+      "priority": 90,
+      "status": "missing",
+      "decision": null,
+      "imports": {
+        "covered": [
+          "AlgorithmInformation-2009",
+          "SLH-DSA-Module-2024"
+        ],
         "missing": []
       },
       "suggested_synta_crate": "synta-certificate",
@@ -738,28 +1273,6 @@
         "missing": []
       },
       "suggested_synta_crate": "synta-certificate",
-      "notes": ""
-    },
-    {
-      "module": "GSS-API",
-      "rfc": 4121,
-      "rfc_file": "origin/rfc4121.txt",
-      "schema_file": null,
-      "area": "security",
-      "rfc_status": "INTERNET STANDARD",
-      "priority": 80,
-      "status": "missing",
-      "decision": {
-        "status": "approved",
-        "reason": "Approved for implementation in synta-certificate. RFC 4121 Internet Standard; all imports satisfied.",
-        "rfc": 4121,
-        "decided": "2026-04-07"
-      },
-      "imports": {
-        "covered": [],
-        "missing": []
-      },
-      "suggested_synta_crate": "synta-krb5",
       "notes": ""
     },
     {
@@ -1010,7 +1523,7 @@
       "notes": ""
     },
     {
-      "module": "CryptographicMessageSyntax-2009",
+      "module": "CMSAesRsaesOaep-2009",
       "rfc": 5911,
       "rfc_file": "origin/rfc5911.txt",
       "schema_file": null,
@@ -1020,14 +1533,98 @@
       "status": "missing",
       "decision": null,
       "imports": {
-        "covered": [],
+        "covered": [
+          "AlgorithmInformation-2009"
+        ],
         "missing": []
       },
       "suggested_synta_crate": "synta-certificate",
       "notes": ""
     },
     {
-      "module": "PKIX-CommonTypes-2009",
+      "module": "CMSFirmwareWrapper-2009",
+      "rfc": 5911,
+      "rfc_file": "origin/rfc5911.txt",
+      "schema_file": null,
+      "area": "security",
+      "rfc_status": "INTERNET STANDARD",
+      "priority": 80,
+      "status": "missing",
+      "decision": null,
+      "imports": {
+        "covered": [
+          "PKIX1Implicit-2009",
+          "CryptographicMessageSyntax-2009"
+        ],
+        "missing": []
+      },
+      "suggested_synta_crate": "synta-certificate",
+      "notes": ""
+    },
+    {
+      "module": "ExtendedSecurityServices-2009",
+      "rfc": 5911,
+      "rfc_file": "origin/rfc5911.txt",
+      "schema_file": null,
+      "area": "security",
+      "rfc_status": "INTERNET STANDARD",
+      "priority": 80,
+      "status": "missing",
+      "decision": null,
+      "imports": {
+        "covered": [
+          "PKIX-CommonTypes-2009",
+          "AlgorithmInformation-2009",
+          "CryptographicMessageSyntax-2009",
+          "PKIX1Explicit-2009",
+          "PKIX1Implicit-2009",
+          "PKIX1-PSS-OAEP-Algorithms-2009"
+        ],
+        "missing": []
+      },
+      "suggested_synta_crate": "synta-certificate",
+      "notes": ""
+    },
+    {
+      "module": "CMS-AuthEnvelopedData-2009",
+      "rfc": 5911,
+      "rfc_file": "origin/rfc5911.txt",
+      "schema_file": null,
+      "area": "security",
+      "rfc_status": "INTERNET STANDARD",
+      "priority": 80,
+      "status": "missing",
+      "decision": null,
+      "imports": {
+        "covered": [
+          "CryptographicMessageSyntax-2009"
+        ],
+        "missing": []
+      },
+      "suggested_synta_crate": "synta-certificate",
+      "notes": ""
+    },
+    {
+      "module": "CMS-AES-CCM-and-AES-GCM-2009",
+      "rfc": 5911,
+      "rfc_file": "origin/rfc5911.txt",
+      "schema_file": null,
+      "area": "security",
+      "rfc_status": "INTERNET STANDARD",
+      "priority": 80,
+      "status": "missing",
+      "decision": null,
+      "imports": {
+        "covered": [
+          "AlgorithmInformation-2009"
+        ],
+        "missing": []
+      },
+      "suggested_synta_crate": "synta-certificate",
+      "notes": ""
+    },
+    {
+      "module": "OCSP-2009",
       "rfc": 5912,
       "rfc_file": "origin/rfc5912.txt",
       "schema_file": null,
@@ -1037,7 +1634,36 @@
       "status": "missing",
       "decision": null,
       "imports": {
-        "covered": [],
+        "covered": [
+          "PKIX-CommonTypes-2009",
+          "AlgorithmInformation-2009",
+          "PKIX1Implicit-2009",
+          "PKIX1Explicit-2009",
+          "PKIXAlgs-2009"
+        ],
+        "missing": []
+      },
+      "suggested_synta_crate": "synta-certificate",
+      "notes": ""
+    },
+    {
+      "module": "PKIXAttributeCertificate-2009",
+      "rfc": 5912,
+      "rfc_file": "origin/rfc5912.txt",
+      "schema_file": null,
+      "area": "security",
+      "rfc_status": "INTERNET STANDARD",
+      "priority": 80,
+      "status": "missing",
+      "decision": null,
+      "imports": {
+        "covered": [
+          "PKIX-CommonTypes-2009",
+          "AlgorithmInformation-2009",
+          "PKIX1Explicit-2009",
+          "PKIX1Implicit-2009",
+          "CryptographicMessageSyntax-2009"
+        ],
         "missing": []
       },
       "suggested_synta_crate": "synta-certificate",
@@ -1061,6 +1687,25 @@
       "notes": ""
     },
     {
+      "module": "ECPrivateKey",
+      "rfc": 5915,
+      "rfc_file": "origin/rfc5915.txt",
+      "schema_file": null,
+      "area": "security",
+      "rfc_status": "INTERNET STANDARD",
+      "priority": 80,
+      "status": "missing",
+      "decision": null,
+      "imports": {
+        "covered": [
+          "PKIXAlgs-2009"
+        ],
+        "missing": []
+      },
+      "suggested_synta_crate": "synta-certificate",
+      "notes": ""
+    },
+    {
       "module": "CMS-Other-RIs-2009-88",
       "rfc": 5940,
       "rfc_file": "origin/rfc5940.txt",
@@ -1073,6 +1718,27 @@
       "imports": {
         "covered": [
           "CryptographicMessageSyntax2004"
+        ],
+        "missing": []
+      },
+      "suggested_synta_crate": "synta-certificate",
+      "notes": ""
+    },
+    {
+      "module": "AsymmetricKeyPackageModuleV1",
+      "rfc": 5958,
+      "rfc_file": "origin/rfc5958.txt",
+      "schema_file": null,
+      "area": "security",
+      "rfc_status": "INTERNET STANDARD",
+      "priority": 80,
+      "status": "missing",
+      "decision": null,
+      "imports": {
+        "covered": [
+          "CryptographicMessageSyntax-2009",
+          "PKIX-CommonTypes-2009",
+          "AlgorithmInformation-2009"
         ],
         "missing": []
       },
@@ -1133,6 +1799,124 @@
       "notes": ""
     },
     {
+      "module": "CMSAlgorithmProtectionAttribute",
+      "rfc": 6211,
+      "rfc_file": "origin/rfc6211.txt",
+      "schema_file": null,
+      "area": "security",
+      "rfc_status": "INTERNET STANDARD",
+      "priority": 80,
+      "status": "missing",
+      "decision": null,
+      "imports": {
+        "covered": [
+          "CryptographicMessageSyntax-2009",
+          "PKIX-CommonTypes-2009"
+        ],
+        "missing": []
+      },
+      "suggested_synta_crate": "synta-certificate",
+      "notes": ""
+    },
+    {
+      "module": "CompressedDataContent-2010",
+      "rfc": 6268,
+      "rfc_file": "origin/rfc6268.txt",
+      "schema_file": null,
+      "area": "security",
+      "rfc_status": "INTERNET STANDARD",
+      "priority": 80,
+      "status": "missing",
+      "decision": null,
+      "imports": {
+        "covered": [
+          "CryptographicMessageSyntax-2010",
+          "AlgorithmInformation-2009"
+        ],
+        "missing": []
+      },
+      "suggested_synta_crate": "synta-certificate",
+      "notes": ""
+    },
+    {
+      "module": "IPAddrAndASCertExtn-2010",
+      "rfc": 6268,
+      "rfc_file": "origin/rfc6268.txt",
+      "schema_file": null,
+      "area": "security",
+      "rfc_status": "INTERNET STANDARD",
+      "priority": 80,
+      "status": "missing",
+      "decision": null,
+      "imports": {
+        "covered": [
+          "PKIX1Explicit-2009",
+          "PKIX-CommonTypes-2009"
+        ],
+        "missing": []
+      },
+      "suggested_synta_crate": "synta-certificate",
+      "notes": ""
+    },
+    {
+      "module": "BinarySigningTimeModule-2010",
+      "rfc": 6268,
+      "rfc_file": "origin/rfc6268.txt",
+      "schema_file": null,
+      "area": "security",
+      "rfc_status": "INTERNET STANDARD",
+      "priority": 80,
+      "status": "missing",
+      "decision": null,
+      "imports": {
+        "covered": [
+          "PKIX-CommonTypes-2009"
+        ],
+        "missing": []
+      },
+      "suggested_synta_crate": "synta-certificate",
+      "notes": ""
+    },
+    {
+      "module": "ContentCollectionModule-2010",
+      "rfc": 6268,
+      "rfc_file": "origin/rfc6268.txt",
+      "schema_file": null,
+      "area": "security",
+      "rfc_status": "INTERNET STANDARD",
+      "priority": 80,
+      "status": "missing",
+      "decision": null,
+      "imports": {
+        "covered": [
+          "CryptographicMessageSyntax-2010",
+          "PKIX-CommonTypes-2009"
+        ],
+        "missing": []
+      },
+      "suggested_synta_crate": "synta-certificate",
+      "notes": ""
+    },
+    {
+      "module": "HMAC-2010",
+      "rfc": 6268,
+      "rfc_file": "origin/rfc6268.txt",
+      "schema_file": null,
+      "area": "security",
+      "rfc_status": "INTERNET STANDARD",
+      "priority": 80,
+      "status": "missing",
+      "decision": null,
+      "imports": {
+        "covered": [
+          "AlgorithmInformation-2009"
+        ],
+        "missing": []
+      },
+      "suggested_synta_crate": "synta-certificate",
+      "notes": ""
+    },
+    {
       "module": "EnrollmentMessageSyntax-2011-v88",
       "rfc": 6402,
       "rfc_file": "origin/rfc6402.txt",
@@ -1172,28 +1956,65 @@
       "notes": ""
     },
     {
-      "module": "OTPKerberos",
-      "rfc": 6560,
-      "rfc_file": "origin/rfc6560.txt",
+      "module": "PUBLIC-KEY-SMIME-CAPABILITIES",
+      "rfc": 6664,
+      "rfc_file": "origin/rfc6664.txt",
       "schema_file": null,
       "area": "security",
       "rfc_status": "INTERNET STANDARD",
       "priority": 80,
       "status": "missing",
-      "decision": {
-        "status": "approved",
-        "reason": "Approved for implementation in synta-krb5. RFC 6560 Internet Standard; all imports satisfied.",
-        "rfc": 6560,
-        "decided": "2026-04-07"
-      },
+      "decision": null,
       "imports": {
         "covered": [
-          "KerberosV5Spec2",
-          "PKIX1Explicit88"
+          "AlgorithmInformation-2009",
+          "PKIXAlgs-2009",
+          "PKIX1-PSS-OAEP-Algorithms-2009"
         ],
         "missing": []
       },
-      "suggested_synta_crate": "synta-krb5",
+      "suggested_synta_crate": "synta-certificate",
+      "notes": ""
+    },
+    {
+      "module": "DH-Sign",
+      "rfc": 6955,
+      "rfc_file": "origin/rfc6955.txt",
+      "schema_file": null,
+      "area": "security",
+      "rfc_status": "INTERNET STANDARD",
+      "priority": 80,
+      "status": "missing",
+      "decision": null,
+      "imports": {
+        "covered": [
+          "AlgorithmInformation-2009",
+          "CryptographicMessageSyntax-2010",
+          "PKIXAlgs-2009",
+          "PKIX1Explicit-2009"
+        ],
+        "missing": []
+      },
+      "suggested_synta_crate": "synta-certificate",
+      "notes": ""
+    },
+    {
+      "module": "mod-SMimeSecureHeadersV1",
+      "rfc": 7508,
+      "rfc_file": "origin/rfc7508.txt",
+      "schema_file": null,
+      "area": "applications",
+      "rfc_status": "INTERNET STANDARD",
+      "priority": 80,
+      "status": "missing",
+      "decision": null,
+      "imports": {
+        "covered": [
+          "SecureMimeMessageV3dot1"
+        ],
+        "missing": []
+      },
+      "suggested_synta_crate": "synta-certificate",
       "notes": ""
     },
     {
@@ -1214,6 +2035,25 @@
       "notes": ""
     },
     {
+      "module": "CMS-AEADChaCha20Poly1305",
+      "rfc": 8103,
+      "rfc_file": "origin/rfc8103.txt",
+      "schema_file": null,
+      "area": "applications",
+      "rfc_status": "INTERNET STANDARD",
+      "priority": 80,
+      "status": "missing",
+      "decision": null,
+      "imports": {
+        "covered": [
+          "AlgorithmInformation-2009"
+        ],
+        "missing": []
+      },
+      "suggested_synta_crate": "synta-certificate",
+      "notes": "Recent RFC (\u22658000)"
+    },
+    {
       "module": "Wilson",
       "rfc": 8494,
       "rfc_file": "origin/rfc8494.txt",
@@ -1228,6 +2068,26 @@
         "missing": []
       },
       "suggested_synta_crate": "synta-new",
+      "notes": "Recent RFC (\u22658000)"
+    },
+    {
+      "module": "PKIXEST-2019",
+      "rfc": 8951,
+      "rfc_file": "origin/rfc8951.txt",
+      "schema_file": null,
+      "area": "applications",
+      "rfc_status": "INTERNET STANDARD",
+      "priority": 80,
+      "status": "missing",
+      "decision": null,
+      "imports": {
+        "covered": [
+          "CryptographicMessageSyntax-2010",
+          "PKIX-CommonTypes-2009"
+        ],
+        "missing": []
+      },
+      "suggested_synta_crate": "synta-certificate",
       "notes": "Recent RFC (\u22658000)"
     },
     {
@@ -1267,6 +2127,65 @@
       "notes": "Recent RFC (\u22658000)"
     },
     {
+      "module": "LAMPS-EaiAddresses-2016",
+      "rfc": 9598,
+      "rfc_file": "origin/rfc9598.txt",
+      "schema_file": null,
+      "area": "applications",
+      "rfc_status": "INTERNET STANDARD",
+      "priority": 80,
+      "status": "missing",
+      "decision": null,
+      "imports": {
+        "covered": [
+          "PKIX1Implicit-2009",
+          "PKIX1Explicit-2009"
+        ],
+        "missing": []
+      },
+      "suggested_synta_crate": "synta-certificate",
+      "notes": "Recent RFC (\u22658000)"
+    },
+    {
+      "module": "RPKISignedTrustAnchorList-2021",
+      "rfc": 9691,
+      "rfc_file": "origin/rfc9691.txt",
+      "schema_file": null,
+      "area": "applications",
+      "rfc_status": "INTERNET STANDARD",
+      "priority": 80,
+      "status": "missing",
+      "decision": null,
+      "imports": {
+        "covered": [
+          "CryptographicMessageSyntax-2009",
+          "PKIX1Explicit-2009"
+        ],
+        "missing": []
+      },
+      "suggested_synta_crate": "synta-certificate",
+      "notes": "Recent RFC (\u22658000)"
+    },
+    {
+      "module": "MTS-HashSig-2013",
+      "rfc": 9708,
+      "rfc_file": "origin/rfc9708.txt",
+      "schema_file": null,
+      "area": "applications",
+      "rfc_status": "INTERNET STANDARD",
+      "priority": 80,
+      "status": "missing",
+      "decision": null,
+      "imports": {
+        "covered": [
+          "AlgorithmInformation-2009"
+        ],
+        "missing": []
+      },
+      "suggested_synta_crate": "synta-certificate",
+      "notes": "Recent RFC (\u22658000)"
+    },
+    {
       "module": "id-mod-im-eku",
       "rfc": 9734,
       "rfc_file": "origin/rfc9734.txt",
@@ -1284,66 +2203,9 @@
       "notes": "Recent RFC (\u22658000)"
     },
     {
-      "module": "ACE-08",
-      "rfc": 7773,
-      "rfc_file": "origin/rfc7773.txt",
-      "schema_file": null,
-      "area": "security",
-      "rfc_status": "INTERNET STANDARD",
-      "priority": 75,
-      "status": "missing",
-      "decision": null,
-      "imports": {
-        "covered": [],
-        "missing": [
-          "PKIX-CommonTypes-2009"
-        ]
-      },
-      "suggested_synta_crate": "synta-certificate",
-      "notes": "Blocked by 1 missing import(s): PKIX-CommonTypes-2009"
-    },
-    {
-      "module": "PrivateKeyValidationAttrV1",
-      "rfc": 8479,
-      "rfc_file": "origin/rfc8479.txt",
-      "schema_file": null,
-      "area": "security",
-      "rfc_status": "INTERNET STANDARD",
-      "priority": 75,
-      "status": "missing",
-      "decision": null,
-      "imports": {
-        "covered": [],
-        "missing": [
-          "PKIX-CommonTypes-2009"
-        ]
-      },
-      "suggested_synta_crate": "synta-certificate",
-      "notes": "Blocked by 1 missing import(s): PKIX-CommonTypes-2009; Recent RFC (\u22658000)"
-    },
-    {
-      "module": "HKDF-OID-2019",
-      "rfc": 8619,
-      "rfc_file": "origin/rfc8619.txt",
-      "schema_file": null,
-      "area": "security",
-      "rfc_status": "INTERNET STANDARD",
-      "priority": 75,
-      "status": "missing",
-      "decision": null,
-      "imports": {
-        "covered": [],
-        "missing": [
-          "AlgorithmInformation-2009"
-        ]
-      },
-      "suggested_synta_crate": "synta-certificate",
-      "notes": "Blocked by 1 missing import(s): AlgorithmInformation-2009; Recent RFC (\u22658000)"
-    },
-    {
-      "module": "CMSORIforPSK-2019",
-      "rfc": 8696,
-      "rfc_file": "origin/rfc8696.txt",
+      "module": "Safecurves-pkix-18",
+      "rfc": 8410,
+      "rfc_file": "origin/rfc8410.txt",
       "schema_file": null,
       "area": "security",
       "rfc_status": "INTERNET STANDARD",
@@ -1352,19 +2214,20 @@
       "decision": null,
       "imports": {
         "covered": [
-          "CryptographicMessageSyntax-2010"
+          "AlgorithmInformation-2009",
+          "PKIX1-PSS-OAEP-Algorithms-2009"
         ],
         "missing": [
-          "AlgorithmInformation-2009"
+          "CMSAesRsaesOaep-2009"
         ]
       },
       "suggested_synta_crate": "synta-certificate",
-      "notes": "Blocked by 1 missing import(s): AlgorithmInformation-2009; Recent RFC (\u22658000)"
+      "notes": "Blocked by 1 missing import(s): CMSAesRsaesOaep-2009; Recent RFC (\u22658000)"
     },
     {
-      "module": "CryptographicMessageSyntaxGMACAlgorithms",
-      "rfc": 9044,
-      "rfc_file": "origin/rfc9044.txt",
+      "module": "CMSAlgsForSHAKE-2019",
+      "rfc": 8702,
+      "rfc_file": "origin/rfc8702.txt",
       "schema_file": null,
       "area": "security",
       "rfc_status": "INTERNET STANDARD",
@@ -1372,51 +2235,16 @@
       "status": "missing",
       "decision": null,
       "imports": {
-        "covered": [],
+        "covered": [
+          "AlgorithmInformation-2009",
+          "PKIXAlgs-2009"
+        ],
         "missing": [
-          "AlgorithmInformation-2009"
+          "PKIXAlgsForSHAKE-2019"
         ]
       },
       "suggested_synta_crate": "synta-certificate",
-      "notes": "Blocked by 1 missing import(s): AlgorithmInformation-2009; Recent RFC (\u22658000)"
-    },
-    {
-      "module": "NFTypeCertExtn",
-      "rfc": 9310,
-      "rfc_file": "origin/rfc9310.txt",
-      "schema_file": null,
-      "area": "security",
-      "rfc_status": "INTERNET STANDARD",
-      "priority": 75,
-      "status": "missing",
-      "decision": null,
-      "imports": {
-        "covered": [],
-        "missing": [
-          "PKIX-CommonTypes-2009"
-        ]
-      },
-      "suggested_synta_crate": "synta-certificate",
-      "notes": "Blocked by 1 missing import(s): PKIX-CommonTypes-2009; Recent RFC (\u22658000)"
-    },
-    {
-      "module": "DelegatedCredentialExtn",
-      "rfc": 9345,
-      "rfc_file": "origin/rfc9345.txt",
-      "schema_file": null,
-      "area": "security",
-      "rfc_status": "INTERNET STANDARD",
-      "priority": 75,
-      "status": "missing",
-      "decision": null,
-      "imports": {
-        "covered": [],
-        "missing": [
-          "PKIX-CommonTypes-2009"
-        ]
-      },
-      "suggested_synta_crate": "synta-certificate",
-      "notes": "Blocked by 1 missing import(s): PKIX-CommonTypes-2009; Recent RFC (\u22658000)"
+      "notes": "Blocked by 1 missing import(s): PKIXAlgsForSHAKE-2019; Recent RFC (\u22658000)"
     },
     {
       "module": "PKCS-12RU",
@@ -1438,85 +2266,9 @@
       "notes": "Blocked by 1 missing import(s): GostR3410-2012-PKISyntax; Recent RFC (\u22658000)"
     },
     {
-      "module": "NoRevAvailExtn",
-      "rfc": 9608,
-      "rfc_file": "origin/rfc9608.txt",
-      "schema_file": null,
-      "area": "security",
-      "rfc_status": "INTERNET STANDARD",
-      "priority": 75,
-      "status": "missing",
-      "decision": null,
-      "imports": {
-        "covered": [],
-        "missing": [
-          "PKIX-CommonTypes-2009"
-        ]
-      },
-      "suggested_synta_crate": "synta-certificate",
-      "notes": "Blocked by 1 missing import(s): PKIX-CommonTypes-2009; Recent RFC (\u22658000)"
-    },
-    {
-      "module": "CMS-CEK-HKDF-SHA256-Module-2023",
-      "rfc": 9709,
-      "rfc_file": "origin/rfc9709.txt",
-      "schema_file": null,
-      "area": "security",
-      "rfc_status": "INTERNET STANDARD",
-      "priority": 75,
-      "status": "missing",
-      "decision": null,
-      "imports": {
-        "covered": [],
-        "missing": [
-          "AlgorithmInformation-2009"
-        ]
-      },
-      "suggested_synta_crate": "synta-certificate",
-      "notes": "Blocked by 1 missing import(s): AlgorithmInformation-2009; Recent RFC (\u22658000)"
-    },
-    {
-      "module": "PKCS12-PBMAC1-2023",
-      "rfc": 9879,
-      "rfc_file": "origin/rfc9879.txt",
-      "schema_file": null,
-      "area": "security",
-      "rfc_status": "INTERNET STANDARD",
-      "priority": 75,
-      "status": "missing",
-      "decision": null,
-      "imports": {
-        "covered": [],
-        "missing": [
-          "PKCS5v2-1"
-        ]
-      },
-      "suggested_synta_crate": "synta-certificate",
-      "notes": "Blocked by 1 missing import(s): PKCS5v2-1; Recent RFC (\u22658000)"
-    },
-    {
-      "module": "X509-ML-DSA-2025",
-      "rfc": 9881,
-      "rfc_file": "origin/rfc9881.txt",
-      "schema_file": null,
-      "area": "security",
-      "rfc_status": "INTERNET STANDARD",
-      "priority": 75,
-      "status": "missing",
-      "decision": null,
-      "imports": {
-        "covered": [],
-        "missing": [
-          "AlgorithmInformation-2009"
-        ]
-      },
-      "suggested_synta_crate": "synta-certificate",
-      "notes": "Blocked by 1 missing import(s): AlgorithmInformation-2009; Recent RFC (\u22658000)"
-    },
-    {
-      "module": "X509-ML-KEM-2025",
-      "rfc": 9935,
-      "rfc_file": "origin/rfc9935.txt",
+      "module": "RelatedCertificate",
+      "rfc": 9763,
+      "rfc_file": "origin/rfc9763.txt",
       "schema_file": null,
       "area": "security",
       "rfc_status": "INTERNET STANDARD",
@@ -1525,14 +2277,78 @@
       "decision": null,
       "imports": {
         "covered": [
-          "KEMAlgorithmInformation-2023"
+          "PKIX-CommonTypes-2009",
+          "CryptographicMessageSyntax-2010"
         ],
         "missing": [
-          "AlgorithmInformation-2009"
+          "BinarySigningTimeModule"
         ]
       },
       "suggested_synta_crate": "synta-certificate",
-      "notes": "Blocked by 1 missing import(s): AlgorithmInformation-2009; Recent RFC (\u22658000)"
+      "notes": "Blocked by 1 missing import(s): BinarySigningTimeModule; Recent RFC (\u22658000)"
+    },
+    {
+      "module": "X509-SHBS-2024",
+      "rfc": 9802,
+      "rfc_file": "origin/rfc9802.txt",
+      "schema_file": null,
+      "area": "security",
+      "rfc_status": "INTERNET STANDARD",
+      "priority": 75,
+      "status": "missing",
+      "decision": null,
+      "imports": {
+        "covered": [
+          "AlgorithmInformation-2009"
+        ],
+        "missing": [
+          "MTS-HashSig-2013"
+        ]
+      },
+      "suggested_synta_crate": "synta-certificate",
+      "notes": "Blocked by 1 missing import(s): MTS-HashSig-2013; Recent RFC (\u22658000)"
+    },
+    {
+      "module": "ML-DSA-Module-2024",
+      "rfc": 9882,
+      "rfc_file": "origin/rfc9882.txt",
+      "schema_file": null,
+      "area": "security",
+      "rfc_status": "INTERNET STANDARD",
+      "priority": 75,
+      "status": "missing",
+      "decision": null,
+      "imports": {
+        "covered": [
+          "AlgorithmInformation-2009"
+        ],
+        "missing": [
+          "X509-ML-DSA-2024"
+        ]
+      },
+      "suggested_synta_crate": "synta-certificate",
+      "notes": "Blocked by 1 missing import(s): X509-ML-DSA-2024; Recent RFC (\u22658000)"
+    },
+    {
+      "module": "PrivateKeyInfoContentTypes",
+      "rfc": 9939,
+      "rfc_file": "origin/rfc9939.txt",
+      "schema_file": null,
+      "area": "security",
+      "rfc_status": "INTERNET STANDARD",
+      "priority": 75,
+      "status": "missing",
+      "decision": null,
+      "imports": {
+        "covered": [
+          "CryptographicMessageSyntax-2009"
+        ],
+        "missing": [
+          "AsymmetricKeyPackageModuleV1"
+        ]
+      },
+      "suggested_synta_crate": "synta-certificate",
+      "notes": "Blocked by 1 missing import(s): AsymmetricKeyPackageModuleV1; Recent RFC (\u22658000)"
     },
     {
       "module": "Dass",
@@ -1549,28 +2365,6 @@
         "missing": []
       },
       "suggested_synta_crate": "synta-certificate",
-      "notes": ""
-    },
-    {
-      "module": "GSSAPI",
-      "rfc": 1507,
-      "rfc_file": "origin/rfc1507.txt",
-      "schema_file": null,
-      "area": "security",
-      "rfc_status": "EXPERIMENTAL",
-      "priority": 70,
-      "status": "missing",
-      "decision": {
-        "status": "approved",
-        "reason": "Approved for implementation in synta-certificate. RFC 1507 Experimental; all imports satisfied.",
-        "rfc": 1507,
-        "decided": "2026-04-07"
-      },
-      "imports": {
-        "covered": [],
-        "missing": []
-      },
-      "suggested_synta_crate": "synta-krb5",
       "notes": ""
     },
     {
@@ -1865,27 +2659,6 @@
       "notes": ""
     },
     {
-      "module": "ExtendedSecurityServices-2006",
-      "rfc": 5035,
-      "rfc_file": "origin/rfc5035.txt",
-      "schema_file": null,
-      "area": "applications",
-      "rfc_status": "INTERNET STANDARD",
-      "priority": 70,
-      "status": "missing",
-      "decision": null,
-      "imports": {
-        "covered": [
-          "CryptographicMessageSyntax2004",
-          "PKIX1Explicit88",
-          "PKIX1Implicit88"
-        ],
-        "missing": []
-      },
-      "suggested_synta_crate": "synta-certificate",
-      "notes": ""
-    },
-    {
       "module": "CMS-AES-CCM-and-AES-GCM",
       "rfc": 5084,
       "rfc_file": "origin/rfc5084.txt",
@@ -1971,6 +2744,25 @@
       "notes": ""
     },
     {
+      "module": "AESKeyWrapWithPad-02",
+      "rfc": 5649,
+      "rfc_file": "origin/rfc5649.txt",
+      "schema_file": null,
+      "area": "applications",
+      "rfc_status": "INTERNET STANDARD",
+      "priority": 70,
+      "status": "missing",
+      "decision": null,
+      "imports": {
+        "covered": [
+          "AlgorithmInformation-2009"
+        ],
+        "missing": []
+      },
+      "suggested_synta_crate": "synta-certificate",
+      "notes": ""
+    },
+    {
       "module": "MultipleSignatures-2008",
       "rfc": 5752,
       "rfc_file": "origin/rfc5752.txt",
@@ -1985,6 +2777,26 @@
         "missing": []
       },
       "suggested_synta_crate": "synta-new",
+      "notes": ""
+    },
+    {
+      "module": "MD5-HASH-EXPERIMENT",
+      "rfc": 6210,
+      "rfc_file": "origin/rfc6210.txt",
+      "schema_file": null,
+      "area": "applications",
+      "rfc_status": "INTERNET STANDARD",
+      "priority": 70,
+      "status": "missing",
+      "decision": null,
+      "imports": {
+        "covered": [
+          "CryptographicMessageSyntax-2009",
+          "PKIX-CommonTypes-2009"
+        ],
+        "missing": []
+      },
+      "suggested_synta_crate": "synta-certificate",
       "notes": ""
     },
     {
@@ -2030,6 +2842,32 @@
       "notes": "Blocked by 1 missing import(s): InformationFramework"
     },
     {
+      "module": "ETS-ElectronicSignatureFormats-ExplicitSyntax88",
+      "rfc": 5126,
+      "rfc_file": "origin/rfc5126.txt",
+      "schema_file": null,
+      "area": "security",
+      "rfc_status": "INTERNET STANDARD",
+      "priority": 65,
+      "status": "missing",
+      "decision": null,
+      "imports": {
+        "covered": [
+          "CryptographicMessageSyntax2004",
+          "PKIX1Explicit88",
+          "PKIX1Implicit88",
+          "PKIXAttributeCertificate",
+          "OCSP",
+          "PKIXTSP"
+        ],
+        "missing": [
+          "ExtendedSecurityServices-2006"
+        ]
+      },
+      "suggested_synta_crate": "synta-certificate",
+      "notes": "Blocked by 1 missing import(s): ExtendedSecurityServices-2006"
+    },
+    {
       "module": "SMIMESymmetricKeyDistribution",
       "rfc": 5275,
       "rfc_file": "origin/rfc5275.txt",
@@ -2073,7 +2911,7 @@
       "notes": "Blocked by 1 missing import(s): PKIX1-PSS-OAEP-Algorithms"
     },
     {
-      "module": "CMSAesRsaesOaep-2009",
+      "module": "CryptographicMessageSyntaxAlgorithms-2009",
       "rfc": 5911,
       "rfc_file": "origin/rfc5911.txt",
       "schema_file": null,
@@ -2083,70 +2921,183 @@
       "status": "missing",
       "decision": null,
       "imports": {
-        "covered": [],
-        "missing": [
-          "AlgorithmInformation-2009"
-        ]
-      },
-      "suggested_synta_crate": "synta-certificate",
-      "notes": "Blocked by 1 missing import(s): AlgorithmInformation-2009"
-    },
-    {
-      "module": "CMS-AuthEnvelopedData-2009",
-      "rfc": 5911,
-      "rfc_file": "origin/rfc5911.txt",
-      "schema_file": null,
-      "area": "security",
-      "rfc_status": "INTERNET STANDARD",
-      "priority": 65,
-      "status": "missing",
-      "decision": null,
-      "imports": {
-        "covered": [],
-        "missing": [
-          "CryptographicMessageSyntax-2009"
-        ]
-      },
-      "suggested_synta_crate": "synta-certificate",
-      "notes": "Blocked by 1 missing import(s): CryptographicMessageSyntax-2009"
-    },
-    {
-      "module": "CMS-AES-CCM-and-AES-GCM-2009",
-      "rfc": 5911,
-      "rfc_file": "origin/rfc5911.txt",
-      "schema_file": null,
-      "area": "security",
-      "rfc_status": "INTERNET STANDARD",
-      "priority": 65,
-      "status": "missing",
-      "decision": null,
-      "imports": {
-        "covered": [],
-        "missing": [
-          "AlgorithmInformation-2009"
-        ]
-      },
-      "suggested_synta_crate": "synta-certificate",
-      "notes": "Blocked by 1 missing import(s): AlgorithmInformation-2009"
-    },
-    {
-      "module": "ECPrivateKey",
-      "rfc": 5915,
-      "rfc_file": "origin/rfc5915.txt",
-      "schema_file": null,
-      "area": "security",
-      "rfc_status": "INTERNET STANDARD",
-      "priority": 65,
-      "status": "missing",
-      "decision": null,
-      "imports": {
-        "covered": [],
-        "missing": [
+        "covered": [
+          "AlgorithmInformation-2009",
           "PKIXAlgs-2009"
+        ],
+        "missing": [
+          "SecureMimeMessageV3dot1-2009"
         ]
       },
       "suggested_synta_crate": "synta-certificate",
-      "notes": "Blocked by 1 missing import(s): PKIXAlgs-2009"
+      "notes": "Blocked by 1 missing import(s): SecureMimeMessageV3dot1-2009"
+    },
+    {
+      "module": "SecureMimeMessageV3dot1-2009",
+      "rfc": 5911,
+      "rfc_file": "origin/rfc5911.txt",
+      "schema_file": null,
+      "area": "security",
+      "rfc_status": "INTERNET STANDARD",
+      "priority": 65,
+      "status": "missing",
+      "decision": null,
+      "imports": {
+        "covered": [
+          "AlgorithmInformation-2009",
+          "PKIX-CommonTypes-2009",
+          "CryptographicMessageSyntax-2009",
+          "PKIXAlgs-2009",
+          "PKIX1-PSS-OAEP-Algorithms-2009"
+        ],
+        "missing": [
+          "CryptographicMessageSyntaxAlgorithms-2009"
+        ]
+      },
+      "suggested_synta_crate": "synta-certificate",
+      "notes": "Blocked by 1 missing import(s): CryptographicMessageSyntaxAlgorithms-2009"
+    },
+    {
+      "module": "ERS",
+      "rfc": 5911,
+      "rfc_file": "origin/rfc5911.txt",
+      "schema_file": null,
+      "area": "security",
+      "rfc_status": "INTERNET STANDARD",
+      "priority": 65,
+      "status": "missing",
+      "decision": null,
+      "imports": {
+        "covered": [
+          "AlgorithmInformation-2009",
+          "CryptographicMessageSyntax2004"
+        ],
+        "missing": [
+          "PKIX-CommonTypes"
+        ]
+      },
+      "suggested_synta_crate": "synta-certificate",
+      "notes": "Blocked by 1 missing import(s): PKIX-CommonTypes"
+    },
+    {
+      "module": "AttributeCertificateVersion1-2009",
+      "rfc": 5912,
+      "rfc_file": "origin/rfc5912.txt",
+      "schema_file": null,
+      "area": "security",
+      "rfc_status": "INTERNET STANDARD",
+      "priority": 65,
+      "status": "missing",
+      "decision": null,
+      "imports": {
+        "covered": [
+          "AlgorithmInformation-2009",
+          "PKIX-CommonTypes-2009",
+          "PKIX1Explicit-2009",
+          "PKIX1Implicit-2009"
+        ],
+        "missing": [
+          "PKIXAttributeCertificate-2009"
+        ]
+      },
+      "suggested_synta_crate": "synta-certificate",
+      "notes": "Blocked by 1 missing import(s): PKIXAttributeCertificate-2009"
+    },
+    {
+      "module": "PKIXCMP-2009",
+      "rfc": 5912,
+      "rfc_file": "origin/rfc5912.txt",
+      "schema_file": null,
+      "area": "security",
+      "rfc_status": "INTERNET STANDARD",
+      "priority": 65,
+      "status": "missing",
+      "decision": null,
+      "imports": {
+        "covered": [
+          "PKIX-CommonTypes-2009",
+          "AlgorithmInformation-2009",
+          "PKIX1Explicit-2009",
+          "PKIX1Implicit-2009",
+          "PKCS-10"
+        ],
+        "missing": [
+          "PKIXCRMF-2009"
+        ]
+      },
+      "suggested_synta_crate": "synta-certificate",
+      "notes": "Blocked by 1 missing import(s): PKIXCRMF-2009"
+    },
+    {
+      "module": "PKIXCRMF-2009",
+      "rfc": 5912,
+      "rfc_file": "origin/rfc5912.txt",
+      "schema_file": null,
+      "area": "security",
+      "rfc_status": "INTERNET STANDARD",
+      "priority": 65,
+      "status": "missing",
+      "decision": null,
+      "imports": {
+        "covered": [
+          "PKIX-CommonTypes-2009",
+          "AlgorithmInformation-2009",
+          "PKIX1Explicit-2009",
+          "PKIX1Implicit-2009",
+          "CryptographicMessageSyntax-2009",
+          "PKIXAlgs-2009"
+        ],
+        "missing": [
+          "CryptographicMessageSyntaxAlgorithms-2009"
+        ]
+      },
+      "suggested_synta_crate": "synta-certificate",
+      "notes": "Blocked by 1 missing import(s): CryptographicMessageSyntaxAlgorithms-2009"
+    },
+    {
+      "module": "ClearanceConstraints",
+      "rfc": 5913,
+      "rfc_file": "origin/rfc5913.txt",
+      "schema_file": null,
+      "area": "security",
+      "rfc_status": "INTERNET STANDARD",
+      "priority": 65,
+      "status": "missing",
+      "decision": null,
+      "imports": {
+        "covered": [
+          "PKIX-CommonTypes-2009"
+        ],
+        "missing": [
+          "PKIXAttributeCertificate-2009"
+        ]
+      },
+      "suggested_synta_crate": "synta-certificate",
+      "notes": "Blocked by 1 missing import(s): PKIXAttributeCertificate-2009"
+    },
+    {
+      "module": "TAMP-Protocol-v2",
+      "rfc": 5934,
+      "rfc_file": "origin/rfc5934.txt",
+      "schema_file": null,
+      "area": "security",
+      "rfc_status": "INTERNET STANDARD",
+      "priority": 65,
+      "status": "missing",
+      "decision": null,
+      "imports": {
+        "covered": [
+          "AlgorithmInformation-2009",
+          "PKIX1Explicit-2009",
+          "PKIX1Implicit-2009",
+          "PKIX-CommonTypes-2009"
+        ],
+        "missing": [
+          "TrustAnchorInfoModule"
+        ]
+      },
+      "suggested_synta_crate": "synta-certificate",
+      "notes": "Blocked by 1 missing import(s): TrustAnchorInfoModule"
     },
     {
       "module": "TAMP-Protocol-v2-88",
@@ -2171,7 +3122,50 @@
       "notes": "Blocked by 1 missing import(s): TrustAnchorInfoModule-88"
     },
     {
-      "module": "CompressedDataContent-2010",
+      "module": "CMS-Other-RIs-2009-02",
+      "rfc": 5940,
+      "rfc_file": "origin/rfc5940.txt",
+      "schema_file": null,
+      "area": "security",
+      "rfc_status": "INTERNET STANDARD",
+      "priority": 65,
+      "status": "missing",
+      "decision": null,
+      "imports": {
+        "covered": [
+          "CryptographicMessageSyntax-2009"
+        ],
+        "missing": [
+          "OCSP-2009"
+        ]
+      },
+      "suggested_synta_crate": "synta-certificate",
+      "notes": "Blocked by 1 missing import(s): OCSP-2009"
+    },
+    {
+      "module": "EncryptedKeyPackageModuleV1",
+      "rfc": 6032,
+      "rfc_file": "origin/rfc6032.txt",
+      "schema_file": null,
+      "area": "security",
+      "rfc_status": "INTERNET STANDARD",
+      "priority": 65,
+      "status": "missing",
+      "decision": null,
+      "imports": {
+        "covered": [
+          "CryptographicMessageSyntax-2009",
+          "PKIX-CommonTypes-2009"
+        ],
+        "missing": [
+          "CMS-AuthEnvelopedData-2009"
+        ]
+      },
+      "suggested_synta_crate": "synta-certificate",
+      "notes": "Blocked by 1 missing import(s): CMS-AuthEnvelopedData-2009"
+    },
+    {
+      "module": "WLANCertExtn-2010",
       "rfc": 6268,
       "rfc_file": "origin/rfc6268.txt",
       "schema_file": null,
@@ -2182,73 +3176,15 @@
       "decision": null,
       "imports": {
         "covered": [
-          "CryptographicMessageSyntax-2010"
+          "PKIX-CommonTypes-2009",
+          "PKIX1Explicit-2009"
         ],
         "missing": [
-          "AlgorithmInformation-2009"
+          "PKIXAttributeCertificate-2009"
         ]
       },
       "suggested_synta_crate": "synta-certificate",
-      "notes": "Blocked by 1 missing import(s): AlgorithmInformation-2009"
-    },
-    {
-      "module": "BinarySigningTimeModule-2010",
-      "rfc": 6268,
-      "rfc_file": "origin/rfc6268.txt",
-      "schema_file": null,
-      "area": "security",
-      "rfc_status": "INTERNET STANDARD",
-      "priority": 65,
-      "status": "missing",
-      "decision": null,
-      "imports": {
-        "covered": [],
-        "missing": [
-          "PKIX-CommonTypes-2009"
-        ]
-      },
-      "suggested_synta_crate": "synta-certificate",
-      "notes": "Blocked by 1 missing import(s): PKIX-CommonTypes-2009"
-    },
-    {
-      "module": "ContentCollectionModule-2010",
-      "rfc": 6268,
-      "rfc_file": "origin/rfc6268.txt",
-      "schema_file": null,
-      "area": "security",
-      "rfc_status": "INTERNET STANDARD",
-      "priority": 65,
-      "status": "missing",
-      "decision": null,
-      "imports": {
-        "covered": [
-          "CryptographicMessageSyntax-2010"
-        ],
-        "missing": [
-          "PKIX-CommonTypes-2009"
-        ]
-      },
-      "suggested_synta_crate": "synta-certificate",
-      "notes": "Blocked by 1 missing import(s): PKIX-CommonTypes-2009"
-    },
-    {
-      "module": "HMAC-2010",
-      "rfc": 6268,
-      "rfc_file": "origin/rfc6268.txt",
-      "schema_file": null,
-      "area": "security",
-      "rfc_status": "INTERNET STANDARD",
-      "priority": 65,
-      "status": "missing",
-      "decision": null,
-      "imports": {
-        "covered": [],
-        "missing": [
-          "AlgorithmInformation-2009"
-        ]
-      },
-      "suggested_synta_crate": "synta-certificate",
-      "notes": "Blocked by 1 missing import(s): AlgorithmInformation-2009"
+      "notes": "Blocked by 1 missing import(s): PKIXAttributeCertificate-2009"
     },
     {
       "module": "CMS-AuthEnvelopedData-2010",
@@ -2272,23 +3208,26 @@
       "notes": "Blocked by 1 missing import(s): CMS-AES-CCM-and-AES-GCM-2009"
     },
     {
-      "module": "mod-SMimeSecureHeadersV1",
-      "rfc": 7508,
-      "rfc_file": "origin/rfc7508.txt",
+      "module": "MultipleSignatures-2010",
+      "rfc": 6268,
+      "rfc_file": "origin/rfc6268.txt",
       "schema_file": null,
-      "area": "applications",
+      "area": "security",
       "rfc_status": "INTERNET STANDARD",
       "priority": 65,
       "status": "missing",
       "decision": null,
       "imports": {
-        "covered": [],
+        "covered": [
+          "PKIX-CommonTypes-2009",
+          "CryptographicMessageSyntax-2010"
+        ],
         "missing": [
-          "SecureMimeMessageV3dot1"
+          "ExtendedSecurityServices-2009"
         ]
       },
-      "suggested_synta_crate": "synta-new",
-      "notes": "Blocked by 1 missing import(s): SecureMimeMessageV3dot1"
+      "suggested_synta_crate": "synta-certificate",
+      "notes": "Blocked by 1 missing import(s): ExtendedSecurityServices-2009"
     },
     {
       "module": "ResourceRecord",
@@ -2310,25 +3249,6 @@
       "notes": "Blocked by 1 missing import(s): SelectedAttributeTypes"
     },
     {
-      "module": "CMS-AEADChaCha20Poly1305",
-      "rfc": 8103,
-      "rfc_file": "origin/rfc8103.txt",
-      "schema_file": null,
-      "area": "applications",
-      "rfc_status": "INTERNET STANDARD",
-      "priority": 65,
-      "status": "missing",
-      "decision": null,
-      "imports": {
-        "covered": [],
-        "missing": [
-          "AlgorithmInformation-2009"
-        ]
-      },
-      "suggested_synta_crate": "synta-new",
-      "notes": "Blocked by 1 missing import(s): AlgorithmInformation-2009; Recent RFC (\u22658000)"
-    },
-    {
       "module": "BGPSECEKU",
       "rfc": 8209,
       "rfc_file": "origin/rfc8209.txt",
@@ -2344,27 +3264,6 @@
       },
       "suggested_synta_crate": "synta-new",
       "notes": "Recent RFC (\u22658000)"
-    },
-    {
-      "module": "PKIXEST-2019",
-      "rfc": 8951,
-      "rfc_file": "origin/rfc8951.txt",
-      "schema_file": null,
-      "area": "applications",
-      "rfc_status": "INTERNET STANDARD",
-      "priority": 65,
-      "status": "missing",
-      "decision": null,
-      "imports": {
-        "covered": [
-          "CryptographicMessageSyntax-2010"
-        ],
-        "missing": [
-          "PKIX-CommonTypes-2009"
-        ]
-      },
-      "suggested_synta_crate": "synta-certificate",
-      "notes": "Blocked by 1 missing import(s): PKIX-CommonTypes-2009; Recent RFC (\u22658000)"
     },
     {
       "module": "RpkiSignedChecklist-2022",
@@ -2386,68 +3285,6 @@
       },
       "suggested_synta_crate": "synta-certificate",
       "notes": "Blocked by 1 missing import(s): IPAddrAndASCertExtn; Recent RFC (\u22658000)"
-    },
-    {
-      "module": "KerberosV5SPAKE",
-      "rfc": 9588,
-      "rfc_file": "origin/rfc9588.txt",
-      "schema_file": null,
-      "area": "routing",
-      "rfc_status": "INTERNET STANDARD",
-      "priority": 65,
-      "status": "missing",
-      "decision": {
-        "status": "approved",
-        "reason": "Approved for implementation in synta-krb5. RFC 9588 Internet Standard; all imports satisfied.",
-        "rfc": 9588,
-        "decided": "2026-04-07"
-      },
-      "imports": {
-        "covered": [
-          "KerberosV5Spec2"
-        ],
-        "missing": []
-      },
-      "suggested_synta_crate": "synta-krb5",
-      "notes": "Recent RFC (\u22658000)"
-    },
-    {
-      "module": "MTS-HashSig-2013",
-      "rfc": 9708,
-      "rfc_file": "origin/rfc9708.txt",
-      "schema_file": null,
-      "area": "applications",
-      "rfc_status": "INTERNET STANDARD",
-      "priority": 65,
-      "status": "missing",
-      "decision": null,
-      "imports": {
-        "covered": [],
-        "missing": [
-          "AlgorithmInformation-2009"
-        ]
-      },
-      "suggested_synta_crate": "synta-new",
-      "notes": "Blocked by 1 missing import(s): AlgorithmInformation-2009; Recent RFC (\u22658000)"
-    },
-    {
-      "module": "SLH-DSA-Module-2024",
-      "rfc": 9814,
-      "rfc_file": "origin/rfc9814.txt",
-      "schema_file": null,
-      "area": "applications",
-      "rfc_status": "INTERNET STANDARD",
-      "priority": 65,
-      "status": "missing",
-      "decision": null,
-      "imports": {
-        "covered": [],
-        "missing": [
-          "AlgorithmInformation-2009"
-        ]
-      },
-      "suggested_synta_crate": "synta-new",
-      "notes": "Blocked by 1 missing import(s): AlgorithmInformation-2009; Recent RFC (\u22658000)"
     },
     {
       "module": "NTP",
@@ -2592,28 +3429,6 @@
       "notes": "Blocked by 1 missing import(s): EMSD-SubmissionAndDeliveryProtocol"
     },
     {
-      "module": "GSS-API",
-      "rfc": 2743,
-      "rfc_file": "origin/rfc2743.txt",
-      "schema_file": null,
-      "area": "routing",
-      "rfc_status": "INTERNET STANDARD",
-      "priority": 55,
-      "status": "missing",
-      "decision": {
-        "status": "approved",
-        "reason": "Approved for implementation in synta-certificate. RFC 4121 Internet Standard; all imports satisfied.",
-        "rfc": 4121,
-        "decided": "2026-04-07"
-      },
-      "imports": {
-        "covered": [],
-        "missing": []
-      },
-      "suggested_synta_crate": "synta-krb5",
-      "notes": ""
-    },
-    {
       "module": "CMSAesRsaesOaep",
       "rfc": 3565,
       "rfc_file": "origin/rfc3565.txt",
@@ -2671,9 +3486,9 @@
       "notes": "Blocked by 1 missing import(s): Cryptographic-Gost-Useful-Definitions"
     },
     {
-      "module": "AESKeyWrapWithPad-02",
-      "rfc": 5649,
-      "rfc_file": "origin/rfc5649.txt",
+      "module": "TimeStampedDataModule",
+      "rfc": 5544,
+      "rfc_file": "origin/rfc5544.txt",
       "schema_file": null,
       "area": "applications",
       "rfc_status": "INTERNET STANDARD",
@@ -2681,13 +3496,17 @@
       "status": "missing",
       "decision": null,
       "imports": {
-        "covered": [],
+        "covered": [
+          "CryptographicMessageSyntax2004",
+          "PKIXTSP",
+          "PKIX1Explicit88"
+        ],
         "missing": [
-          "AlgorithmInformation-2009"
+          "ERS"
         ]
       },
-      "suggested_synta_crate": "synta-new",
-      "notes": "Blocked by 1 missing import(s): AlgorithmInformation-2009"
+      "suggested_synta_crate": "synta-certificate",
+      "notes": "Blocked by 1 missing import(s): ERS"
     },
     {
       "module": "PKIXOtherCertsModule",
@@ -2726,108 +3545,66 @@
       "notes": ""
     },
     {
-      "module": "GSS-API",
-      "rfc": 7055,
-      "rfc_file": "origin/rfc7055.txt",
+      "module": "DeviceOwnerAttribute-2008",
+      "rfc": 5916,
+      "rfc_file": "origin/rfc5916.txt",
       "schema_file": null,
-      "area": "ops",
-      "rfc_status": "INTERNET STANDARD",
-      "priority": 55,
-      "status": "missing",
-      "decision": {
-        "status": "approved",
-        "reason": "Approved for implementation in synta-certificate. RFC 4121 Internet Standard; all imports satisfied.",
-        "rfc": 4121,
-        "decided": "2026-04-07"
-      },
-      "imports": {
-        "covered": [],
-        "missing": []
-      },
-      "suggested_synta_crate": "synta-krb5",
-      "notes": ""
-    },
-    {
-      "module": "KeyPackageReceiptAndErrorModuleV2",
-      "rfc": 7191,
-      "rfc_file": "origin/rfc7191.txt",
-      "schema_file": null,
-      "area": "security",
+      "area": "applications",
       "rfc_status": "INTERNET STANDARD",
       "priority": 55,
       "status": "missing",
       "decision": null,
       "imports": {
         "covered": [
-          "CryptographicMessageSyntax-2010"
+          "PKIX-CommonTypes-2009"
         ],
         "missing": [
+          "InformationFramework"
+        ]
+      },
+      "suggested_synta_crate": "synta-certificate",
+      "notes": "Blocked by 1 missing import(s): InformationFramework"
+    },
+    {
+      "module": "ClearanceSponsorAttribute-2008",
+      "rfc": 5917,
+      "rfc_file": "origin/rfc5917.txt",
+      "schema_file": null,
+      "area": "applications",
+      "rfc_status": "INTERNET STANDARD",
+      "priority": 55,
+      "status": "missing",
+      "decision": null,
+      "imports": {
+        "covered": [
+          "PKIX-CommonTypes-2009"
+        ],
+        "missing": [
+          "SelectedAttributeTypes"
+        ]
+      },
+      "suggested_synta_crate": "synta-certificate",
+      "notes": "Blocked by 1 missing import(s): SelectedAttributeTypes"
+    },
+    {
+      "module": "SymmetricKeyPackageModulev1",
+      "rfc": 6031,
+      "rfc_file": "origin/rfc6031.txt",
+      "schema_file": null,
+      "area": "routing",
+      "rfc_status": "INTERNET STANDARD",
+      "priority": 55,
+      "status": "missing",
+      "decision": null,
+      "imports": {
+        "covered": [
           "PKIX-CommonTypes-2009",
-          "PKIX1Explicit-2009"
-        ]
+          "CryptographicMessageSyntax-2009"
+        ],
+        "missing": []
       },
       "suggested_synta_crate": "synta-certificate",
-      "notes": "Blocked by 2 missing import(s): PKIX-CommonTypes-2009, PKIX1Explicit-2009"
-    },
-    {
-      "module": "PKIXNaiRealm08",
-      "rfc": 7585,
-      "rfc_file": "origin/rfc7585.txt",
-      "schema_file": null,
-      "area": "security",
-      "rfc_status": "INTERNET STANDARD",
-      "priority": 55,
-      "status": "missing",
-      "decision": null,
-      "imports": {
-        "covered": [],
-        "missing": [
-          "PKIX1Explicit-2009",
-          "PKIX1Implicit-2009"
-        ]
-      },
-      "suggested_synta_crate": "synta-certificate",
-      "notes": "Blocked by 2 missing import(s): PKIX1Explicit-2009, PKIX1Implicit-2009"
-    },
-    {
-      "module": "TLS-Feature-Module-2015",
-      "rfc": 7633,
-      "rfc_file": "origin/rfc7633.txt",
-      "schema_file": null,
-      "area": "security",
-      "rfc_status": "INTERNET STANDARD",
-      "priority": 55,
-      "status": "missing",
-      "decision": null,
-      "imports": {
-        "covered": [],
-        "missing": [
-          "PKIX1Explicit-2009",
-          "PKIX-CommonTypes-2009"
-        ]
-      },
-      "suggested_synta_crate": "synta-certificate",
-      "notes": "Blocked by 2 missing import(s): PKIX1Explicit-2009, PKIX-CommonTypes-2009"
-    },
-    {
-      "module": "Mod-EST-Alt-Challenge",
-      "rfc": 7894,
-      "rfc_file": "origin/rfc7894.txt",
-      "schema_file": null,
-      "area": "security",
-      "rfc_status": "INTERNET STANDARD",
-      "priority": 55,
-      "status": "missing",
-      "decision": null,
-      "imports": {
-        "covered": [],
-        "missing": [
-          "PKIX1Explicit-2009",
-          "PKIX-CommonTypes-2009"
-        ]
-      },
-      "suggested_synta_crate": "synta-certificate",
-      "notes": "Blocked by 2 missing import(s): PKIX1Explicit-2009, PKIX-CommonTypes-2009"
+      "notes": ""
     },
     {
       "module": "KMAttributes2012",
@@ -2841,64 +3618,23 @@
       "decision": null,
       "imports": {
         "covered": [
+          "AlgorithmInformation-2009",
+          "PKIX1Explicit-2009",
+          "PKIX1Implicit-2009",
+          "PKIX-CommonTypes-2009",
           "CryptographicMessageSyntax-2010",
           "CertificateExtensions"
         ],
         "missing": [
           "CMSFirmwareWrapper-2009",
           "ExtendedSecurityServices-2009",
-          "AlgorithmInformation-2009",
-          "PKIX1Explicit-2009",
-          "PKIX1Implicit-2009",
-          "PKIX-CommonTypes-2009",
           "CMSContentConstraintsCertExtn",
           "BinarySigningTimeModule-2010",
           "KeyPackageReceiptAndErrorModuleV2"
         ]
       },
       "suggested_synta_crate": "synta-certificate",
-      "notes": "Blocked by 9 missing import(s): CMSFirmwareWrapper-2009, ExtendedSecurityServices-2009, AlgorithmInformation-2009\u2026"
-    },
-    {
-      "module": "TN-Module-2016",
-      "rfc": 8226,
-      "rfc_file": "origin/rfc8226.txt",
-      "schema_file": null,
-      "area": "security",
-      "rfc_status": "INTERNET STANDARD",
-      "priority": 55,
-      "status": "missing",
-      "decision": null,
-      "imports": {
-        "covered": [],
-        "missing": [
-          "PKIX1Explicit-2009",
-          "PKIX-CommonTypes-2009"
-        ]
-      },
-      "suggested_synta_crate": "synta-certificate",
-      "notes": "Blocked by 2 missing import(s): PKIX1Explicit-2009, PKIX-CommonTypes-2009; Recent RFC (\u22658000)"
-    },
-    {
-      "module": "Safecurves-pkix-18",
-      "rfc": 8410,
-      "rfc_file": "origin/rfc8410.txt",
-      "schema_file": null,
-      "area": "security",
-      "rfc_status": "INTERNET STANDARD",
-      "priority": 55,
-      "status": "missing",
-      "decision": null,
-      "imports": {
-        "covered": [],
-        "missing": [
-          "AlgorithmInformation-2009",
-          "PKIX1-PSS-OAEP-Algorithms-2009",
-          "CMSAesRsaesOaep-2009"
-        ]
-      },
-      "suggested_synta_crate": "synta-certificate",
-      "notes": "Blocked by 3 missing import(s): AlgorithmInformation-2009, PKIX1-PSS-OAEP-Algorithms-2009, CMSAesRsaesOaep-2009; Recent RFC (\u22658000)"
+      "notes": "Blocked by 5 missing import(s): CMSFirmwareWrapper-2009, ExtendedSecurityServices-2009, CMSContentConstraintsCertExtn\u2026"
     },
     {
       "module": "CMSECDHAlgs-2017",
@@ -2911,180 +3647,39 @@
       "status": "missing",
       "decision": null,
       "imports": {
-        "covered": [],
+        "covered": [
+          "AlgorithmInformation-2009"
+        ],
         "missing": [
           "CryptographicMessageSyntaxAlgorithms-2009",
-          "AlgorithmInformation-2009",
           "CMSECCAlgs-2009-02"
         ]
       },
       "suggested_synta_crate": "synta-certificate",
-      "notes": "Blocked by 3 missing import(s): CryptographicMessageSyntaxAlgorithms-2009, AlgorithmInformation-2009, CMSECCAlgs-2009-02; Recent RFC (\u22658000)"
+      "notes": "Blocked by 2 missing import(s): CryptographicMessageSyntaxAlgorithms-2009, CMSECCAlgs-2009-02; Recent RFC (\u22658000)"
     },
     {
-      "module": "HashedRootKeyCertExtn",
-      "rfc": 8649,
-      "rfc_file": "origin/rfc8649.txt",
+      "module": "MUDURLExtnModule-2016",
+      "rfc": 8520,
+      "rfc_file": "origin/rfc8520.txt",
       "schema_file": null,
-      "area": "security",
-      "rfc_status": "INTERNET STANDARD",
-      "priority": 55,
-      "status": "missing",
-      "decision": null,
-      "imports": {
-        "covered": [],
-        "missing": [
-          "PKIX1-PSS-OAEP-Algorithms-2009",
-          "PKIX-CommonTypes-2009"
-        ]
-      },
-      "suggested_synta_crate": "synta-certificate",
-      "notes": "Blocked by 2 missing import(s): PKIX1-PSS-OAEP-Algorithms-2009, PKIX-CommonTypes-2009; Recent RFC (\u22658000)"
-    },
-    {
-      "module": "PKIXAlgsForSHAKE-2019",
-      "rfc": 8692,
-      "rfc_file": "origin/rfc8692.txt",
-      "schema_file": null,
-      "area": "security",
-      "rfc_status": "INTERNET STANDARD",
-      "priority": 55,
-      "status": "missing",
-      "decision": null,
-      "imports": {
-        "covered": [],
-        "missing": [
-          "AlgorithmInformation-2009",
-          "PKIXAlgs-2009"
-        ]
-      },
-      "suggested_synta_crate": "synta-certificate",
-      "notes": "Blocked by 2 missing import(s): AlgorithmInformation-2009, PKIXAlgs-2009; Recent RFC (\u22658000)"
-    },
-    {
-      "module": "CMSAlgsForSHAKE-2019",
-      "rfc": 8702,
-      "rfc_file": "origin/rfc8702.txt",
-      "schema_file": null,
-      "area": "security",
-      "rfc_status": "INTERNET STANDARD",
-      "priority": 55,
-      "status": "missing",
-      "decision": null,
-      "imports": {
-        "covered": [],
-        "missing": [
-          "AlgorithmInformation-2009",
-          "PKIXAlgs-2009",
-          "PKIXAlgsForSHAKE-2019"
-        ]
-      },
-      "suggested_synta_crate": "synta-certificate",
-      "notes": "Blocked by 3 missing import(s): AlgorithmInformation-2009, PKIXAlgs-2009, PKIXAlgsForSHAKE-2019; Recent RFC (\u22658000)"
-    },
-    {
-      "module": "ANIMA-ACP-2020",
-      "rfc": 8994,
-      "rfc_file": "origin/rfc8994.txt",
-      "schema_file": null,
-      "area": "security",
-      "rfc_status": "INTERNET STANDARD",
-      "priority": 55,
-      "status": "missing",
-      "decision": null,
-      "imports": {
-        "covered": [],
-        "missing": [
-          "PKIX1Implicit-2009",
-          "PKIX1Explicit-2009"
-        ]
-      },
-      "suggested_synta_crate": "synta-certificate",
-      "notes": "Blocked by 2 missing import(s): PKIX1Implicit-2009, PKIX1Explicit-2009; Recent RFC (\u22658000)"
-    },
-    {
-      "module": "MASAURLExtnModule-2016",
-      "rfc": 8995,
-      "rfc_file": "origin/rfc8995.txt",
-      "schema_file": null,
-      "area": "security",
-      "rfc_status": "INTERNET STANDARD",
-      "priority": 55,
-      "status": "missing",
-      "decision": null,
-      "imports": {
-        "covered": [],
-        "missing": [
-          "PKIX-CommonTypes-2009",
-          "PKIX1Explicit-2009"
-        ]
-      },
-      "suggested_synta_crate": "synta-certificate",
-      "notes": "Blocked by 2 missing import(s): PKIX-CommonTypes-2009, PKIX1Explicit-2009; Recent RFC (\u22658000)"
-    },
-    {
-      "module": "EnhancedJWTClaimConstraints-2021",
-      "rfc": 9118,
-      "rfc_file": "origin/rfc9118.txt",
-      "schema_file": null,
-      "area": "security",
-      "rfc_status": "INTERNET STANDARD",
-      "priority": 55,
-      "status": "missing",
-      "decision": null,
-      "imports": {
-        "covered": [],
-        "missing": [
-          "PKIX1Explicit-2009",
-          "PKIX-CommonTypes-2009"
-        ]
-      },
-      "suggested_synta_crate": "synta-certificate",
-      "notes": "Blocked by 2 missing import(s): PKIX1Explicit-2009, PKIX-CommonTypes-2009; Recent RFC (\u22658000)"
-    },
-    {
-      "module": "form",
-      "rfc": 9162,
-      "rfc_file": "origin/rfc9162.txt",
-      "schema_file": null,
-      "area": "security",
+      "area": "internet",
       "rfc_status": "INTERNET STANDARD",
       "priority": 55,
       "status": "missing",
       "decision": null,
       "imports": {
         "covered": [
-          "CryptographicMessageSyntax-2010"
-        ],
-        "missing": [
           "PKIX-CommonTypes-2009",
+          "CryptographicMessageSyntax-2010",
           "PKIX1Explicit-2009"
-        ]
-      },
-      "suggested_synta_crate": "synta-certificate",
-      "notes": "Blocked by 2 missing import(s): PKIX-CommonTypes-2009, PKIX1Explicit-2009; Recent RFC (\u22658000)"
-    },
-    {
-      "module": "ERS-2021",
-      "rfc": 9169,
-      "rfc_file": "origin/rfc9169.txt",
-      "schema_file": null,
-      "area": "security",
-      "rfc_status": "INTERNET STANDARD",
-      "priority": 55,
-      "status": "missing",
-      "decision": null,
-      "imports": {
-        "covered": [
-          "CryptographicMessageSyntax-2010"
         ],
         "missing": [
-          "AlgorithmInformation-2009",
-          "PKIX-CommonTypes-2009"
+          "PKIXCRMF-2009"
         ]
       },
       "suggested_synta_crate": "synta-certificate",
-      "notes": "Blocked by 2 missing import(s): AlgorithmInformation-2009, PKIX-CommonTypes-2009; Recent RFC (\u22658000)"
+      "notes": "Blocked by 1 missing import(s): PKIXCRMF-2009; Recent RFC (\u22658000)"
     },
     {
       "module": "LTANS-SCVP-EXTENSION-2021",
@@ -3107,90 +3702,6 @@
       "notes": "Blocked by 2 missing import(s): SCVP-2009, ERS-2021; Recent RFC (\u22658000)"
     },
     {
-      "module": "DTN-TCPCLv4-2021",
-      "rfc": 9174,
-      "rfc_file": "origin/rfc9174.txt",
-      "schema_file": null,
-      "area": "security",
-      "rfc_status": "INTERNET STANDARD",
-      "priority": 55,
-      "status": "missing",
-      "decision": null,
-      "imports": {
-        "covered": [],
-        "missing": [
-          "PKIX1Implicit-2009",
-          "PKIX1Explicit-2009"
-        ]
-      },
-      "suggested_synta_crate": "synta-certificate",
-      "notes": "Blocked by 2 missing import(s): PKIX1Implicit-2009, PKIX1Explicit-2009; Recent RFC (\u22658000)"
-    },
-    {
-      "module": "LogotypeCertExtn-2022",
-      "rfc": 9399,
-      "rfc_file": "origin/rfc9399.txt",
-      "schema_file": null,
-      "area": "security",
-      "rfc_status": "INTERNET STANDARD",
-      "priority": 55,
-      "status": "missing",
-      "decision": null,
-      "imports": {
-        "covered": [],
-        "missing": [
-          "PKIX-CommonTypes-2009",
-          "AlgorithmInformation-2009"
-        ]
-      },
-      "suggested_synta_crate": "synta-certificate",
-      "notes": "Blocked by 2 missing import(s): PKIX-CommonTypes-2009, AlgorithmInformation-2009; Recent RFC (\u22658000)"
-    },
-    {
-      "module": "OCSP-2024-08",
-      "rfc": 9654,
-      "rfc_file": "origin/rfc9654.txt",
-      "schema_file": null,
-      "area": "security",
-      "rfc_status": "INTERNET STANDARD",
-      "priority": 55,
-      "status": "missing",
-      "decision": null,
-      "imports": {
-        "covered": [],
-        "missing": [
-          "PKIX-CommonTypes-2009",
-          "AlgorithmInformation-2009",
-          "PKIX1Implicit-2009",
-          "PKIX1Explicit-2009",
-          "PKIXAlgs-2009"
-        ]
-      },
-      "suggested_synta_crate": "synta-certificate",
-      "notes": "Blocked by 5 missing import(s): PKIX-CommonTypes-2009, AlgorithmInformation-2009, PKIX1Implicit-2009\u2026; Recent RFC (\u22658000)"
-    },
-    {
-      "module": "SHA3-OIDs-2023",
-      "rfc": 9688,
-      "rfc_file": "origin/rfc9688.txt",
-      "schema_file": null,
-      "area": "security",
-      "rfc_status": "INTERNET STANDARD",
-      "priority": 55,
-      "status": "missing",
-      "decision": null,
-      "imports": {
-        "covered": [],
-        "missing": [
-          "AlgorithmInformation-2009",
-          "PKIXAlgs-2009",
-          "PKIX1-PSS-OAEP-Algorithms-2009"
-        ]
-      },
-      "suggested_synta_crate": "synta-certificate",
-      "notes": "Blocked by 3 missing import(s): AlgorithmInformation-2009, PKIXAlgs-2009, PKIX1-PSS-OAEP-Algorithms-2009; Recent RFC (\u22658000)"
-    },
-    {
       "module": "CMS-RSA-KEM-2023",
       "rfc": 9690,
       "rfc_file": "origin/rfc9690.txt",
@@ -3202,147 +3713,19 @@
       "decision": null,
       "imports": {
         "covered": [
-          "KEMAlgorithmInformation-2023"
-        ],
-        "missing": [
+          "KEMAlgorithmInformation-2023",
           "AlgorithmInformation-2009",
-          "CMSAesRsaesOaep-2009",
-          "CryptographicMessageSyntaxAlgorithms-2009",
-          "CamelliaEncryptionAlgorithmInCMS",
           "PKIXAlgs-2009",
           "PKIX1-PSS-OAEP-Algorithms-2009"
-        ]
-      },
-      "suggested_synta_crate": "synta-certificate",
-      "notes": "Blocked by 6 missing import(s): AlgorithmInformation-2009, CMSAesRsaesOaep-2009, CryptographicMessageSyntaxAlgorithms-2009\u2026; Recent RFC (\u22658000)"
-    },
-    {
-      "module": "RelatedCertificate",
-      "rfc": 9763,
-      "rfc_file": "origin/rfc9763.txt",
-      "schema_file": null,
-      "area": "security",
-      "rfc_status": "INTERNET STANDARD",
-      "priority": 55,
-      "status": "missing",
-      "decision": null,
-      "imports": {
-        "covered": [
-          "CryptographicMessageSyntax-2010"
         ],
         "missing": [
-          "PKIX-CommonTypes-2009",
-          "BinarySigningTimeModule"
+          "CMSAesRsaesOaep-2009",
+          "CryptographicMessageSyntaxAlgorithms-2009",
+          "CamelliaEncryptionAlgorithmInCMS"
         ]
       },
       "suggested_synta_crate": "synta-certificate",
-      "notes": "Blocked by 2 missing import(s): PKIX-CommonTypes-2009, BinarySigningTimeModule; Recent RFC (\u22658000)"
-    },
-    {
-      "module": "X509-SHBS-2024",
-      "rfc": 9802,
-      "rfc_file": "origin/rfc9802.txt",
-      "schema_file": null,
-      "area": "security",
-      "rfc_status": "INTERNET STANDARD",
-      "priority": 55,
-      "status": "missing",
-      "decision": null,
-      "imports": {
-        "covered": [],
-        "missing": [
-          "AlgorithmInformation-2009",
-          "MTS-HashSig-2013"
-        ]
-      },
-      "suggested_synta_crate": "synta-certificate",
-      "notes": "Blocked by 2 missing import(s): AlgorithmInformation-2009, MTS-HashSig-2013; Recent RFC (\u22658000)"
-    },
-    {
-      "module": "ML-DSA-Module-2024",
-      "rfc": 9882,
-      "rfc_file": "origin/rfc9882.txt",
-      "schema_file": null,
-      "area": "security",
-      "rfc_status": "INTERNET STANDARD",
-      "priority": 55,
-      "status": "missing",
-      "decision": null,
-      "imports": {
-        "covered": [],
-        "missing": [
-          "AlgorithmInformation-2009",
-          "X509-ML-DSA-2024"
-        ]
-      },
-      "suggested_synta_crate": "synta-certificate",
-      "notes": "Blocked by 2 missing import(s): AlgorithmInformation-2009, X509-ML-DSA-2024; Recent RFC (\u22658000)"
-    },
-    {
-      "module": "PrivateKeyPossessionStatement-2025",
-      "rfc": 9883,
-      "rfc_file": "origin/rfc9883.txt",
-      "schema_file": null,
-      "area": "security",
-      "rfc_status": "INTERNET STANDARD",
-      "priority": 55,
-      "status": "missing",
-      "decision": null,
-      "imports": {
-        "covered": [
-          "CryptographicMessageSyntax-2010"
-        ],
-        "missing": [
-          "PKIX-CommonTypes-2009",
-          "PKIX1Explicit-2009"
-        ]
-      },
-      "suggested_synta_crate": "synta-certificate",
-      "notes": "Blocked by 2 missing import(s): PKIX-CommonTypes-2009, PKIX1Explicit-2009; Recent RFC (\u22658000)"
-    },
-    {
-      "module": "CRITemplateModule",
-      "rfc": 9908,
-      "rfc_file": "origin/rfc9908.txt",
-      "schema_file": null,
-      "area": "security",
-      "rfc_status": "INTERNET STANDARD",
-      "priority": 55,
-      "status": "missing",
-      "decision": null,
-      "imports": {
-        "covered": [
-          "PKCS-10"
-        ],
-        "missing": [
-          "PKIX1Explicit-2009",
-          "PKIX-CommonTypes-2009",
-          "AlgorithmInformation-2009",
-          "PKIX1Implicit-2009"
-        ]
-      },
-      "suggested_synta_crate": "synta-certificate",
-      "notes": "Blocked by 4 missing import(s): PKIX1Explicit-2009, PKIX-CommonTypes-2009, AlgorithmInformation-2009\u2026; Recent RFC (\u22658000)"
-    },
-    {
-      "module": "X509-SLH-DSA-Module-2025",
-      "rfc": 9909,
-      "rfc_file": "origin/rfc9909.txt",
-      "schema_file": null,
-      "area": "security",
-      "rfc_status": "INTERNET STANDARD",
-      "priority": 55,
-      "status": "missing",
-      "decision": null,
-      "imports": {
-        "covered": [],
-        "missing": [
-          "AlgorithmInformation-2009",
-          "SLH-DSA-Module-2024"
-        ]
-      },
-      "suggested_synta_crate": "synta-certificate",
-      "notes": "Blocked by 2 missing import(s): AlgorithmInformation-2009, SLH-DSA-Module-2024; Recent RFC (\u22658000)"
+      "notes": "Blocked by 3 missing import(s): CMSAesRsaesOaep-2009, CryptographicMessageSyntaxAlgorithms-2009, CamelliaEncryptionAlgorithmInCMS; Recent RFC (\u22658000)"
     },
     {
       "module": "CMS-ML-KEM-2024",
@@ -3356,37 +3739,17 @@
       "decision": null,
       "imports": {
         "covered": [
-          "KEMAlgorithmInformation-2023"
+          "AlgorithmInformation-2009",
+          "KEMAlgorithmInformation-2023",
+          "HKDF-OID-2019"
         ],
         "missing": [
-          "AlgorithmInformation-2009",
-          "HKDF-OID-2019",
           "CMSAesRsaesOaep-2009",
           "X509-ML-KEM-2024"
         ]
       },
       "suggested_synta_crate": "synta-certificate",
-      "notes": "Blocked by 4 missing import(s): AlgorithmInformation-2009, HKDF-OID-2019, CMSAesRsaesOaep-2009\u2026; Recent RFC (\u22658000)"
-    },
-    {
-      "module": "PrivateKeyInfoContentTypes",
-      "rfc": 9939,
-      "rfc_file": "origin/rfc9939.txt",
-      "schema_file": null,
-      "area": "security",
-      "rfc_status": "INTERNET STANDARD",
-      "priority": 55,
-      "status": "missing",
-      "decision": null,
-      "imports": {
-        "covered": [],
-        "missing": [
-          "CryptographicMessageSyntax-2009",
-          "AsymmetricKeyPackageModuleV1"
-        ]
-      },
-      "suggested_synta_crate": "synta-certificate",
-      "notes": "Blocked by 2 missing import(s): CryptographicMessageSyntax-2009, AsymmetricKeyPackageModuleV1; Recent RFC (\u22658000)"
+      "notes": "Blocked by 2 missing import(s): CMSAesRsaesOaep-2009, X509-ML-KEM-2024; Recent RFC (\u22658000)"
     },
     {
       "module": "CALL-PRIORITY",
@@ -3419,6 +3782,27 @@
         "covered": [
           "PKIX1Explicit88",
           "CryptographicMessageSyntax2004"
+        ],
+        "missing": []
+      },
+      "suggested_synta_crate": "synta-certificate",
+      "notes": ""
+    },
+    {
+      "module": "TrustAnchorInfoModule",
+      "rfc": 5914,
+      "rfc_file": "origin/rfc5914.txt",
+      "schema_file": null,
+      "area": "transport",
+      "rfc_status": "INTERNET STANDARD",
+      "priority": 50,
+      "status": "missing",
+      "decision": null,
+      "imports": {
+        "covered": [
+          "PKIX1Explicit-2009",
+          "PKIX1Implicit-2009",
+          "PKIX-CommonTypes-2009"
         ],
         "missing": []
       },
@@ -3482,6 +3866,28 @@
       },
       "suggested_synta_crate": "synta-certificate",
       "notes": "Blocked by 1 missing import(s): IPAddrAndASCertExtn; Recent RFC (\u22658000)"
+    },
+    {
+      "module": "IPAddrAndASCertExtn-2010v2",
+      "rfc": 8360,
+      "rfc_file": "origin/rfc8360.txt",
+      "schema_file": null,
+      "area": "routing",
+      "rfc_status": "INTERNET STANDARD",
+      "priority": 50,
+      "status": "missing",
+      "decision": null,
+      "imports": {
+        "covered": [
+          "PKIX1Explicit-2009",
+          "PKIX-CommonTypes-2009"
+        ],
+        "missing": [
+          "IPAddrAndASCertExtn-2010"
+        ]
+      },
+      "suggested_synta_crate": "synta-certificate",
+      "notes": "Blocked by 1 missing import(s): IPAddrAndASCertExtn-2010; Recent RFC (\u22658000)"
     },
     {
       "module": "NADF-SCHEMA",
@@ -3689,32 +4095,6 @@
       "notes": ""
     },
     {
-      "module": "ETS-ElectronicSignatureFormats-ExplicitSyntax88",
-      "rfc": 5126,
-      "rfc_file": "origin/rfc5126.txt",
-      "schema_file": null,
-      "area": "security",
-      "rfc_status": "INTERNET STANDARD",
-      "priority": 45,
-      "status": "missing",
-      "decision": null,
-      "imports": {
-        "covered": [
-          "CryptographicMessageSyntax2004",
-          "PKIX1Explicit88",
-          "PKIX1Implicit88",
-          "PKIXAttributeCertificate",
-          "OCSP"
-        ],
-        "missing": [
-          "ExtendedSecurityServices-2006",
-          "PKIXTSP"
-        ]
-      },
-      "suggested_synta_crate": "synta-certificate",
-      "notes": "Blocked by 2 missing import(s): ExtendedSecurityServices-2006, PKIXTSP"
-    },
-    {
       "module": "ETS-ElectronicSignatureFormats-ExplicitSyntax97",
       "rfc": 5126,
       "rfc_file": "origin/rfc5126.txt",
@@ -3730,16 +4110,16 @@
           "PKIX1Explicit88",
           "PKIX1Implicit88",
           "PKIXAttributeCertificate",
-          "OCSP"
+          "OCSP",
+          "PKIXTSP"
         ],
         "missing": [
           "ExtendedSecurityServices-2006",
-          "PKIXTSP",
           "SelectedAttributeTypes"
         ]
       },
       "suggested_synta_crate": "synta-certificate",
-      "notes": "Blocked by 3 missing import(s): ExtendedSecurityServices-2006, PKIXTSP, SelectedAttributeTypes"
+      "notes": "Blocked by 2 missing import(s): ExtendedSecurityServices-2006, SelectedAttributeTypes"
     },
     {
       "module": "LTANS-SCVP-EXTENSION",
@@ -3788,117 +4168,6 @@
       "notes": "Blocked by 5 missing import(s): PKIX1-PSS-OAEP-Algorithms, PKIX1Algorithms2008, CryptographicMessageSyntaxAlgorithms\u2026"
     },
     {
-      "module": "CryptographicMessageSyntaxAlgorithms-2009",
-      "rfc": 5911,
-      "rfc_file": "origin/rfc5911.txt",
-      "schema_file": null,
-      "area": "security",
-      "rfc_status": "INTERNET STANDARD",
-      "priority": 45,
-      "status": "missing",
-      "decision": null,
-      "imports": {
-        "covered": [],
-        "missing": [
-          "AlgorithmInformation-2009",
-          "PKIXAlgs-2009",
-          "SecureMimeMessageV3dot1-2009"
-        ]
-      },
-      "suggested_synta_crate": "synta-certificate",
-      "notes": "Blocked by 3 missing import(s): AlgorithmInformation-2009, PKIXAlgs-2009, SecureMimeMessageV3dot1-2009"
-    },
-    {
-      "module": "SecureMimeMessageV3dot1-2009",
-      "rfc": 5911,
-      "rfc_file": "origin/rfc5911.txt",
-      "schema_file": null,
-      "area": "security",
-      "rfc_status": "INTERNET STANDARD",
-      "priority": 45,
-      "status": "missing",
-      "decision": null,
-      "imports": {
-        "covered": [],
-        "missing": [
-          "AlgorithmInformation-2009",
-          "PKIX-CommonTypes-2009",
-          "CryptographicMessageSyntax-2009",
-          "CryptographicMessageSyntaxAlgorithms-2009",
-          "PKIXAlgs-2009",
-          "PKIX1-PSS-OAEP-Algorithms-2009"
-        ]
-      },
-      "suggested_synta_crate": "synta-certificate",
-      "notes": "Blocked by 6 missing import(s): AlgorithmInformation-2009, PKIX-CommonTypes-2009, CryptographicMessageSyntax-2009\u2026"
-    },
-    {
-      "module": "CMSFirmwareWrapper-2009",
-      "rfc": 5911,
-      "rfc_file": "origin/rfc5911.txt",
-      "schema_file": null,
-      "area": "security",
-      "rfc_status": "INTERNET STANDARD",
-      "priority": 45,
-      "status": "missing",
-      "decision": null,
-      "imports": {
-        "covered": [],
-        "missing": [
-          "PKIX1Implicit-2009",
-          "CryptographicMessageSyntax-2009"
-        ]
-      },
-      "suggested_synta_crate": "synta-certificate",
-      "notes": "Blocked by 2 missing import(s): PKIX1Implicit-2009, CryptographicMessageSyntax-2009"
-    },
-    {
-      "module": "ERS",
-      "rfc": 5911,
-      "rfc_file": "origin/rfc5911.txt",
-      "schema_file": null,
-      "area": "security",
-      "rfc_status": "INTERNET STANDARD",
-      "priority": 45,
-      "status": "missing",
-      "decision": null,
-      "imports": {
-        "covered": [
-          "CryptographicMessageSyntax2004"
-        ],
-        "missing": [
-          "PKIX-CommonTypes",
-          "AlgorithmInformation-2009"
-        ]
-      },
-      "suggested_synta_crate": "synta-certificate",
-      "notes": "Blocked by 2 missing import(s): PKIX-CommonTypes, AlgorithmInformation-2009"
-    },
-    {
-      "module": "ExtendedSecurityServices-2009",
-      "rfc": 5911,
-      "rfc_file": "origin/rfc5911.txt",
-      "schema_file": null,
-      "area": "security",
-      "rfc_status": "INTERNET STANDARD",
-      "priority": 45,
-      "status": "missing",
-      "decision": null,
-      "imports": {
-        "covered": [],
-        "missing": [
-          "PKIX-CommonTypes-2009",
-          "AlgorithmInformation-2009",
-          "CryptographicMessageSyntax-2009",
-          "PKIX1Explicit-2009",
-          "PKIX1Implicit-2009",
-          "PKIX1-PSS-OAEP-Algorithms-2009"
-        ]
-      },
-      "suggested_synta_crate": "synta-certificate",
-      "notes": "Blocked by 6 missing import(s): PKIX-CommonTypes-2009, AlgorithmInformation-2009, CryptographicMessageSyntax-2009\u2026"
-    },
-    {
       "module": "SMIMESymmetricKeyDistribution-2009",
       "rfc": 5911,
       "rfc_file": "origin/rfc5911.txt",
@@ -3909,12 +4178,13 @@
       "status": "missing",
       "decision": null,
       "imports": {
-        "covered": [],
-        "missing": [
+        "covered": [
           "AlgorithmInformation-2009",
           "PKIX1Implicit-2009",
           "PKIX1Explicit-2009",
-          "CryptographicMessageSyntax-2009",
+          "CryptographicMessageSyntax-2009"
+        ],
+        "missing": [
           "CryptographicMessageSyntaxAlgorithms",
           "PKIXAttributeCertificate-2009",
           "EnrollmentMessageSyntax",
@@ -3922,143 +4192,7 @@
         ]
       },
       "suggested_synta_crate": "synta-certificate",
-      "notes": "Blocked by 8 missing import(s): AlgorithmInformation-2009, PKIX1Implicit-2009, PKIX1Explicit-2009\u2026"
-    },
-    {
-      "module": "OCSP-2009",
-      "rfc": 5912,
-      "rfc_file": "origin/rfc5912.txt",
-      "schema_file": null,
-      "area": "security",
-      "rfc_status": "INTERNET STANDARD",
-      "priority": 45,
-      "status": "missing",
-      "decision": null,
-      "imports": {
-        "covered": [],
-        "missing": [
-          "PKIX-CommonTypes-2009",
-          "AlgorithmInformation-2009",
-          "PKIX1Implicit-2009",
-          "PKIX1Explicit-2009",
-          "PKIXAlgs-2009"
-        ]
-      },
-      "suggested_synta_crate": "synta-certificate",
-      "notes": "Blocked by 5 missing import(s): PKIX-CommonTypes-2009, AlgorithmInformation-2009, PKIX1Implicit-2009\u2026"
-    },
-    {
-      "module": "PKIXAlgs-2009",
-      "rfc": 5912,
-      "rfc_file": "origin/rfc5912.txt",
-      "schema_file": null,
-      "area": "security",
-      "rfc_status": "INTERNET STANDARD",
-      "priority": 45,
-      "status": "missing",
-      "decision": null,
-      "imports": {
-        "covered": [],
-        "missing": [
-          "AlgorithmInformation-2009",
-          "PKIX1-PSS-OAEP-Algorithms-2009"
-        ]
-      },
-      "suggested_synta_crate": "synta-certificate",
-      "notes": "Blocked by 2 missing import(s): AlgorithmInformation-2009, PKIX1-PSS-OAEP-Algorithms-2009"
-    },
-    {
-      "module": "AttributeCertificateVersion1-2009",
-      "rfc": 5912,
-      "rfc_file": "origin/rfc5912.txt",
-      "schema_file": null,
-      "area": "security",
-      "rfc_status": "INTERNET STANDARD",
-      "priority": 45,
-      "status": "missing",
-      "decision": null,
-      "imports": {
-        "covered": [],
-        "missing": [
-          "AlgorithmInformation-2009",
-          "PKIX-CommonTypes-2009",
-          "PKIX1Explicit-2009",
-          "PKIX1Implicit-2009",
-          "PKIXAttributeCertificate-2009"
-        ]
-      },
-      "suggested_synta_crate": "synta-certificate",
-      "notes": "Blocked by 5 missing import(s): AlgorithmInformation-2009, PKIX-CommonTypes-2009, PKIX1Explicit-2009\u2026"
-    },
-    {
-      "module": "PKIX1-PSS-OAEP-Algorithms-2009",
-      "rfc": 5912,
-      "rfc_file": "origin/rfc5912.txt",
-      "schema_file": null,
-      "area": "security",
-      "rfc_status": "INTERNET STANDARD",
-      "priority": 45,
-      "status": "missing",
-      "decision": null,
-      "imports": {
-        "covered": [],
-        "missing": [
-          "AlgorithmInformation-2009",
-          "PKIXAlgs-2009"
-        ]
-      },
-      "suggested_synta_crate": "synta-certificate",
-      "notes": "Blocked by 2 missing import(s): AlgorithmInformation-2009, PKIXAlgs-2009"
-    },
-    {
-      "module": "PKIXCMP-2009",
-      "rfc": 5912,
-      "rfc_file": "origin/rfc5912.txt",
-      "schema_file": null,
-      "area": "security",
-      "rfc_status": "INTERNET STANDARD",
-      "priority": 45,
-      "status": "missing",
-      "decision": null,
-      "imports": {
-        "covered": [
-          "PKCS-10"
-        ],
-        "missing": [
-          "PKIX-CommonTypes-2009",
-          "AlgorithmInformation-2009",
-          "PKIX1Explicit-2009",
-          "PKIX1Implicit-2009",
-          "PKIXCRMF-2009"
-        ]
-      },
-      "suggested_synta_crate": "synta-certificate",
-      "notes": "Blocked by 5 missing import(s): PKIX-CommonTypes-2009, AlgorithmInformation-2009, PKIX1Explicit-2009\u2026"
-    },
-    {
-      "module": "PKIXCRMF-2009",
-      "rfc": 5912,
-      "rfc_file": "origin/rfc5912.txt",
-      "schema_file": null,
-      "area": "security",
-      "rfc_status": "INTERNET STANDARD",
-      "priority": 45,
-      "status": "missing",
-      "decision": null,
-      "imports": {
-        "covered": [],
-        "missing": [
-          "PKIX-CommonTypes-2009",
-          "AlgorithmInformation-2009",
-          "PKIX1Explicit-2009",
-          "PKIX1Implicit-2009",
-          "CryptographicMessageSyntax-2009",
-          "CryptographicMessageSyntaxAlgorithms-2009",
-          "PKIXAlgs-2009"
-        ]
-      },
-      "suggested_synta_crate": "synta-certificate",
-      "notes": "Blocked by 7 missing import(s): PKIX-CommonTypes-2009, AlgorithmInformation-2009, PKIX1Explicit-2009\u2026"
+      "notes": "Blocked by 4 missing import(s): CryptographicMessageSyntaxAlgorithms, PKIXAttributeCertificate-2009, EnrollmentMessageSyntax\u2026"
     },
     {
       "module": "SCVP-2009",
@@ -4071,20 +4205,21 @@
       "status": "missing",
       "decision": null,
       "imports": {
-        "covered": [],
-        "missing": [
+        "covered": [
           "PKIX-CommonTypes-2009",
           "AlgorithmInformation-2009",
           "PKIX1Explicit-2009",
           "PKIX1Implicit-2009",
-          "PKIXAttributeCertificate-2009",
-          "OCSP-2009",
           "CryptographicMessageSyntax-2009",
           "PKIXAlgs-2009"
+        ],
+        "missing": [
+          "PKIXAttributeCertificate-2009",
+          "OCSP-2009"
         ]
       },
       "suggested_synta_crate": "synta-certificate",
-      "notes": "Blocked by 8 missing import(s): PKIX-CommonTypes-2009, AlgorithmInformation-2009, PKIX1Explicit-2009\u2026"
+      "notes": "Blocked by 2 missing import(s): PKIXAttributeCertificate-2009, OCSP-2009"
     },
     {
       "module": "EnrollmentMessageSyntax-2009",
@@ -4097,276 +4232,22 @@
       "status": "missing",
       "decision": null,
       "imports": {
-        "covered": [],
-        "missing": [
-          "PKIX-CommonTypes-2009",
-          "AlgorithmInformation-2009",
-          "PKIX1Implicit-2009",
-          "PKIX1Explicit-2009",
-          "CryptographicMessageSyntax-2009",
-          "PKIXCRMF-2009",
-          "PKIXAlgs-2009",
-          "CryptographicMessageSyntaxAlgorithms-2009",
-          "PKIX1-PSS-OAEP-Algorithms-2009"
-        ]
-      },
-      "suggested_synta_crate": "synta-certificate",
-      "notes": "Blocked by 9 missing import(s): PKIX-CommonTypes-2009, AlgorithmInformation-2009, PKIX1Implicit-2009\u2026"
-    },
-    {
-      "module": "PKIXAttributeCertificate-2009",
-      "rfc": 5912,
-      "rfc_file": "origin/rfc5912.txt",
-      "schema_file": null,
-      "area": "security",
-      "rfc_status": "INTERNET STANDARD",
-      "priority": 45,
-      "status": "missing",
-      "decision": null,
-      "imports": {
-        "covered": [],
-        "missing": [
-          "PKIX-CommonTypes-2009",
-          "AlgorithmInformation-2009",
-          "PKIX1Explicit-2009",
-          "PKIX1Implicit-2009",
-          "CryptographicMessageSyntax-2009"
-        ]
-      },
-      "suggested_synta_crate": "synta-certificate",
-      "notes": "Blocked by 5 missing import(s): PKIX-CommonTypes-2009, AlgorithmInformation-2009, PKIX1Explicit-2009\u2026"
-    },
-    {
-      "module": "PKIX1Explicit-2009",
-      "rfc": 5912,
-      "rfc_file": "origin/rfc5912.txt",
-      "schema_file": null,
-      "area": "security",
-      "rfc_status": "INTERNET STANDARD",
-      "priority": 45,
-      "status": "missing",
-      "decision": null,
-      "imports": {
-        "covered": [],
-        "missing": [
-          "PKIX-CommonTypes-2009",
-          "AlgorithmInformation-2009",
-          "PKIX1Implicit-2009",
-          "PKIXAlgs-2009",
-          "PKIX1-PSS-OAEP-Algorithms-2009",
-          "PKIX-X400Address-2009"
-        ]
-      },
-      "suggested_synta_crate": "synta-certificate",
-      "notes": "Blocked by 6 missing import(s): PKIX-CommonTypes-2009, AlgorithmInformation-2009, PKIX1Implicit-2009\u2026"
-    },
-    {
-      "module": "PKIX1Implicit-2009",
-      "rfc": 5912,
-      "rfc_file": "origin/rfc5912.txt",
-      "schema_file": null,
-      "area": "security",
-      "rfc_status": "INTERNET STANDARD",
-      "priority": 45,
-      "status": "missing",
-      "decision": null,
-      "imports": {
-        "covered": [],
-        "missing": [
-          "PKIX-CommonTypes-2009",
-          "PKIX1Explicit-2009"
-        ]
-      },
-      "suggested_synta_crate": "synta-certificate",
-      "notes": "Blocked by 2 missing import(s): PKIX-CommonTypes-2009, PKIX1Explicit-2009"
-    },
-    {
-      "module": "ClearanceConstraints",
-      "rfc": 5913,
-      "rfc_file": "origin/rfc5913.txt",
-      "schema_file": null,
-      "area": "security",
-      "rfc_status": "INTERNET STANDARD",
-      "priority": 45,
-      "status": "missing",
-      "decision": null,
-      "imports": {
-        "covered": [],
-        "missing": [
-          "PKIXAttributeCertificate-2009",
-          "PKIX-CommonTypes-2009"
-        ]
-      },
-      "suggested_synta_crate": "synta-certificate",
-      "notes": "Blocked by 2 missing import(s): PKIXAttributeCertificate-2009, PKIX-CommonTypes-2009"
-    },
-    {
-      "module": "TAMP-Protocol-v2",
-      "rfc": 5934,
-      "rfc_file": "origin/rfc5934.txt",
-      "schema_file": null,
-      "area": "security",
-      "rfc_status": "INTERNET STANDARD",
-      "priority": 45,
-      "status": "missing",
-      "decision": null,
-      "imports": {
-        "covered": [],
-        "missing": [
-          "TrustAnchorInfoModule",
-          "AlgorithmInformation-2009",
-          "PKIX1Explicit-2009",
-          "PKIX1Implicit-2009",
-          "PKIX-CommonTypes-2009"
-        ]
-      },
-      "suggested_synta_crate": "synta-certificate",
-      "notes": "Blocked by 5 missing import(s): TrustAnchorInfoModule, AlgorithmInformation-2009, PKIX1Explicit-2009\u2026"
-    },
-    {
-      "module": "CMS-Other-RIs-2009-02",
-      "rfc": 5940,
-      "rfc_file": "origin/rfc5940.txt",
-      "schema_file": null,
-      "area": "security",
-      "rfc_status": "INTERNET STANDARD",
-      "priority": 45,
-      "status": "missing",
-      "decision": null,
-      "imports": {
-        "covered": [],
-        "missing": [
-          "OCSP-2009",
-          "CryptographicMessageSyntax-2009"
-        ]
-      },
-      "suggested_synta_crate": "synta-certificate",
-      "notes": "Blocked by 2 missing import(s): OCSP-2009, CryptographicMessageSyntax-2009"
-    },
-    {
-      "module": "AsymmetricKeyPackageModuleV1",
-      "rfc": 5958,
-      "rfc_file": "origin/rfc5958.txt",
-      "schema_file": null,
-      "area": "security",
-      "rfc_status": "INTERNET STANDARD",
-      "priority": 45,
-      "status": "missing",
-      "decision": null,
-      "imports": {
-        "covered": [],
-        "missing": [
-          "CryptographicMessageSyntax-2009",
-          "PKIX-CommonTypes-2009",
-          "AlgorithmInformation-2009"
-        ]
-      },
-      "suggested_synta_crate": "synta-certificate",
-      "notes": "Blocked by 3 missing import(s): CryptographicMessageSyntax-2009, PKIX-CommonTypes-2009, AlgorithmInformation-2009"
-    },
-    {
-      "module": "EncryptedKeyPackageModuleV1",
-      "rfc": 6032,
-      "rfc_file": "origin/rfc6032.txt",
-      "schema_file": null,
-      "area": "security",
-      "rfc_status": "INTERNET STANDARD",
-      "priority": 45,
-      "status": "missing",
-      "decision": null,
-      "imports": {
-        "covered": [],
-        "missing": [
-          "CryptographicMessageSyntax-2009",
-          "CMS-AuthEnvelopedData-2009",
-          "PKIX-CommonTypes-2009"
-        ]
-      },
-      "suggested_synta_crate": "synta-certificate",
-      "notes": "Blocked by 3 missing import(s): CryptographicMessageSyntax-2009, CMS-AuthEnvelopedData-2009, PKIX-CommonTypes-2009"
-    },
-    {
-      "module": "CMSAlgorithmProtectionAttribute",
-      "rfc": 6211,
-      "rfc_file": "origin/rfc6211.txt",
-      "schema_file": null,
-      "area": "security",
-      "rfc_status": "INTERNET STANDARD",
-      "priority": 45,
-      "status": "missing",
-      "decision": null,
-      "imports": {
-        "covered": [],
-        "missing": [
-          "CryptographicMessageSyntax-2009",
-          "PKIX-CommonTypes-2009"
-        ]
-      },
-      "suggested_synta_crate": "synta-certificate",
-      "notes": "Blocked by 2 missing import(s): CryptographicMessageSyntax-2009, PKIX-CommonTypes-2009"
-    },
-    {
-      "module": "IPAddrAndASCertExtn-2010",
-      "rfc": 6268,
-      "rfc_file": "origin/rfc6268.txt",
-      "schema_file": null,
-      "area": "security",
-      "rfc_status": "INTERNET STANDARD",
-      "priority": 45,
-      "status": "missing",
-      "decision": null,
-      "imports": {
-        "covered": [],
-        "missing": [
-          "PKIX1Explicit-2009",
-          "PKIX-CommonTypes-2009"
-        ]
-      },
-      "suggested_synta_crate": "synta-certificate",
-      "notes": "Blocked by 2 missing import(s): PKIX1Explicit-2009, PKIX-CommonTypes-2009"
-    },
-    {
-      "module": "WLANCertExtn-2010",
-      "rfc": 6268,
-      "rfc_file": "origin/rfc6268.txt",
-      "schema_file": null,
-      "area": "security",
-      "rfc_status": "INTERNET STANDARD",
-      "priority": 45,
-      "status": "missing",
-      "decision": null,
-      "imports": {
-        "covered": [],
-        "missing": [
-          "PKIX-CommonTypes-2009",
-          "PKIX1Explicit-2009",
-          "PKIXAttributeCertificate-2009"
-        ]
-      },
-      "suggested_synta_crate": "synta-certificate",
-      "notes": "Blocked by 3 missing import(s): PKIX-CommonTypes-2009, PKIX1Explicit-2009, PKIXAttributeCertificate-2009"
-    },
-    {
-      "module": "MultipleSignatures-2010",
-      "rfc": 6268,
-      "rfc_file": "origin/rfc6268.txt",
-      "schema_file": null,
-      "area": "security",
-      "rfc_status": "INTERNET STANDARD",
-      "priority": 45,
-      "status": "missing",
-      "decision": null,
-      "imports": {
         "covered": [
-          "CryptographicMessageSyntax-2010"
+          "PKIX-CommonTypes-2009",
+          "AlgorithmInformation-2009",
+          "PKIX1Implicit-2009",
+          "PKIX1Explicit-2009",
+          "CryptographicMessageSyntax-2009",
+          "PKIXAlgs-2009",
+          "PKIX1-PSS-OAEP-Algorithms-2009"
         ],
         "missing": [
-          "PKIX-CommonTypes-2009",
-          "ExtendedSecurityServices-2009"
+          "PKIXCRMF-2009",
+          "CryptographicMessageSyntaxAlgorithms-2009"
         ]
       },
       "suggested_synta_crate": "synta-certificate",
-      "notes": "Blocked by 2 missing import(s): PKIX-CommonTypes-2009, ExtendedSecurityServices-2009"
+      "notes": "Blocked by 2 missing import(s): PKIXCRMF-2009, CryptographicMessageSyntaxAlgorithms-2009"
     },
     {
       "module": "EnrollmentMessageSyntax-2011-v08",
@@ -4380,42 +4261,21 @@
       "decision": null,
       "imports": {
         "covered": [
-          "CryptographicMessageSyntax-2010"
-        ],
-        "missing": [
           "PKIX-CommonTypes-2009",
           "AlgorithmInformation-2009",
           "PKIX1Implicit-2009",
           "PKIX1Explicit-2009",
-          "PKIXCRMF-2009",
+          "CryptographicMessageSyntax-2010",
           "PKIXAlgs-2009",
-          "CryptographicMessageSyntaxAlgorithms-2009",
           "PKIX1-PSS-OAEP-Algorithms-2009"
-        ]
-      },
-      "suggested_synta_crate": "synta-certificate",
-      "notes": "Blocked by 8 missing import(s): PKIX-CommonTypes-2009, AlgorithmInformation-2009, PKIX1Implicit-2009\u2026"
-    },
-    {
-      "module": "PUBLIC-KEY-SMIME-CAPABILITIES",
-      "rfc": 6664,
-      "rfc_file": "origin/rfc6664.txt",
-      "schema_file": null,
-      "area": "security",
-      "rfc_status": "INTERNET STANDARD",
-      "priority": 45,
-      "status": "missing",
-      "decision": null,
-      "imports": {
-        "covered": [],
+        ],
         "missing": [
-          "AlgorithmInformation-2009",
-          "PKIXAlgs-2009",
-          "PKIX1-PSS-OAEP-Algorithms-2009"
+          "PKIXCRMF-2009",
+          "CryptographicMessageSyntaxAlgorithms-2009"
         ]
       },
       "suggested_synta_crate": "synta-certificate",
-      "notes": "Blocked by 3 missing import(s): AlgorithmInformation-2009, PKIXAlgs-2009, PKIX1-PSS-OAEP-Algorithms-2009"
+      "notes": "Blocked by 2 missing import(s): PKIXCRMF-2009, CryptographicMessageSyntaxAlgorithms-2009"
     },
     {
       "module": "PUBLIC-KEY-SMIME-CAPABILITIES-88",
@@ -4438,69 +4298,6 @@
       },
       "suggested_synta_crate": "synta-certificate",
       "notes": "Blocked by 2 missing import(s): PKIX1Algorithms2008, PKIX1-PSS-OAEP-Algorithms"
-    },
-    {
-      "module": "DH-Sign",
-      "rfc": 6955,
-      "rfc_file": "origin/rfc6955.txt",
-      "schema_file": null,
-      "area": "security",
-      "rfc_status": "INTERNET STANDARD",
-      "priority": 45,
-      "status": "missing",
-      "decision": null,
-      "imports": {
-        "covered": [
-          "CryptographicMessageSyntax-2010"
-        ],
-        "missing": [
-          "AlgorithmInformation-2009",
-          "PKIXAlgs-2009",
-          "PKIX1Explicit-2009"
-        ]
-      },
-      "suggested_synta_crate": "synta-certificate",
-      "notes": "Blocked by 3 missing import(s): AlgorithmInformation-2009, PKIXAlgs-2009, PKIX1Explicit-2009"
-    },
-    {
-      "module": "LAMPS-EaiAddresses-2016",
-      "rfc": 9598,
-      "rfc_file": "origin/rfc9598.txt",
-      "schema_file": null,
-      "area": "applications",
-      "rfc_status": "INTERNET STANDARD",
-      "priority": 45,
-      "status": "missing",
-      "decision": null,
-      "imports": {
-        "covered": [],
-        "missing": [
-          "PKIX1Implicit-2009",
-          "PKIX1Explicit-2009"
-        ]
-      },
-      "suggested_synta_crate": "synta-new",
-      "notes": "Blocked by 2 missing import(s): PKIX1Implicit-2009, PKIX1Explicit-2009; Recent RFC (\u22658000)"
-    },
-    {
-      "module": "RPKISignedTrustAnchorList-2021",
-      "rfc": 9691,
-      "rfc_file": "origin/rfc9691.txt",
-      "schema_file": null,
-      "area": "applications",
-      "rfc_status": "INTERNET STANDARD",
-      "priority": 45,
-      "status": "missing",
-      "decision": null,
-      "imports": {
-        "covered": [],
-        "missing": [
-          "CryptographicMessageSyntax-2009",
-          "PKIX1Explicit-2009"
-        ]
-      },
-      "suggested_synta_crate": "synta-new",
-      "notes": "Blocked by 2 missing import(s): CryptographicMessageSyntax-2009, PKIX1Explicit-2009; Recent RFC (\u22658000)"
     },
     {
       "module": "RFC1065-SMI",
@@ -4698,89 +4495,6 @@
       "notes": "Blocked by 2 missing import(s): Cryptographic-Gost-Useful-Definitions, GostR3410-2001-PKISyntax"
     },
     {
-      "module": "TimeStampedDataModule",
-      "rfc": 5544,
-      "rfc_file": "origin/rfc5544.txt",
-      "schema_file": null,
-      "area": "applications",
-      "rfc_status": "INTERNET STANDARD",
-      "priority": 35,
-      "status": "missing",
-      "decision": null,
-      "imports": {
-        "covered": [
-          "CryptographicMessageSyntax2004",
-          "PKIX1Explicit88"
-        ],
-        "missing": [
-          "PKIXTSP",
-          "ERS"
-        ]
-      },
-      "suggested_synta_crate": "synta-certificate",
-      "notes": "Blocked by 2 missing import(s): PKIXTSP, ERS"
-    },
-    {
-      "module": "DeviceOwnerAttribute-2008",
-      "rfc": 5916,
-      "rfc_file": "origin/rfc5916.txt",
-      "schema_file": null,
-      "area": "applications",
-      "rfc_status": "INTERNET STANDARD",
-      "priority": 35,
-      "status": "missing",
-      "decision": null,
-      "imports": {
-        "covered": [],
-        "missing": [
-          "PKIX-CommonTypes-2009",
-          "InformationFramework"
-        ]
-      },
-      "suggested_synta_crate": "synta-new",
-      "notes": "Blocked by 2 missing import(s): PKIX-CommonTypes-2009, InformationFramework"
-    },
-    {
-      "module": "ClearanceSponsorAttribute-2008",
-      "rfc": 5917,
-      "rfc_file": "origin/rfc5917.txt",
-      "schema_file": null,
-      "area": "applications",
-      "rfc_status": "INTERNET STANDARD",
-      "priority": 35,
-      "status": "missing",
-      "decision": null,
-      "imports": {
-        "covered": [],
-        "missing": [
-          "PKIX-CommonTypes-2009",
-          "SelectedAttributeTypes"
-        ]
-      },
-      "suggested_synta_crate": "synta-new",
-      "notes": "Blocked by 2 missing import(s): PKIX-CommonTypes-2009, SelectedAttributeTypes"
-    },
-    {
-      "module": "MD5-HASH-EXPERIMENT",
-      "rfc": 6210,
-      "rfc_file": "origin/rfc6210.txt",
-      "schema_file": null,
-      "area": "applications",
-      "rfc_status": "INTERNET STANDARD",
-      "priority": 35,
-      "status": "missing",
-      "decision": null,
-      "imports": {
-        "covered": [],
-        "missing": [
-          "CryptographicMessageSyntax-2009",
-          "PKIX-CommonTypes-2009"
-        ]
-      },
-      "suggested_synta_crate": "synta-new",
-      "notes": "Blocked by 2 missing import(s): CryptographicMessageSyntax-2009, PKIX-CommonTypes-2009"
-    },
-    {
       "module": "IPV6-TC",
       "rfc": 8096,
       "rfc_file": "origin/rfc8096.txt",
@@ -4799,29 +4513,6 @@
       },
       "suggested_synta_crate": "synta-new",
       "notes": "Blocked by 2 missing import(s): SNMPv2-SMI, SNMPv2-TC; Recent RFC (\u22658000)"
-    },
-    {
-      "module": "MUDURLExtnModule-2016",
-      "rfc": 8520,
-      "rfc_file": "origin/rfc8520.txt",
-      "schema_file": null,
-      "area": "internet",
-      "rfc_status": "INTERNET STANDARD",
-      "priority": 35,
-      "status": "missing",
-      "decision": null,
-      "imports": {
-        "covered": [
-          "CryptographicMessageSyntax-2010"
-        ],
-        "missing": [
-          "PKIX-CommonTypes-2009",
-          "PKIXCRMF-2009",
-          "PKIX1Explicit-2009"
-        ]
-      },
-      "suggested_synta_crate": "synta-certificate",
-      "notes": "Blocked by 3 missing import(s): PKIX-CommonTypes-2009, PKIXCRMF-2009, PKIX1Explicit-2009; Recent RFC (\u22658000)"
     },
     {
       "module": "RFC1155-SMI",
@@ -5006,47 +4697,6 @@
       "notes": "Blocked by 1 missing import(s): PolicyToken"
     },
     {
-      "module": "IPAddrAndASCertExtn-2010v2",
-      "rfc": 8360,
-      "rfc_file": "origin/rfc8360.txt",
-      "schema_file": null,
-      "area": "routing",
-      "rfc_status": "INTERNET STANDARD",
-      "priority": 30,
-      "status": "missing",
-      "decision": null,
-      "imports": {
-        "covered": [],
-        "missing": [
-          "PKIX1Explicit-2009",
-          "PKIX-CommonTypes-2009",
-          "IPAddrAndASCertExtn-2010"
-        ]
-      },
-      "suggested_synta_crate": "synta-new",
-      "notes": "Blocked by 3 missing import(s): PKIX1Explicit-2009, PKIX-CommonTypes-2009, IPAddrAndASCertExtn-2010; Recent RFC (\u22658000)"
-    },
-    {
-      "module": "SymmetricKeyPackageModulev1",
-      "rfc": 6031,
-      "rfc_file": "origin/rfc6031.txt",
-      "schema_file": null,
-      "area": "routing",
-      "rfc_status": "INTERNET STANDARD",
-      "priority": 20,
-      "status": "missing",
-      "decision": null,
-      "imports": {
-        "covered": [],
-        "missing": [
-          "PKIX-CommonTypes-2009",
-          "CryptographicMessageSyntax-2009"
-        ]
-      },
-      "suggested_synta_crate": "synta-new",
-      "notes": "Blocked by 2 missing import(s): PKIX-CommonTypes-2009, CryptographicMessageSyntax-2009"
-    },
-    {
       "module": "PSKCAttributesModule",
       "rfc": 6031,
       "rfc_file": "origin/rfc6031.txt",
@@ -5057,15 +4707,16 @@
       "status": "missing",
       "decision": null,
       "imports": {
-        "covered": [],
+        "covered": [
+          "PKIX-CommonTypes-2009"
+        ],
         "missing": [
-          "PKIX-CommonTypes-2009",
           "BinarySigningTimeModule",
           "SecureMimeMessageV3dot1-2009"
         ]
       },
-      "suggested_synta_crate": "synta-new",
-      "notes": "Blocked by 3 missing import(s): PKIX-CommonTypes-2009, BinarySigningTimeModule, SecureMimeMessageV3dot1-2009"
+      "suggested_synta_crate": "synta-certificate",
+      "notes": "Blocked by 2 missing import(s): BinarySigningTimeModule, SecureMimeMessageV3dot1-2009"
     },
     {
       "module": "RFC1157-SNMP",
@@ -5199,27 +4850,6 @@
       },
       "suggested_synta_crate": "synta-new",
       "notes": "Blocked by 1 missing import(s): RFC1155-SMI"
-    },
-    {
-      "module": "TrustAnchorInfoModule",
-      "rfc": 5914,
-      "rfc_file": "origin/rfc5914.txt",
-      "schema_file": null,
-      "area": "transport",
-      "rfc_status": "INTERNET STANDARD",
-      "priority": 15,
-      "status": "missing",
-      "decision": null,
-      "imports": {
-        "covered": [],
-        "missing": [
-          "PKIX1Explicit-2009",
-          "PKIX1Implicit-2009",
-          "PKIX-CommonTypes-2009"
-        ]
-      },
-      "suggested_synta_crate": "synta-new",
-      "notes": "Blocked by 3 missing import(s): PKIX1Explicit-2009, PKIX1Implicit-2009, PKIX-CommonTypes-2009"
     },
     {
       "module": "RFC-1303",
@@ -5453,9 +5083,9 @@
   ],
   "partial": [
     {
-      "module": "ExtendedSecurityServices",
-      "rfc": 2634,
-      "rfc_file": "origin/rfc2634.txt",
+      "module": "OCSP-2013-08",
+      "rfc": 6960,
+      "rfc_file": "origin/rfc6960.txt",
       "schema_file": null,
       "area": "security",
       "rfc_status": "INTERNET STANDARD",
@@ -5464,9 +5094,11 @@
       "decision": null,
       "imports": {
         "covered": [
-          "CryptographicMessageSyntax",
-          "PKIX1Implicit88",
-          "CertificateExtensions"
+          "PKIX-CommonTypes-2009",
+          "AlgorithmInformation-2009",
+          "PKIX1Implicit-2009",
+          "PKIX1Explicit-2009",
+          "PKIXAlgs-2009"
         ],
         "missing": []
       },
@@ -5474,45 +5106,51 @@
       "notes": "Some types already implemented in synta source"
     },
     {
-      "module": "PKIXTSP",
-      "rfc": 3161,
-      "rfc_file": "origin/rfc3161.txt",
+      "module": "ExtendedSecurityServices-2006",
+      "rfc": 5035,
+      "rfc_file": "origin/rfc5035.txt",
+      "schema_file": null,
+      "area": "applications",
+      "rfc_status": "INTERNET STANDARD",
+      "priority": 70,
+      "status": "partial",
+      "decision": null,
+      "imports": {
+        "covered": [
+          "CryptographicMessageSyntax2004",
+          "PKIX1Explicit88",
+          "PKIX1Implicit88"
+        ],
+        "missing": []
+      },
+      "suggested_synta_crate": "synta-certificate",
+      "notes": "Some types already implemented in synta source"
+    },
+    {
+      "module": "PKIXDVCS",
+      "rfc": 3029,
+      "rfc_file": "origin/rfc3029.txt",
       "schema_file": null,
       "area": "security",
-      "rfc_status": "INTERNET STANDARD",
-      "priority": 80,
+      "rfc_status": "EXPERIMENTAL",
+      "priority": 55,
       "status": "partial",
       "decision": null,
       "imports": {
         "covered": [
           "PKIX1Explicit88",
           "PKIX1Implicit88",
+          "PKIXCMP",
           "CryptographicMessageSyntax",
-          "PKIXCMP"
+          "ExtendedSecurityServices",
+          "OCSP"
         ],
-        "missing": []
-      },
-      "suggested_synta_crate": "synta-certificate",
-      "notes": "Some types already implemented in synta source"
-    },
-    {
-      "module": "AlgorithmInformation-2009",
-      "rfc": 5912,
-      "rfc_file": "origin/rfc5912.txt",
-      "schema_file": null,
-      "area": "security",
-      "rfc_status": "INTERNET STANDARD",
-      "priority": 65,
-      "status": "partial",
-      "decision": null,
-      "imports": {
-        "covered": [],
         "missing": [
-          "PKIX1Implicit-2009"
+          "SecureMimeMessageV3"
         ]
       },
       "suggested_synta_crate": "synta-certificate",
-      "notes": "Some types already implemented in synta source; Blocked by 1 missing import(s): PKIX1Implicit-2009"
+      "notes": "Some types already implemented in synta source; Blocked by 1 missing import(s): SecureMimeMessageV3"
     },
     {
       "module": "CMSECCAlgs-2009-02",
@@ -5525,68 +5163,20 @@
       "status": "partial",
       "decision": null,
       "imports": {
-        "covered": [],
-        "missing": [
+        "covered": [
           "PKIXAlgs-2009",
           "PKIX1-PSS-OAEP-Algorithms-2009",
           "AlgorithmInformation-2009",
-          "CryptographicMessageSyntax-2009",
+          "CryptographicMessageSyntax-2009"
+        ],
+        "missing": [
           "CryptographicMessageSyntaxAlgorithms-2009",
           "CMSAesRsaesOaep-2009",
           "CMS-AES-CCM-and-AES-GCM-2009"
         ]
       },
       "suggested_synta_crate": "synta-certificate",
-      "notes": "Some types already implemented in synta source; Blocked by 7 missing import(s): PKIXAlgs-2009, PKIX1-PSS-OAEP-Algorithms-2009, AlgorithmInformation-2009\u2026"
-    },
-    {
-      "module": "OCSP-2013-08",
-      "rfc": 6960,
-      "rfc_file": "origin/rfc6960.txt",
-      "schema_file": null,
-      "area": "security",
-      "rfc_status": "INTERNET STANDARD",
-      "priority": 45,
-      "status": "partial",
-      "decision": null,
-      "imports": {
-        "covered": [],
-        "missing": [
-          "PKIX-CommonTypes-2009",
-          "AlgorithmInformation-2009",
-          "PKIX1Implicit-2009",
-          "PKIX1Explicit-2009",
-          "PKIXAlgs-2009"
-        ]
-      },
-      "suggested_synta_crate": "synta-certificate",
-      "notes": "Some types already implemented in synta source; Blocked by 5 missing import(s): PKIX-CommonTypes-2009, AlgorithmInformation-2009, PKIX1Implicit-2009\u2026"
-    },
-    {
-      "module": "PKIXDVCS",
-      "rfc": 3029,
-      "rfc_file": "origin/rfc3029.txt",
-      "schema_file": null,
-      "area": "security",
-      "rfc_status": "EXPERIMENTAL",
-      "priority": 35,
-      "status": "partial",
-      "decision": null,
-      "imports": {
-        "covered": [
-          "PKIX1Explicit88",
-          "PKIX1Implicit88",
-          "PKIXCMP",
-          "CryptographicMessageSyntax",
-          "OCSP"
-        ],
-        "missing": [
-          "ExtendedSecurityServices",
-          "SecureMimeMessageV3"
-        ]
-      },
-      "suggested_synta_crate": "synta-certificate",
-      "notes": "Some types already implemented in synta source; Blocked by 2 missing import(s): ExtendedSecurityServices, SecureMimeMessageV3"
+      "notes": "Some types already implemented in synta source; Blocked by 3 missing import(s): CryptographicMessageSyntaxAlgorithms-2009, CMSAesRsaesOaep-2009, CMS-AES-CCM-and-AES-GCM-2009"
     }
   ],
   "superseded": [

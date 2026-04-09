@@ -7,17 +7,10 @@
 **Target crate:** `synta-certificate`  
 
 > **BLOCKED** — implement these missing dependencies first:
-> - `PKIX-CommonTypes-2009`
-> - `AlgorithmInformation-2009`
-> - `PKIX1Implicit-2009`
-> - `PKIX1Explicit-2009`
-> - `CryptographicMessageSyntax-2009`
 > - `PKIXCRMF-2009`
-> - `PKIXAlgs-2009`
 > - `CryptographicMessageSyntaxAlgorithms-2009`
-> - `PKIX1-PSS-OAEP-Algorithms-2009`
 
-*Blocked by 9 missing import(s): PKIX-CommonTypes-2009, AlgorithmInformation-2009, PKIX1Implicit-2009…*
+*Blocked by 2 missing import(s): PKIXCRMF-2009, CryptographicMessageSyntaxAlgorithms-2009*
 
 ## 1. Source
 
@@ -29,15 +22,15 @@ The `asn1-extractor` agent has not yet run for this RFC. Extract the `Enrollment
 
 | Imported types | From module | Synta crate |
 |----------------|-------------|-------------|
-|  | `PKIX-CommonTypes-2009` | **MISSING** |
-|  | `AlgorithmInformation-2009` | **MISSING** |
-|  | `PKIX1Implicit-2009` | **MISSING** |
-|  | `PKIX1Explicit-2009` | **MISSING** |
-|  | `CryptographicMessageSyntax-2009` | **MISSING** |
+|  | `PKIX-CommonTypes-2009` | `synta-certificate` |
+|  | `AlgorithmInformation-2009` | `synta-certificate` |
+|  | `PKIX1Implicit-2009` | `synta-certificate` |
+|  | `PKIX1Explicit-2009` | `synta-certificate` |
+|  | `CryptographicMessageSyntax-2009` | `synta-certificate` |
+|  | `PKIXAlgs-2009` | `synta-certificate` |
+|  | `PKIX1-PSS-OAEP-Algorithms-2009` | `synta-certificate` |
 |  | `PKIXCRMF-2009` | **MISSING** |
-|  | `PKIXAlgs-2009` | **MISSING** |
 |  | `CryptographicMessageSyntaxAlgorithms-2009` | **MISSING** |
-|  | `PKIX1-PSS-OAEP-Algorithms-2009` | **MISSING** |
 
 Modules marked **MISSING** must be implemented before this task. Find their task files in `gap-report/tasks/` and complete them first.
 

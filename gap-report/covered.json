@@ -1,5 +1,35 @@
 [
   {
+    "module": "GSSAPI",
+    "rfc": 1507,
+    "file": "origin/rfc1507.txt",
+    "area": "security",
+    "synta_crate": "synta-krb5",
+    "synta_schema": "GSSAPI.asn1",
+    "synta_module": "GSSAPI",
+    "matched_via": "exact"
+  },
+  {
+    "module": "ExtendedSecurityServices",
+    "rfc": 2634,
+    "file": "origin/rfc2634.txt",
+    "area": "security",
+    "synta_crate": "synta-certificate",
+    "synta_schema": "ESS.asn1",
+    "synta_module": "ExtendedSecurityServices",
+    "matched_via": "exact"
+  },
+  {
+    "module": "GSS-API",
+    "rfc": 2743,
+    "file": "origin/rfc2743.txt",
+    "area": "routing",
+    "synta_crate": "synta-krb5",
+    "synta_schema": "GSS-API.asn1",
+    "synta_module": "GSS-API",
+    "matched_via": "exact"
+  },
+  {
     "module": "PKCS-9",
     "rfc": 2985,
     "file": "origin/rfc2985.txt",
@@ -20,6 +50,16 @@
     "matched_via": "exact"
   },
   {
+    "module": "PKIXTSP",
+    "rfc": 3161,
+    "file": "origin/rfc3161.txt",
+    "area": "security",
+    "synta_crate": "synta-certificate",
+    "synta_schema": "PKIXTSP.asn1",
+    "synta_module": "PKIXTSP",
+    "matched_via": "exact"
+  },
+  {
     "module": "PKIX1Algorithms88",
     "rfc": 3279,
     "file": "origin/rfc3279.txt",
@@ -37,6 +77,16 @@
     "synta_crate": "synta-krb5",
     "synta_schema": "KerberosV5.asn1",
     "synta_module": "KerberosV5Spec2",
+    "matched_via": "exact"
+  },
+  {
+    "module": "GSS-API",
+    "rfc": 4121,
+    "file": "origin/rfc4121.txt",
+    "area": "security",
+    "synta_crate": "synta-krb5",
+    "synta_schema": "GSS-API.asn1",
+    "synta_module": "GSS-API",
     "matched_via": "exact"
   },
   {
@@ -110,6 +160,36 @@
     "matched_via": "alias"
   },
   {
+    "module": "CryptographicMessageSyntax-2009",
+    "rfc": 5911,
+    "file": "origin/rfc5911.txt",
+    "area": "security",
+    "synta_crate": "synta-certificate",
+    "synta_schema": "CryptographicMessageSyntax-2009.asn1",
+    "synta_module": "CryptographicMessageSyntax-2009",
+    "matched_via": "exact"
+  },
+  {
+    "module": "PKIX-CommonTypes-2009",
+    "rfc": 5912,
+    "file": "origin/rfc5912.txt",
+    "area": "security",
+    "synta_crate": "synta-certificate",
+    "synta_schema": "PKIX-CommonTypes-2009.asn1",
+    "synta_module": "PKIX-CommonTypes-2009",
+    "matched_via": "exact"
+  },
+  {
+    "module": "AlgorithmInformation-2009",
+    "rfc": 5912,
+    "file": "origin/rfc5912.txt",
+    "area": "security",
+    "synta_crate": "synta-certificate",
+    "synta_schema": "AlgorithmInformation-2009.asn1",
+    "synta_module": "AlgorithmInformation-2009",
+    "matched_via": "exact"
+  },
+  {
     "module": "PKCS-10",
     "rfc": 5912,
     "file": "origin/rfc5912.txt",
@@ -120,14 +200,54 @@
     "matched_via": "exact"
   },
   {
+    "module": "PKIXAlgs-2009",
+    "rfc": 5912,
+    "file": "origin/rfc5912.txt",
+    "area": "security",
+    "synta_crate": "synta-certificate",
+    "synta_schema": "PKIXAlgs-2009.asn1",
+    "synta_module": "PKIXAlgs-2009",
+    "matched_via": "exact"
+  },
+  {
+    "module": "PKIX1-PSS-OAEP-Algorithms-2009",
+    "rfc": 5912,
+    "file": "origin/rfc5912.txt",
+    "area": "security",
+    "synta_crate": "synta-certificate",
+    "synta_schema": "PKIX1-PSS-OAEP-Algorithms-2009.asn1",
+    "synta_module": "PKIX1-PSS-OAEP-Algorithms-2009",
+    "matched_via": "exact"
+  },
+  {
+    "module": "PKIX1Explicit-2009",
+    "rfc": 5912,
+    "file": "origin/rfc5912.txt",
+    "area": "security",
+    "synta_crate": "synta-certificate",
+    "synta_schema": "PKIX1Explicit-2009.asn1",
+    "synta_module": "PKIX1Explicit-2009",
+    "matched_via": "exact"
+  },
+  {
+    "module": "PKIX1Implicit-2009",
+    "rfc": 5912,
+    "file": "origin/rfc5912.txt",
+    "area": "security",
+    "synta_crate": "synta-certificate",
+    "synta_schema": "PKIX1Implicit-2009.asn1",
+    "synta_module": "PKIX1Implicit-2009",
+    "matched_via": "exact"
+  },
+  {
     "module": "KerberosPreauthFramework",
     "rfc": 6113,
     "file": "origin/rfc6113.txt",
     "area": "security",
     "synta_crate": "synta-krb5",
-    "synta_schema": "KerberosFast.asn1",
-    "synta_module": "KerberosFast",
-    "matched_via": "alias"
+    "synta_schema": "KerberosPreauthFramework.asn1",
+    "synta_module": "KerberosPreauthFramework",
+    "matched_via": "exact"
   },
   {
     "module": "CryptographicMessageSyntax-2010",
@@ -137,6 +257,16 @@
     "synta_crate": "synta-certificate",
     "synta_schema": "CMS-2010.asn1",
     "synta_module": "CryptographicMessageSyntax-2010",
+    "matched_via": "exact"
+  },
+  {
+    "module": "OTPKerberos",
+    "rfc": 6560,
+    "file": "origin/rfc6560.txt",
+    "area": "security",
+    "synta_crate": "synta-krb5",
+    "synta_schema": "OTPKerberos.asn1",
+    "synta_module": "OTPKerberos",
     "matched_via": "exact"
   },
   {
@@ -150,6 +280,26 @@
     "matched_via": "alias"
   },
   {
+    "module": "GSS-API",
+    "rfc": 7055,
+    "file": "origin/rfc7055.txt",
+    "area": "ops",
+    "synta_crate": "synta-krb5",
+    "synta_schema": "GSS-API.asn1",
+    "synta_module": "GSS-API",
+    "matched_via": "exact"
+  },
+  {
+    "module": "PKIXTestCertPolicies",
+    "rfc": 7229,
+    "file": "origin/rfc7229.txt",
+    "area": "security",
+    "synta_crate": "synta-certificate",
+    "synta_schema": "PKIXTestCertPolicies.asn1",
+    "synta_module": "PKIXTestCertPolicies",
+    "matched_via": "exact"
+  },
+  {
     "module": "PKCS-12",
     "rfc": 7292,
     "file": "origin/rfc7292.txt",
@@ -160,6 +310,36 @@
     "matched_via": "exact"
   },
   {
+    "module": "TLS-Feature-Module-2015",
+    "rfc": 7633,
+    "file": "origin/rfc7633.txt",
+    "area": "security",
+    "synta_crate": "synta-certificate",
+    "synta_schema": "TLS-Feature-Module-2015.asn1",
+    "synta_module": "TLS-Feature-Module-2015",
+    "matched_via": "exact"
+  },
+  {
+    "module": "KerberosV5CAMMAC",
+    "rfc": 7751,
+    "file": "origin/rfc7751.txt",
+    "area": "security",
+    "synta_crate": "synta-krb5",
+    "synta_schema": "KerberosV5CAMMAC.asn1",
+    "synta_module": "KerberosV5CAMMAC",
+    "matched_via": "exact"
+  },
+  {
+    "module": "ACE-88",
+    "rfc": 7773,
+    "file": "origin/rfc7773.txt",
+    "area": "security",
+    "synta_crate": "synta-certificate",
+    "synta_schema": "ACE-88.asn1",
+    "synta_module": "ACE-88",
+    "matched_via": "exact"
+  },
+  {
     "module": "PKCS-1",
     "rfc": 8017,
     "file": "origin/rfc8017.txt",
@@ -167,6 +347,166 @@
     "synta_crate": "synta-certificate",
     "synta_schema": "PKCS1.asn1",
     "synta_module": "PKCS-1",
+    "matched_via": "exact"
+  },
+  {
+    "module": "PKCS5v2-1",
+    "rfc": 8018,
+    "file": "origin/rfc8018.txt",
+    "area": "security",
+    "synta_crate": "synta-certificate",
+    "synta_schema": "PKCS5v2-1.asn1",
+    "synta_module": "PKCS5v2-1",
+    "matched_via": "exact"
+  },
+  {
+    "module": "KerberosV5AuthenticationIndicators",
+    "rfc": 8129,
+    "file": "origin/rfc8129.txt",
+    "area": "security",
+    "synta_crate": "synta-krb5",
+    "synta_schema": "KerberosV5AuthenticationIndicators.asn1",
+    "synta_module": "KerberosV5AuthenticationIndicators",
+    "matched_via": "exact"
+  },
+  {
+    "module": "PrivateKeyValidationAttrV1",
+    "rfc": 8479,
+    "file": "origin/rfc8479.txt",
+    "area": "security",
+    "synta_crate": "synta-certificate",
+    "synta_schema": "PrivateKeyValidationAttrV1.asn1",
+    "synta_module": "PrivateKeyValidationAttrV1",
+    "matched_via": "exact"
+  },
+  {
+    "module": "SecureMimeMessageV3dot1",
+    "rfc": 8551,
+    "file": "origin/rfc8551.txt",
+    "area": "security",
+    "synta_crate": "synta-certificate",
+    "synta_schema": "SecureMimeMessageV3dot1.asn1",
+    "synta_module": "SecureMimeMessageV3dot1",
+    "matched_via": "exact"
+  },
+  {
+    "module": "HKDF-OID-2019",
+    "rfc": 8619,
+    "file": "origin/rfc8619.txt",
+    "area": "security",
+    "synta_crate": "synta-certificate",
+    "synta_schema": "HKDF-OID-2019.asn1",
+    "synta_module": "HKDF-OID-2019",
+    "matched_via": "exact"
+  },
+  {
+    "module": "CMSORIforPSK-2019",
+    "rfc": 8696,
+    "file": "origin/rfc8696.txt",
+    "area": "security",
+    "synta_crate": "synta-certificate",
+    "synta_schema": "CMSORIforPSK-2019.asn1",
+    "synta_module": "CMSORIforPSK-2019",
+    "matched_via": "exact"
+  },
+  {
+    "module": "CborContentTypes",
+    "rfc": 8769,
+    "file": "origin/rfc8769.txt",
+    "area": "security",
+    "synta_crate": "synta-certificate",
+    "synta_schema": "CborContentTypes.asn1",
+    "synta_module": "CborContentTypes",
+    "matched_via": "exact"
+  },
+  {
+    "module": "CryptographicMessageSyntaxGMACAlgorithms",
+    "rfc": 9044,
+    "file": "origin/rfc9044.txt",
+    "area": "security",
+    "synta_crate": "synta-certificate",
+    "synta_schema": "CryptographicMessageSyntaxGMACAlgorithms.asn1",
+    "synta_module": "CryptographicMessageSyntaxGMACAlgorithms",
+    "matched_via": "exact"
+  },
+  {
+    "module": "RPKIManifest",
+    "rfc": 9286,
+    "file": "origin/rfc9286.txt",
+    "area": "security",
+    "synta_crate": "synta-certificate",
+    "synta_schema": "RPKIManifest.asn1",
+    "synta_module": "RPKIManifest",
+    "matched_via": "exact"
+  },
+  {
+    "module": "RPCwithTLS-2021",
+    "rfc": 9289,
+    "file": "origin/rfc9289.txt",
+    "area": "security",
+    "synta_crate": "synta-certificate",
+    "synta_schema": "RPCwithTLS-2021.asn1",
+    "synta_module": "RPCwithTLS-2021",
+    "matched_via": "exact"
+  },
+  {
+    "module": "NFTypeCertExtn",
+    "rfc": 9310,
+    "file": "origin/rfc9310.txt",
+    "area": "security",
+    "synta_crate": "synta-certificate",
+    "synta_schema": "NFTypeCertExtn.asn1",
+    "synta_module": "NFTypeCertExtn",
+    "matched_via": "exact"
+  },
+  {
+    "module": "DelegatedCredentialExtn",
+    "rfc": 9345,
+    "file": "origin/rfc9345.txt",
+    "area": "security",
+    "synta_crate": "synta-certificate",
+    "synta_schema": "DelegatedCredentialExtn.asn1",
+    "synta_module": "DelegatedCredentialExtn",
+    "matched_via": "exact"
+  },
+  {
+    "module": "LogotypeCertExtn",
+    "rfc": 9399,
+    "file": "origin/rfc9399.txt",
+    "area": "security",
+    "synta_crate": "synta-certificate",
+    "synta_schema": "LogotypeCertExtn.asn1",
+    "synta_module": "LogotypeCertExtn",
+    "matched_via": "exact"
+  },
+  {
+    "module": "CERT-IMAGE-MODULE",
+    "rfc": 9399,
+    "file": "origin/rfc9399.txt",
+    "area": "security",
+    "synta_crate": "synta-certificate",
+    "synta_schema": "CERT-IMAGE-MODULE.asn1",
+    "synta_module": "CERT-IMAGE-MODULE",
+    "matched_via": "exact"
+  },
+  {
+    "module": "KerberosV5SPAKE",
+    "rfc": 9588,
+    "file": "origin/rfc9588.txt",
+    "area": "routing",
+    "synta_crate": "synta-krb5",
+    "synta_schema": "KerberosV5SPAKE.asn1",
+    "synta_module": "KerberosV5SPAKE",
+    "matched_via": "exact"
+  },
+  {
+    "module": "NoRevAvailExtn",
+    "rfc": 9608,
+    "file": "origin/rfc9608.txt",
+    "area": "security",
+    "synta_crate": "synta-certificate",
+    "synta_schema": "NoRevAvailExtn.asn1",
+    "synta_module": "NoRevAvailExtn",
     "matched_via": "exact"
   },
   {
@@ -190,6 +530,36 @@
     "matched_via": "exact"
   },
   {
+    "module": "OCSP-2024-88",
+    "rfc": 9654,
+    "file": "origin/rfc9654.txt",
+    "area": "security",
+    "synta_crate": "synta-certificate",
+    "synta_schema": "OCSP-2024-88.asn1",
+    "synta_module": "OCSP-2024-88",
+    "matched_via": "exact"
+  },
+  {
+    "module": "OCSP-2024-08",
+    "rfc": 9654,
+    "file": "origin/rfc9654.txt",
+    "area": "security",
+    "synta_crate": "synta-certificate",
+    "synta_schema": "OCSP-2024-08.asn1",
+    "synta_module": "OCSP-2024-08",
+    "matched_via": "exact"
+  },
+  {
+    "module": "CMS-CEK-HKDF-SHA256-Module-2023",
+    "rfc": 9709,
+    "file": "origin/rfc9709.txt",
+    "area": "security",
+    "synta_crate": "synta-certificate",
+    "synta_schema": "CMS-CEK-HKDF-SHA256-Module-2023.asn1",
+    "synta_module": "CMS-CEK-HKDF-SHA256-Module-2023",
+    "matched_via": "exact"
+  },
+  {
     "module": "PKIXCMP-2023",
     "rfc": 9810,
     "file": "origin/rfc9810.txt",
@@ -200,6 +570,36 @@
     "matched_via": "alias"
   },
   {
+    "module": "SLH-DSA-Module-2024",
+    "rfc": 9814,
+    "file": "origin/rfc9814.txt",
+    "area": "applications",
+    "synta_crate": "synta-certificate",
+    "synta_schema": "SLH-DSA-Module-2024.asn1",
+    "synta_module": "SLH-DSA-Module-2024",
+    "matched_via": "exact"
+  },
+  {
+    "module": "PKCS12-PBMAC1-2023",
+    "rfc": 9879,
+    "file": "origin/rfc9879.txt",
+    "area": "security",
+    "synta_crate": "synta-certificate",
+    "synta_schema": "PKCS12-PBMAC1-2023.asn1",
+    "synta_module": "PKCS12-PBMAC1-2023",
+    "matched_via": "exact"
+  },
+  {
+    "module": "X509-ML-DSA-2025",
+    "rfc": 9881,
+    "file": "origin/rfc9881.txt",
+    "area": "security",
+    "synta_crate": "synta-certificate",
+    "synta_schema": "X509-ML-DSA-2025.asn1",
+    "synta_module": "X509-ML-DSA-2025",
+    "matched_via": "exact"
+  },
+  {
     "module": "SignatureAlgorithmNone",
     "rfc": 9925,
     "file": "origin/rfc9925.txt",
@@ -207,6 +607,16 @@
     "synta_crate": "synta-certificate",
     "synta_schema": "RFC9925-UnsignedCert.asn1",
     "synta_module": "SignatureAlgorithmNone",
+    "matched_via": "exact"
+  },
+  {
+    "module": "X509-ML-KEM-2025",
+    "rfc": 9935,
+    "file": "origin/rfc9935.txt",
+    "area": "security",
+    "synta_crate": "synta-certificate",
+    "synta_schema": "X509-ML-KEM-2025.asn1",
+    "synta_module": "X509-ML-KEM-2025",
     "matched_via": "exact"
   }
 ]

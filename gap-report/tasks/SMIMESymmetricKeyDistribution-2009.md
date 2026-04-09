@@ -7,16 +7,12 @@
 **Target crate:** `synta-certificate`  
 
 > **BLOCKED** — implement these missing dependencies first:
-> - `AlgorithmInformation-2009`
-> - `PKIX1Implicit-2009`
-> - `PKIX1Explicit-2009`
-> - `CryptographicMessageSyntax-2009`
 > - `CryptographicMessageSyntaxAlgorithms`
 > - `PKIXAttributeCertificate-2009`
 > - `EnrollmentMessageSyntax`
 > - `CMSAesRsaesOaep-2009`
 
-*Blocked by 8 missing import(s): AlgorithmInformation-2009, PKIX1Implicit-2009, PKIX1Explicit-2009…*
+*Blocked by 4 missing import(s): CryptographicMessageSyntaxAlgorithms, PKIXAttributeCertificate-2009, EnrollmentMessageSyntax…*
 
 ## 1. Source
 
@@ -28,10 +24,10 @@ The `asn1-extractor` agent has not yet run for this RFC. Extract the `SMIMESymme
 
 | Imported types | From module | Synta crate |
 |----------------|-------------|-------------|
-|  | `AlgorithmInformation-2009` | **MISSING** |
-|  | `PKIX1Implicit-2009` | **MISSING** |
-|  | `PKIX1Explicit-2009` | **MISSING** |
-|  | `CryptographicMessageSyntax-2009` | **MISSING** |
+|  | `AlgorithmInformation-2009` | `synta-certificate` |
+|  | `PKIX1Implicit-2009` | `synta-certificate` |
+|  | `PKIX1Explicit-2009` | `synta-certificate` |
+|  | `CryptographicMessageSyntax-2009` | `synta-certificate` |
 |  | `CryptographicMessageSyntaxAlgorithms` | **MISSING** |
 |  | `PKIXAttributeCertificate-2009` | **MISSING** |
 |  | `EnrollmentMessageSyntax` | **MISSING** |
