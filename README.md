@@ -122,35 +122,36 @@ Each stage can run independently; later stages reuse the outputs of earlier ones
 
 ## Gap report
 
-The current report (run against synta `main`) classifies 882 ASN.1 modules
+The current report (run against synta `feature/combined`) classifies 882 ASN.1 modules
 found across 687 RFCs:
 
 | Status | Modules | Description |
 |--------|--------:|-------------|
-| Covered in synta | 21 | Module name matched in synta's `asn1/` schemas |
-| Approved (pending impl) | 14 | Approved for implementation; task files ready |
-| Missing | 262 | Not in synta; ranked by implementation priority |
-| Partial | 6 | Some types present in synta source but no full schema |
+| Covered in synta | 62 | Module name matched in synta's `asn1/` schemas |
+| Approved (pending impl) | 3 | Approved for implementation; task files ready |
+| Missing | 223 | Not in synta; ranked by implementation priority |
+| Partial | 4 | Some types present in synta source but no full schema |
 | Superseded | 69 | Older RFC obsoleted by a newer one |
 | Out-of-scope (MIBs) | 514 | SNMP Management Information Base schemas |
 | Rejected | 10 | Explicitly excluded (scanner artefacts, out-of-scope) |
 
-**113 missing modules are immediately implementable** — all their IMPORT
+**137 missing modules are immediately implementable** — all their IMPORT
 dependencies are already satisfied by synta's existing types.
 
 Top candidates (security area, priority 90, no blocked imports):
 
 | Module | RFC | Suggested crate |
 |--------|-----|-----------------|
-| `PKIXTestCertPolicies` | 7229 | synta-certificate |
+| `KeyPackageReceiptAndErrorModuleV2` | 7191 | synta-certificate |
 | `CertBundle` | 7296 | synta-certificate |
-| `KerberosV5CAMMAC` | 7751 | synta-krb5 |
-| `ACE-88` | 7773 | synta-certificate |
-| `PKCS5v2-1` | 8018 | synta-certificate |
-| `KerberosV5AuthenticationIndicators` | 8129 | synta-krb5 |
-| `SecureMimeMessageV3dot1` | 8551 | synta-certificate |
-| `CborContentTypes` | 8769 | synta-certificate |
-| `RPKIManifest` | 9286 | synta-certificate |
+| `PKIXNaiRealm08` | 7585 | synta-certificate |
+| `ACE-08` | 7773 | synta-certificate |
+| `Mod-EST-Alt-Challenge` | 7894 | synta-certificate |
+| `TN-Module-2016` | 8226 | synta-certificate |
+| `KerberosV5-PK-INIT-Agility-SPEC` | 8636 | synta-krb5 |
+| `HashedRootKeyCertExtn` | 8649 | synta-certificate |
+| `PKIXAlgsForSHAKE-2019` | 8692 | synta-certificate |
+| `ANIMA-ACP-2020` | 8994 | synta-certificate |
 
 See `gap-report/missing.json` for the full ranked list with IMPORTS details and
 per-module notes, and `gap-report/tasks/README.md` for the agent-ready
